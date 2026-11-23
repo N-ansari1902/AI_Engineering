@@ -1,0 +1,319 @@
+{
+    "audio_file": "014 - Ep 13. Embeddings Without MATH _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1580.725,
+    "segments": [
+        {
+            "start": 0.37,
+            "end": 26.3,
+            "text": "Good evening, good evening. So today we will start the next lecture. You must be enjoying watching the mic. No, this mic is actually fake. This is the real mic. But it looks good. It looks like it is being read by a YouTuber. So you must be enjoying watching this too. Anyway, in the previous lecture, we talked about RAG. Those who are coming for the first time, please watch it completely. Today in that RAG, we saw that the full form of RAG is Retrieval Augmented Generation. So what was the meaning of retrieval? Retrieval means that the knowledge base"
+        },
+        {
+            "start": 26.3,
+            "end": 39.6,
+            "text": "find good knowledge from it and give it to the AI so that he can read it and give the answer. This was retrieval. But the problem was that the retrieval we had written was a very stupid function of retrieval because it used to search normally. There was a lot of problem in that."
+        },
+        {
+            "start": 39.6,
+            "end": 63.78,
+            "text": "First of all, the problem is that if the spelling is wrong, then you will not get it. After that, if you change the meaning a little, then also you will not get it. Because the search is always exact to some extent. Search means that search this thing, search this keyword. If that keyword is not found, the word is similar to that keyword, but it is not a keyword, then your whole retrieval or the whole rank system fails. Okay, what is there to solve this?"
+        },
+        {
+            "start": 63.78,
+            "end": 87.46,
+            "text": "Embedding. Now see, a lot of people will teach you about embedding. They will teach you the math of the world. This is the vector, this is the cosine, this is the this and that. You don't need to do all that. Learn it once. It will take 10 minutes. We won't forget on whom. Okay? Embedding is such a simple thing. Now see, what is embedding? Before embedding, we will explain some general things to you. In the language of common speaking, when humans talk, when we talk to each other, then we use exact words."
+        },
+        {
+            "start": 87.46,
+            "end": 116.45,
+            "text": "doesn't matter in that exact words doesn't matter what does it mean? suppose someone came to you and said that today on Bangalore main road there is a jam what is there? there is a jam there is a jam this exact sentence was told to you by someone that you know there is a jam on Bangalore main road after that another person asks you a question that tell me one thing on Bangalore main road"
+        },
+        {
+            "start": 116.45,
+            "end": 146.08,
+            "text": "How much traffic is there on Bangalore main road? How much traffic is there? Yes, how much traffic is there? Now tell me one thing. This jam is there. Remove Bangalore main road. Jam is there. These are four words. And how much traffic is there? These are three words. Can you see any word in these three words and these four words as common? Can you see any word in these three words and these four words as common? Can you see any word in these three words and these four words as common? This is different. Jam is there. These are four words."
+        },
+        {
+            "start": 146.08,
+            "end": 175.3,
+            "text": "How much traffic is there? Leave this as it is. Do you see any common thing? Just strictly, in terms of search, do you see any common keyword? You will say, no, there is no common keyword. But still, are you capable of giving an answer to this? Absolutely. Why? Because we are humans. We understand the meaning. We don't look for exact keywords. What is the keyword? If someone says jam, then why does the road have a jam? It doesn't look like a dog and cat jam. If there is traffic, then there must be a jam. So you can say here, yes."
+        },
+        {
+            "start": 175.3,
+            "end": 201.78,
+            "text": "Someone told you that there is jam. If someone asks you how much traffic is there, you say that there will be a lot of traffic, so don't go. This is the human language. How will the computer understand this? The work you did, how did you match the keywords? How did you match the keywords that the jam is asking, the traffic is asking, someone didn't tell them the traffic, so we didn't do that. You understood the meaning. Meaning is the same. Like, if a person from Delhi says that we are going to the toilet."
+        },
+        {
+            "start": 201.78,
+            "end": 225.09,
+            "text": "In Bihar, it is said that people are going to the maidaan because they used to go to the toilet outside. In Bihar, it is said that people are coming from the maidaan. It means that people are coming from the toilet. But toilet and maidaan are not the same word. Even then, people get to know. How do they get to know? By listening to it, they get to know that both the things have the same meaning. How will this computer understand that the meaning is the same?"
+        },
+        {
+            "start": 225.09,
+            "end": 253.14,
+            "text": "You can search it. You can tell the computer that this is a 1000 page PDF. In this, search a cat keyword and tell it. It will immediately search and tell you. But now it will ask you to tell a word that is similar to cat. It will not be able to tell the meaning of cat. Suppose animal is written in the PDF. Now animal and cat are similar words. The computer does not know that they are similar words. It does not know English. It has not studied English or Hindi like me. It has not studied anything. So it can search. That is..."
+        },
+        {
+            "start": 253.14,
+            "end": 281.82,
+            "text": "can use math, can search whether these two words are the same or not. The computer does not know the context of both the words and the meaning of both the words. And this was the biggest problem in the last lecture when we wrote the retrieval. This was the problem that the keyword was not found. The game is over. The spelling of the keyword is wrong. The game is over. Because of this, embedding came. Now some people think that do one thing. The computer does not understand the word anyway. We are hoping that you know that the computer"
+        },
+        {
+            "start": 281.82,
+            "end": 310.08,
+            "text": "He doesn't understand the word. Computer understands the number. He understands binary in the number as well. But leave that aside for some time. Computer understands the number majorly. 1, 2, 3, 4, 10. If you ask him to do math, he will do it instantly. He doesn't understand the meaning of the word as well. What is the meaning of the word cat? What is the meaning of traffic? He won't understand until you tell him. He understands the number. Some man said, do one thing. Do one thing. What should you do? As much as we have knowledge base. Assume that in your knowledge base,"
+        },
+        {
+            "start": 310.08,
+            "end": 339.23,
+            "text": "Suppose in your knowledge base, apple is written. What is written? Apple. One word is apple. And the second word written in your knowledge base is cake. What is written in the second word? Cake. Okay. Now the computer doesn't know the meaning of apple and cake. The computer understands numbers. So a man thought, do one thing. Convert apple and cake into vector. Vector means convert into array. He said, how to convert into array? He said, we will tell you. Listen to me. He said, apple and cake"
+        },
+        {
+            "start": 339.23,
+            "end": 363.63,
+            "text": "Convert it into a vector. Keep the length of the vector as 2. Keep the length of the vector as 2. So, he said, okay, make an array. Make an array. Okay. After that, people asked, okay, you have made an array. Now, what will we fill in the array? He said, we will tell you. In every box, we will fill a score. What will we fill in every box? We will fill a score. He said, what score will we fill? So, he said, in the first box, in the first index of the array, we will"
+        },
+        {
+            "start": 363.63,
+            "end": 386.13,
+            "text": "How sweet is this item from 0 to 10? How sweet is this item from 0 to 10? Give a score for that. Someone said, okay, let's give it. Someone said, how sweet is an apple from 0 to 10? Someone said, an apple is 8 by 10 sweet. Someone said, okay, write 8 in this. Someone asked, how sweet is a cake? Someone said, cake is completely sweet. Write 10 in cake. Very good, good, okay."
+        },
+        {
+            "start": 386.19,
+            "end": 414.48,
+            "text": "Now, what did he write in the second index? How crunchy is this item? He said, crunchy means crunchy. When you cut it, you get a crunchy sound. When you cut an apple, you get a crunchy sound. He said, in 0 to 10, how crunchy is this item? So, he said, apple is not too crunchy. It is crunchy. So, we will write 7 in this. How crunchy is cake? Cake is not crunchy. When you eat cake, you get a sound. You don't get it, right?"
+        },
+        {
+            "start": 414.48,
+            "end": 436.83,
+            "text": "In order to eat the cake and break the cake, the cake is round, right? So he said, the cake is not crunchy. So he said, put a low score. He said, put a low score, put a 2. Okay. He said, take one more item. Take one more item. What do you take? Take a biscuit. What do you take? Biscuit. Leave the biscuit. Take a kurkure. Leave the biscuit. Take a kurkure. Take a kurkure. Same. Convert this into a vector. What do you do?"
+        },
+        {
+            "start": 436.83,
+            "end": 466.14,
+            "text": "What do you have to give in zero? How sweet are the kurkure? Now, kurkure are always sweet. Kurkure have not been sweet till now. So, in kurkure, it is not sweet at all. Give it a low score. Give it a 1. How crunchy are the kurkure? Kurkure are very crunchy. When you eat them, you get a crunchy sound. It is very crunchy. So, give it a high score. Give it a 9. This exact example that we have told you, this is called embedding in scientific language. This is called embedding. Any knowledge, any knowledge, string knowledge,"
+        },
+        {
+            "start": 466.14,
+            "end": 494.9,
+            "text": "music knowledge, picture knowledge, any file, any data, when you convert it into an array. How? Based on. Based on. Do not convert it into an array from your mind. Based on some features. Some features. What are the features in this? Sweet. It is a feature. How sweet? Crunchy. It is a feature. How crunchy? When you do this, you will see how you will catch things that whether they match or not. Now,"
+        },
+        {
+            "start": 495.09,
+            "end": 519.7,
+            "text": "If someone asks you, tell me one thing, what is the similarity between cake and kurkure? What is the similarity between cake and kurkure? So look at the array of these two. What is the sweetness score of cake? 10. What is the sweetness score of kurkure? 1. Assume that you take out their difference in simple. Take out their difference. It comes to 9. Okay. What is the sweet score of cake? 2."
+        },
+        {
+            "start": 519.7,
+            "end": 541.46,
+            "text": "How crunchy was the cake? 2 by 10. Not crunchy at all. How crunchy was the kudkude? Very crunchy. 9. 2 minus 9. Take its mod and write 7. What is the answer? 16. 16 out of 20. This is a difference. It can be 0 or 10. 16 by 20. What is it? Difference."
+        },
+        {
+            "start": 541.46,
+            "end": 570.11,
+            "text": "What does this mean? Cake and kurkure are completely different items. Do the same thing with apple and cake. Apple and cake, are they similar words? Let's see. How sweet is apple? 8. How sweet is cake? 10. Take the difference of both and mod it. How much is it? 2 difference is there. Okay. How sweet is apple? 7. How sweet is cake? Sorry, how crunchy is apple? 7. How crunchy is cake? 2. Take the difference of both. 5."
+        },
+        {
+            "start": 570.11,
+            "end": 596.45,
+            "text": "How much is the score? 7 by 20 means there is less difference between apple and cake. How much difference was there between cake and kurkure? There is a lot of difference. So if someone gives you a choice that cake is more than what? It is not exactly like that. Cake is cake. Cake will not become apple. But cake is more than what? Does cake eat more milk than kurkure? Or does cake eat more milk than apple? So what will be your answer?"
+        },
+        {
+            "start": 596.45,
+            "end": 626.05,
+            "text": "more than apple. Why? Because the difference between cake and apple is a little less. There is a difference. There is a difference. Because if it is not the same word, then obviously there will be a difference. But the difference between cake and kudkude is very much. The difference between cake and kudkude is very much. If you were told any other item. If you were told any other item. Let's give one more example. Let's give one more example. Now what is cake? Suppose you were told an item which is only sweet. Which is only sweet. What is it called? Milkshake."
+        },
+        {
+            "start": 626.05,
+            "end": 653.04,
+            "text": "Milk shake. Yes, milk shake. How sweet is milk shake? Top level sweet. Nothing can be sweeter than this. So what is the sweetness score of milk shake? Someone gave it 10. Is milk shake crunchy? Is milk crunchy? No, milk is not crunchy. Nothing at all. Its score is 0. Take one more item. Take one more item. Take one more item which is very crunchy. We don't know what is very crunchy and what is very less sweet."
+        },
+        {
+            "start": 653.04,
+            "end": 679.5,
+            "text": "Take an item which is very very crunchy. What is very very crunchy? Take almonds. Take almonds and walnuts. The spicy walnuts. How sweet is the walnut? Not at all. Walnuts are very bitter. It is zero sweet. How crunchy is the walnut? It is max level crunchy. It is 10. Now find out the difference of these two. How much will it be? 10 minus 0 is also 10. And 0 minus 10 is also 10."
+        },
+        {
+            "start": 679.5,
+            "end": 703.82,
+            "text": "The difference is 20, which means they are completely opposite to each other. Think about it. Where is the cake and where is the walnut? Is there any match between these two? There is no match. There is no match at all. But it is possible that if you compare the milkshake with the cake, there will be a little less difference and you will feel that yes, they are similar. This is called embedding."
+        },
+        {
+            "start": 703.82,
+            "end": 725.25,
+            "text": "What we do is, since the computer doesn't know what cake and kurkure are, then we will make an array of cake and kurkure. Now we will ask the computer to find the difference of both the arrays. This difference is called cosine difference in scientific terms. What is it called? It is called cosine difference."
+        },
+        {
+            "start": 725.25,
+            "end": 744.96,
+            "text": "Now, the cosine difference is not exactly like this. It is not so simple that you subtract it. We are doing this to make you understand. Because math is not important. It is important to understand what is happening. So, not exactly like this. When you will read the real embedding, then the size of the array in embedding is not 2. Because when you will take 2 features, then you will become very limited."
+        },
+        {
+            "start": 744.96,
+            "end": 760.8,
+            "text": "If you want to eat something sweet and crunchy, then you will have to make an array of Pratyush. How sweet is Pratyush? How crunchy is Pratyush? This is not a big deal. The less feature you take, the less things you will be able to represent."
+        },
+        {
+            "start": 760.8,
+            "end": 777.26,
+            "text": "So what is normal? 784. What is 784? It is the size of the vector you make. What does it mean? Your data is trained on 784 features. On how many features? On 784 features. Now in this,"
+        },
+        {
+            "start": 777.26,
+            "end": 803.82,
+            "text": "There can be a lot of things. You can take a lot of things in 784. You can take a feature related to food. How sweet is it? How crunchy is it? You can take a feature related to humans. How much is its weight? How much is its height? How much is its age? You can take a feature related to machines. How much is its RAM? There are a lot of features in 784. The more features you take, the better your array will be. You understand this, right? Now here we have given sweet and crunchy. We will add more features in it. How salty is it?"
+        },
+        {
+            "start": 803.82,
+            "end": 832.67,
+            "text": "How much is its bitter? How much is its calorie? So the more we add, the better these things will be and the better you will be able to tell which item looks like what or which item means mix and match. This is what the mix and match means. When we said that a person told you that there is jam and a person told you that there is traffic, the same meaning of these two words, the same meaning of these two lines, how will we know? Both of them"
+        },
+        {
+            "start": 832.67,
+            "end": 857.7,
+            "text": "both of them are converted into vectors. And what do we get out of them? Cosine difference, which we just activated. Cosine difference. Now, the cosine difference, if your score is 1, then it means very similar. What does it mean? Very similar. Let's say 0.5 is the score. It means a little similar."
+        },
+        {
+            "start": 857.7,
+            "end": 885.92,
+            "text": "It is similar to cake and apple. Suppose the score is minus 0.5. This means that it is not similar at all. This is embedding and nothing else. And from here, the vector is born. The vector of db. We will tell you later. But don't worry about vector. Don't worry about embedding. Don't worry about cosine similarity. Don't worry about anything. Main at the core. What is the concept? This is the concept."
+        },
+        {
+            "start": 885.92,
+            "end": 904.82,
+            "text": "that make data in array, make data in array based on features. Once array is made, see the difference of both, you will get to know. Now if a person says that both these words are same, then internally we think that are both features same or not. Are both features same or not. Now dairy milk's biscuit and dairy milk's..."
+        },
+        {
+            "start": 904.82,
+            "end": 923.26,
+            "text": "Chocolate. Both are the same. Why? Because both are sweet to eat. Both are high in calories. Both are high in sugar. That's why it is said that both are the same. Dairy milk chocolate and chili bukani. Both are not the same. Why? Because they are completely different. Yes, it is possible that both are the same because both are food. Someone says apple and pratyush. There is no comparison between them."
+        },
+        {
+            "start": 923.26,
+            "end": 950.1,
+            "text": "They don't have any comparison because Apple is a food and Pratyush is a man. Apple's feature will be different. Apple's feature will be sweet and crunchy. Pratyush's feature will be its age and weight. No one says its age and weight. No one says its weight. This is the concept of embedding. Let's go to the code. Now you won't forget it for the rest of your life. We think that after reading this, you won't forget it for the rest of your life. Okay? Let's code it in the code and show you how it looks in real life."
+        },
+        {
+            "start": 950.38,
+            "end": 971.57,
+            "text": "Come to the code and make a folder of week 3, day 12. Now we will not use grok in this because this embedding is not done with normal LLM. There is a different model for this. That is also the same. It is a machine learning model but it has to be used. What does that mean? Let me tell you. What you have to do is, you have to import two things. UV, add."
+        },
+        {
+            "start": 971.57,
+            "end": 999.66,
+            "text": "First of all, NumPy. What is NumPy in Python? When you deal with arrays, those who know Python will know that when you deal with arrays, it becomes an object of NumPy. It becomes easy to deal with vectors. One is NumPy. After that, what is our work today? What is our work? We will write sentences. The work of looking at the vector of sentences is called sentence transformers. Sentence transformers. Okay, we will close this. Sentence."
+        },
+        {
+            "start": 999.66,
+            "end": 1033.01,
+            "text": "Transformers. You must be seeing this. Add both sentence transformers. It is already added in mine. If it is already added in mine, then it will be yours. After that, what will we do? Import. Yes. After that, what will we write? Import numpy as np. And import. Sorry. From sentence. From. From. Import sentence transformer. See this."
+        },
+        {
+            "start": 1033.01,
+            "end": 1063.23,
+            "text": "Now in sentence transformer also there is a model like in grok there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also"
+        },
+        {
+            "start": 1063.23,
+            "end": 1092.16,
+            "text": "What does 384 mean? The length of the vector of your sentence will be 384. Why 384? Because we can't make it 2. Now if we use higher models for embedding, what will happen? The size of your vector will increase. The vector of 384 will perform less than the vector of 1000. The vector of 14000 will perform best because the more the feature, the more the accuracy. In 384,"
+        },
+        {
+            "start": 1092.16,
+            "end": 1118.48,
+            "text": "Is it 384 or 784? It is 784, sorry 784. Okay? We have written the model. Now let's see what we do. We have written a text here that machine learning is fun. Machine learning is fun. Okay. Now what will we do to embed this? Where did it go? Model.encode. In this, result is equal to model.encode. Let's enter our text."
+        },
+        {
+            "start": 1118.48,
+            "end": 1147.18,
+            "text": "Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this. Now we will show you by printing this."
+        },
+        {
+            "start": 1147.89,
+            "end": 1175.02,
+            "text": "It will take some time. It will take some time in your laptop as well. It will say that you are sending unauthenticated. Why is it saying that? Because we have not made anything client-wise. Yes, it has come. Now, we have said that it has 784. So, what has come? See, this is a vector. What is this? Vector. 384. Okay, it is 384. Okay, it is 384. It is 384 of XminiLM. What is this? It is converting it into a vector. It must be showing minus 2 up to 2 because"
+        },
+        {
+            "start": 1175.06,
+            "end": 1196.72,
+            "text": "What does it mean? Minus 8 by 100. So minus 0.08. Now see, we will not print the whole thing. We will print the first 10. We will print the first 10. Look at the first 10 things. There is no point in looking at the whole 784 or 384. You will not understand that. So it is a very big vector. It means that it is a very big vector."
+        },
+        {
+            "start": 1196.72,
+            "end": 1225.78,
+            "text": "Look at this. This is its vector. This is its vector. Whose vector is it? Machine learning is fun will convert this into this vector. This is just 10 but in 384 size vector. How did it do it? What is the dimension of everything? That is not your concern. It is a trend data. All this data is trend on the internet. It knows what is the meaning of everything. The dimension is chosen according to that. The dimension is chosen which satisfies the data of every category. Who? Satisfy the data of every category. So this is the meaning. What does this mean?"
+        },
+        {
+            "start": 1225.78,
+            "end": 1247.95,
+            "text": "of embedding. Now see, let's write a score. Def cosine similarity. Cosine similarity means how much is same. How much? How much are two things same? So see, A also told us. Np dot, no, we will do it like this. Np dot, see this."
+        },
+        {
+            "start": 1247.95,
+            "end": 1272.42,
+            "text": "This function is of cosine similarity. Again, it requires very good math. When you will go to study cosine similarity, then you will see that when we studied vector in JEE, then what is vector? Which has a magnitude and direction. It is a line with an arrow. What is cosine similarity basically? Let me tell you. Suppose there is an array which is going like this towards y-axis. And there is an array which is going like this."
+        },
+        {
+            "start": 1272.42,
+            "end": 1285.55,
+            "text": "so if we see the angle of both of them and how similar they are then we can say that they are a little bit similar they are almost going in the same direction but suppose one direction is going upwards and the other direction is going here"
+        },
+        {
+            "start": 1285.55,
+            "end": 1303.47,
+            "text": "so it will say that no, it is not similar at all, there is zero similarity in both of them because they are going up and down now suppose any vector is going up and any vector is going down so it will say that no, it is in minus, it is not similar at all, there are different things cosine means this, when you go to maths it means"
+        },
+        {
+            "start": 1303.47,
+            "end": 1332.94,
+            "text": "basically this is what happens so don't think that if you don't know then you are not teaching that doesn't mean that you don't need to learn all that is required in machine learning roles measure just know this if you ask in an interview then just do this it will understand that you know it and it won't bother you now see what is this cosine similarity in this you have to pass two vectors let's make two vectors and show you we will say that my t1 is my in t1 we will say that there are"
+        },
+        {
+            "start": 1333.14,
+            "end": 1356.9,
+            "text": "25, 24 paid leaves. 24 paid leaves. And in T2, we say that there are 24 vacation days. Vacation days. Now, paid leaves and vacation days are different things. We remove these two. We remove these two. We will say that we will name it E1. And this will be T1. And similarly,"
+        },
+        {
+            "start": 1356.9,
+            "end": 1399.26,
+            "text": "E2 which is the vector of T2. Embedding means vector. Embedding means vector. Let's do V1. Let's do V1 and V2. Now what will we do? Print cosine similarity V1, V2. Let's see what comes. Let's remove this. Let's remove this for now. Let's see what comes now. What comes? Okay. Print it was never closed. Okay. Look at this. Okay. It's happening."
+        },
+        {
+            "start": 1399.26,
+            "end": 1435.92,
+            "text": "Let's show it from the top. None. Oh God. Okay, okay, okay. There is a mistake in its syntax. Yes, that's what we thought. We don't even know its syntax. We don't even know the Python of NumPy. This is its syntax. np.ab divided by any normalization. This is something. We don't even know this syntax. Okay? I am saying honestly. We have seen this from chat GPT. But we know the meaning of cosine. Okay? So, see this syntax. It is doing something. See this. 0.43."
+        },
+        {
+            "start": 1435.92,
+            "end": 1465.15,
+            "text": "There is a difference. It means there is a difference but it is correct. We told you that what does it mean? 1 means exactly the same. 0.5 means it is correct. Minus means it is completely different. Now see, we will make T1 completely different. I love pizza. It is completely different. It is completely different from leaves. See what will come out of this. We are expecting that its answer should come in minus because it is completely different. Again, it depends on the model. We don't know what will come out of it. It should come."
+        },
+        {
+            "start": 1465.15,
+            "end": 1490.51,
+            "text": "0.05. So look, this is a little less than this. Let's try to separate it more. Cat is a wild animal. This should come in minus. According to me, it should come in minus. According to me, it should come in minus. Because these two sentences are completely different. Okay."
+        },
+        {
+            "start": 1490.51,
+            "end": 1519.07,
+            "text": "and it is less, it is not going in minus. You understood what is happening. The less the score, the less similarity there is between the two. Similarity, not difference. Cosine similarity, similarity. It went in minus, it is very less similar. So this is your, what is it called? It is called embedding. And this thing is useful. Yesterday when we were studying RAG, yesterday when we were studying RAG, so in RAG, this is, what is it? Retrieval, retrieve info. What did it do?"
+        },
+        {
+            "start": 1519.07,
+            "end": 1538.91,
+            "text": "He used to match keywords. What he used to do? He used to match keywords. Now, he won't match keywords. What will he do? First of all, he will make his knowledge base a vector. After that, he will make his query a vector. Now, he will make his query vector a score of knowledge base. Knowledge base has 5 lines. Your query has 1 line. Now, he made a vector of query. He made 5 vectors of knowledge."
+        },
+        {
+            "start": 1538.91,
+            "end": 1564.26,
+            "text": "We will get the score of everyone. The one who gets the highest score of 2 lines will give it to his LLM. So now your retrieval has become smart. Now what has happened to your retrieval? It has become smart. We will teach you this tomorrow when we will tell you the entire rag end-to-end. But what is your retrieval now? It has become vector-based rather than keyword-based. If you see keyword-based and there is a spelling mistake, then you will get a toothache and you will not know."
+        },
+        {
+            "start": 1564.26,
+            "end": 1580.72,
+            "text": "that problem is solved by vector you can do spelling mistake or you can do grammar mistake or you can use totally different word whose meaning is same vector will catch it what vector will do? it will catch it so go and see you have learnt about embedding let's meet"
+        }
+    ]
+}

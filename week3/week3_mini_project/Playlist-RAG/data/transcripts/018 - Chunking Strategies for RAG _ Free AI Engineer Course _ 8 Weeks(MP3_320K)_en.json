@@ -1,0 +1,364 @@
+{
+    "audio_file": "018 - Chunking Strategies for RAG _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1732.213,
+    "segments": [
+        {
+            "start": 0.21,
+            "end": 23.74,
+            "text": "Hello kids, we are meeting after a long time. Not long, it's been 3-4 days. Today we will teach you about chunking. About what? About chunking. Till now we have seen what we have done. Till now we have read the rag that how our rag is made and how it is used. What is a rag? You have a document or you had a knowledge base. You used to convert it into a vector which is called embedding in technical language."
+        },
+        {
+            "start": 23.74,
+            "end": 44.64,
+            "text": "when you used to get a query, then you used to convert that query into an array. After that, you used to see which array is getting more from my query, i.e. which top 3 array is getting more from my query. How? With cosine similarity. You used to give those top 3 arrays to LLM, LLM used to answer you. This is the meaning of Rack."
+        },
+        {
+            "start": 44.64,
+            "end": 58.05,
+            "text": "Now, there is a problem in chunking. Now, what is chunking? See, chunking is not something that we will remind you, we will tell you to do this chunking. No, chunking is like DSA. How? Like DSA."
+        },
+        {
+            "start": 58.05,
+            "end": 74.7,
+            "text": "which data structure to use to solve a problem. You have to decide this. You can understand this from experience. When you solve a lot of problems, you know this. This comes from your intuition. What does it mean by intuition?"
+        },
+        {
+            "start": 74.9,
+            "end": 91.86,
+            "text": "To solve any problem, do you use array or link list? You have to decide that. No one will remind you that this is array for 100 problems and heap for 200 problems. It doesn't happen like that. Chunking is also exactly the same. Understand chunking. Don't make a mess of chunking. Now what is chunking?"
+        },
+        {
+            "start": 91.92,
+            "end": 113.15,
+            "text": "How was the knowledge base we were using? It was a very simple knowledge base. It had 6 lines. 1, 2, 3, 4, 5, 6. 6 lines. Every 6 lines had their own meaning. So what did we do? We converted every line into an array. It was very simple. But this is not the case with real world documents."
+        },
+        {
+            "start": 113.15,
+            "end": 132.4,
+            "text": "The real world document is not so simple that it will give you six lines and every six lines will have its own meaning so you will do it for fun. No. Real world document can be anything. When you talk about knowledge, anything can happen in knowledge. In knowledge, it can happen that you have to take a whole novel in the rag."
+        },
+        {
+            "start": 132.4,
+            "end": 160.94,
+            "text": "A whole novel, a 300 page novel, put the novel in the rag. It is possible that you have a very big code file. Someone told you to make a rag of this code file. You can have all kinds of things. It means that no one will give you a knowledge base of 6 things and 6 lines. Anything can happen to you in the real knowledge base. So what happened in this? Now suppose you have a novel. You have a 300 page novel. How many pages? You have a very big novel of 300 pages."
+        },
+        {
+            "start": 160.94,
+            "end": 171.49,
+            "text": "How do you convert that into a verb? Assume that the whole novel has 1 lakh words. How many 1 lakh words are there in total? And there are 20,000 lines."
+        },
+        {
+            "start": 171.49,
+            "end": 201.1,
+            "text": "and suppose it has 700 paragraphs and 300 pages means it is such a big book means someone tells you that this is the book now you are told that this book is your rag we will give you this book in pdf make its rag so what will you do now you will make an array of the whole book it is possible you can make it at your will you have made an array of the whole book means whatever is written in the whole book you have made an array of all 384 size"
+        },
+        {
+            "start": 201.1,
+            "end": 225.01,
+            "text": "You can do it. It's your choice. Or you can say that you won't enjoy it. We will make an array of every page. We will take this page and make an array of whatever is written on this page. So how many pages are there in this book? There are 794 pages in this book. So you will have 794 pages. Someone will say that no, that is also not right. We will make an array of every two pages. He will have less arrays. Someone will say that we will make an array of every half page."
+        },
+        {
+            "start": 225.01,
+            "end": 253.95,
+            "text": "It means that if you give a book to someone, then different people will make an error according to themselves. This will not work. Something should happen, right? Something should happen in its format. No, brother, you don't have to do that. You have to do it this way. That is called chunking. When you get a knowledge base, when you get a very big knowledge base, which is not like 1, 2, 3, 4, 5, 6 lines. It is a knowledge base. A lot of text is written. How do you break it? How do you break it?"
+        },
+        {
+            "start": 253.95,
+            "end": 274.94,
+            "text": "How do you break it so that every part has its own array? This is called chunking. What does chunk mean? It is a piece. Chunk of land means a piece. A piece of land is called a chunk. What does chunk mean in rag?"
+        },
+        {
+            "start": 274.94,
+            "end": 304.34,
+            "text": "You have a knowledge base. How will you break it into pieces so that an array of every piece can be made? This is called chunking. And there are some ways of this which are called chunking strategies. So see, now when this problem came, which problem? How will you break it? Every person was saying that break it according to me. One page, half a page, two pages, ten pages, according to you. So one person came and one person said, listen, we will tell you what to do. Keep a fixed size. What to do?"
+        },
+        {
+            "start": 304.34,
+            "end": 328.21,
+            "text": "Fixed size chunking. What does it mean to say? For example, there is an example in the book. So what did that man say? Listen to me. In every 50 words, make a chunk. Make a chunk and give it in one array. Make it in one array. In every 50 words, give one chunk and one array. Now some people say, okay, that's a good thing. Fixed size. He said, we will do fixed size chunking."
+        },
+        {
+            "start": 328.43,
+            "end": 355.18,
+            "text": "So there was a lot of problem in this. First of all, where did you get this 50? How did you think of this 50? So the man said, I don't know how to think of 50. I just thought of it and told him. He said, no, it won't work. Why won't it work? Because fixed size chunking is a very strange type of chunking. Fixed size chunking means you are following a very strict rule. Suppose you have followed a 50 word chunking."
+        },
+        {
+            "start": 355.34,
+            "end": 372.08,
+            "text": "So you are doing this, you have made a swing. You will say that a person will climb in 4 feet. Now suppose a person comes of 6 feet. What have you done? You have cut that person in the middle in 4 feet."
+        },
+        {
+            "start": 372.08,
+            "end": 395.84,
+            "text": "send this 4 feet away and send the cut down person away. Shouldn't you be a little lenient? 4 feet is 6 feet only. Let's let 6 feet go. Does a biker do this? That he cuts it in half from the middle and says no, you are in 4 feet. This is the problem of strict chunking. Because it is very strict. When you start doing this, the meaning of your sentence will get lost."
+        },
+        {
+            "start": 395.84,
+            "end": 412.06,
+            "text": "Suppose your sentence was very crucial. You wanted that sentence to remain in one chunk. Let us show you a sentence. The man who did the crime was..."
+        },
+        {
+            "start": 412.06,
+            "end": 440.43,
+            "text": "John. This is the most important sentence of the book. It's a mystery book. The most important thing is the plot twist. Now what happened in Chunging? You cut this. You made this a chunk. The man who did what the crime was. You made this a chunk. You made this an array 1. And John was saved. So you made John an array 2. Now tell me, will these two arrays make a meaning?"
+        },
+        {
+            "start": 440.43,
+            "end": 465.52,
+            "text": "He won't be able to make it. Suppose someone asks a query. Who did the crime? What? Who did the crime? It's a good thing. Now for who did the crime, the best chunk is this. The man who did the crime was. The best array is this. This will go to LLM. Will LLM read this line and know who did the crime? No. Why? Because you were the main. John. John did the crime. You cut John in the middle. So will your LLM answer you?"
+        },
+        {
+            "start": 465.52,
+            "end": 492.82,
+            "text": "Now tell me one thing, who did the crime? And John, there is no such similarity between them. So will John ever reach your LLM? No. So will your LLM work on this query? No. So your LLM failed on the most important query. Why? Because you were very strict. You said, no, I will only do 50. Your limit of 50 ended on crime was. You cut it there. That's why fixed size didn't work. Fixed size is very strict chunking. Fixed size."
+        },
+        {
+            "start": 492.82,
+            "end": 521.36,
+            "text": "The meaning of the sentence is destroyed. Whose? The meaning of the sentence is destroyed by this person. Fixed size did not work. And there is a problem in this. Now someone said that we will do it at 50. So someone asked that why will you do it at 50? Why won't you do it at 500? Now there is a problem in this too. If your chunk is too small. How much? Too small. Suppose someone said that we will do chunking on every 10 words. This is too small. That 10 word will not be able to collect any meaning in itself. Suppose this line is an example of too small."
+        },
+        {
+            "start": 521.36,
+            "end": 547.14,
+            "text": "The man who did the crime was. Is this line giving you meaningful information? No, this line is leaving you on suspense. Whose example is this? Too small. Your chunk is too small. It needs to be increased. Too big. One more problem came. Too big. If someone tells you that you are doing it on 50, I will do chunking on 5000 words. Now when you will do chunking on 5000 words, then it is possible that in that 5000 words,"
+        },
+        {
+            "start": 547.14,
+            "end": 575.82,
+            "text": "10 concepts or 10 plot twists in it. This is also a problem. What happened in 2small? The chunk was cut from the middle. What happened in 2big? The chunk got so big that it was difficult to find meaningful information in it. The bigger the chunk, the bigger the array you have to take for embedding. Now try to embed 5000 word chunks in an array of 10 sizes so that it starts working. It won't work."
+        },
+        {
+            "start": 575.82,
+            "end": 602.56,
+            "text": "So this is the problem. In fixed size chunking, first of all, it was strict. Second, how are you choosing whether it will be 50 or 500? What will you do? So people started fighting in this. Now this didn't work. Another intelligent person came. He said, wait, wait, we will not keep the fixed size. We will not keep it according to you. We will make it separator based. What will we do? Separator based. Or paragraph based. Yes, paragraph based. Okay. Someone said, okay, what is this?"
+        },
+        {
+            "start": 602.56,
+            "end": 625.23,
+            "text": "Suppose you are reading a novel, there is a paragraph in the novel. There is a paragraph in the novel. This is not a novel, it is a textbook. But there is a paragraph in it. Someone said, do one thing. In the first one, the problem was that the meaning gets lost. So what will we do? Will we make each paragraph a chunk?"
+        },
+        {
+            "start": 625.23,
+            "end": 654.85,
+            "text": "One chunk will be made. One chunk will be made. This will not destroy the meaning. Now, the above example, the man who did the crime was John. So, it is obvious that if any person will write this knowledge, then he will write it in one paragraph. It is not like that after crime was, that paragraph will be changed and John will write it. No one does this. It will start with the next line. Why did John do the crime? That can happen. But this line, no one will split in two paragraphs. So, someone said, okay, do it in paragraph. What will happen with two paragraphs? Its meaning will also remain. And it will be easy."
+        },
+        {
+            "start": 654.85,
+            "end": 681.58,
+            "text": "So as soon as you finish reading the paragraph, you will chunk it. So this went on for some time and people said that it is good. There was a problem in this too. What was the problem? Now they faced Shakespeare. What did Shakespeare do? He wrote the first paragraph of 20 lines and wrote the second paragraph of 2000 lines. That paragraph is not finished yet. People are turning pages. When will you finish the paragraph? He says that we will write according to ourselves. We do not write according to you. We will write according to ourselves. We will do whatever we want."
+        },
+        {
+            "start": 681.58,
+            "end": 708.29,
+            "text": "Shakespeare is writing one paragraph of 20 lines and the other is of 2000 lines. So you have made one chunk of 20 lines and another chunk of 2000 lines. Then the same problem, too small too big. There is no information in the first chunk. The first chunk says that there is yellow paint in the house. And in the second chunk, there is information of half a book. So there is so much information in the second chunk that it becomes difficult to find it. The same problem came."
+        },
+        {
+            "start": 708.29,
+            "end": 737.52,
+            "text": "too small, too big paragraph does not have any size paragraph is written by the person who wants to write a paragraph he will not write by asking you that if you are making a track then we are following a rule no, whoever wants to do it will do it so paragraph chunking failed here now another interesting person came what was his name now he said that we will do recursive chunking what will we do? we will do recursive chunking he said okay you tell me what you are doing in recursive he said what were you doing first? you were splitting on paragraph on which paragraph were you splitting? okay"
+        },
+        {
+            "start": 737.52,
+            "end": 758.67,
+            "text": "The recursive one said, we will also split on paragraphs. I said, okay, then how is your problem? He said, we will use a lot of separators. We will use a lot of separators. Someone said, what does that mean? I said, I will tell you. Look, we will use separators. First of all, my separator will be end line."
+        },
+        {
+            "start": 758.67,
+            "end": 786.67,
+            "text": "So he said, what does it mean? So he said, let's explain. Look, suppose these are two paragraphs. This paragraph is of 20 lines. This is your one paragraph. And below this, a very big paragraph is written of 2000 lines. This was the problem in the paragraph. It was 20, it was 2000. So the recursive guy said, okay, listen. What will we do? First, end line. We will do separator in the order of their priority. End line. We will first see that end line or paragraph where the end is happening, we will find that. So he will know that paragraph end is happening here."
+        },
+        {
+            "start": 786.67,
+            "end": 810.96,
+            "text": "He said, we will give it in one chunk. Okay, give it. After that he said, we will do the same for the next chunk. Now we will know that his paragraph is ending here. But we will see that is this size getting too much? So he will see that yes, the size of the second paragraph is 2000. We don't want this much. He said that we will keep a max size. Let's say my max size is around 500. We will keep that."
+        },
+        {
+            "start": 810.96,
+            "end": 839.12,
+            "text": "So he got to know that the second paragraph is of 2000 lines. This will not work. Now he said that we will keep one more separator. Assume that his second separator is full stop. Now he will see how to further break this paragraph that we have got. So assume that he got a full stop here. And this chunk from here to this whole chunk, he gets 202 lines. 202 lines or 402 lines."
+        },
+        {
+            "start": 839.12,
+            "end": 866.69,
+            "text": "Now he said that he will split it. Recursive chunking is a separator. First of all, he will find a paragraph. If he finds a good paragraph which is around 500 lines or 490 lines or 510 lines, he will split it. But if he finds a paragraph which is 2000 lines, which is not acceptable, he will find something else. He will find a full stop."
+        },
+        {
+            "start": 866.69,
+            "end": 895.84,
+            "text": "If he gets a full stop here, then this will end up in 1000 lines. It is still not acceptable to make a chunk of 1000 lines. We have to make a chunk of around 500 lines. He will look for something else. For example, he will look for a page number like this. He will know that this is a chunk of 505 lines. He will make a chunk of this. This is called recursive splitting. This works like this. Suppose this is your text. A, B, C, D."
+        },
+        {
+            "start": 895.84,
+            "end": 924.59,
+            "text": "E, F, G, full stop, H, I, J, like this, then what will recursive splitting do? It will find something. It will find some separator. Let's say it wanted to find full stop. It will find from here to here. It will find from here to here. It will know that this is too big. It should not make such a big chunk. It will find something else. Let's say there is some separator here. This symbol. It will find this. It will know that the chunk ABC, yes, this is acceptable. It will make it a chunk."
+        },
+        {
+            "start": 924.59,
+            "end": 952.4,
+            "text": "After that, he will find something else. For example, here he found this one. Now, he will make another chunk of DEF. He will make another chunk of G. So, this is recursive splitting. What is this? He is doing recursive. First, he is looking for the paragraph. Paragraph makes the work. Otherwise, there is another separator. What does separator mean? You understand it in the text. Punctuation. Punctuation. New line is a separator. Separator can be anything. Whatever you want. Full stop is a separator. Inverted comma is a separator. There are many types of separators."
+        },
+        {
+            "start": 952.4,
+            "end": 981.54,
+            "text": "in the code, in the code, there is chunking of code also, there is no chunking of novel every time, in the code, now suppose this is a Python code, this is a Python code, that def sum, and a, b, and in this it is written, that in this one more variable is taken, and it is called c is equal to a plus b, and return c, now suppose this is its code, let's make it more complex, let's make it more complex, if c modulus 2 equal equal to 0, then,"
+        },
+        {
+            "start": 981.54,
+            "end": 1000.64,
+            "text": "return even do it like this else return odd suppose this is a dummy program written in python this is your program now you have to do chunking in this so see what will happen in fix size fix size will say break it in every two lines it will not think anything so break it in every two lines so this becomes a chunk"
+        },
+        {
+            "start": 1000.64,
+            "end": 1028.8,
+            "text": "and this became a chunk and this became a chunk now tell me, is there any value of this chunk? no, what is it doing? can you understand a code by looking at it? that what are these two lines? what are you doing? c is equal to a plus b no, you won't understand okay, what is paragraph chunk? give it to the whole function paragraph means function, what is the paragraph of code? function, what will paragraph say? send the whole function okay, what is recursive? what is recursive? paragraph will have the same problem, right? how many lines does this function have? 7 lines"
+        },
+        {
+            "start": 1028.8,
+            "end": 1042.24,
+            "text": "Suppose we write a function of 7 lakh lines, then both 7 lines and 7 lakh lines are going at the same time, so let's chunk them both, it won't work. What is recursive? Now our separator will become recursive. What can be a separator? Def is a separator."
+        },
+        {
+            "start": 1042.24,
+            "end": 1069.97,
+            "text": "Recursive thought that this is def. Now suppose the next def is written here below. The next function is written here. So now one def here, one def here. What did recursive find out? This function. Now this function has become very big. Suppose this function has become very big. We don't have to do this much. The next separator will find. What can it find? Colon. Colon. See this. It can find the colon. Split it on the colon. It means split it like this. What can it find? If it can find. If b. The separator of the code means that"
+        },
+        {
+            "start": 1069.97,
+            "end": 1085.04,
+            "text": "If we find if, then we chunk it from here. If we find else, then we chunk it from here. If we find else, then we chunk it from here. So recursive works like this."
+        },
+        {
+            "start": 1085.04,
+            "end": 1114.32,
+            "text": "You might be thinking that there is no sense in this too. I am just explaining you how work is done. So what does recursive do? It finds separators. First of all, find a good, basic separator, def. If work is being done, that's a good thing. If work is not being done, find another separator. If work is not being done, find another separator. Keep doing this work, keep doing this work. So recursive has a big separator list. What is it? It has a separator list. And what is one more thing in recursive? Overlap. What is overlap?"
+        },
+        {
+            "start": 1114.32,
+            "end": 1139.23,
+            "text": "Overlap. What is overlap? Let me explain again. The man who did the crime was John. Assume this is yours. Assume that recursive fails in this. Recursive breaks it into two chunks. The man who did the breaks it into one chunk. And crime was John breaks it into one chunk."
+        },
+        {
+            "start": 1139.23,
+            "end": 1169.23,
+            "text": "The same problem has come. There are meaningless sentences. It will not be able to tell. But what does recursive do? Overlap. Now assume that recursive has thought that we will overlap three words. So how will the chunk be? We will tell you. The first chunk will be the man who did the. The first chunk will be like this. But in the second chunk, the last one, the last one, the last one will have three words. Who did"
+        },
+        {
+            "start": 1169.23,
+            "end": 1191.74,
+            "text": "The crime was John. What is this? This is an overlap. See this. This is an overlap. This is an overlap of three words. What will be the next chunk? The next chunk will take three words of this and will put it in C3. It will put it in C3. Crime was John. After this, some other sentence."
+        },
+        {
+            "start": 1191.74,
+            "end": 1214.83,
+            "text": "What happens with overlap? All these things get solved with overlap. So this is called overlap. So again, if recursive breaks, then your things get solved to a great extent with overlap. So what is the best thing so far? Recursing. It is not fixed, it is not even a paragraph. Consider it as an enhanced version of recursive paragraph in which overlap is also available and multiple separators are also available. Now let's move on."
+        },
+        {
+            "start": 1215.15,
+            "end": 1244.03,
+            "text": "The fourth method is Semantic Search. Semantic means meaning-based. Meaning-based means your text is chunking according to where it is changing its meaning. There is no size or overlap in it. For example, an Apple-iPhone report came that we launched iPhone 18 today. Okay. It has"
+        },
+        {
+            "start": 1244.03,
+            "end": 1272.91,
+            "text": "it has 200 MP, whatever camera we talk about. And, Apple's revenue, this is the next paragraph. Apple's, not the next paragraph, it is in the same paragraph. Apple's revenue went up, went up by 18%. This is your text. What will Semantic search do? Semantic will read this. Semantic, you don't do it. Semantic is meaning based, it is done by a tool. It will see that this part, what is this?"
+        },
+        {
+            "start": 1272.91,
+            "end": 1299.22,
+            "text": "This is a part about iPhone. iPhone 18 has been launched and it has a camera of 200 megapixels. It will make a chunk out of it. And what is this? This is Apple's financial. This is Apple's financial. Both of these are written on the side. But what is the meaning? When you read it, what do you understand? These two lines are about iPhone. About iPhone's technical specification. This line is about Apple's financial report. So what will it do?"
+        },
+        {
+            "start": 1299.22,
+            "end": 1326.78,
+            "text": "this will be chunk 1 and this will be chunk 2. So this is called semantic searching. Now see, there are many more ways, not 4, there are 10 ways of chunking. Chunking, you can do your own chunking too. You can think of anything. Like when you work on a rag, then you will know what kind of knowledge I have. There is no chunking in the world that you will remember and it will get stuck in your rag and you will start enjoying it. No, it is not like that. Chunking, you..."
+        },
+        {
+            "start": 1326.78,
+            "end": 1348.51,
+            "text": "decide that what chunking we have to do, how we have to break. If someone thinks that no, it will be done with fixed size. If we keep size 50, then it will be done with fixed size. Absolutely do it. It is your use case. If someone thinks that no, if we do it in paragraph, then it will be done. My entire paragraph is done in one size. Very good. If someone thinks that no, if we do recursive, then my work will be done."
+        },
+        {
+            "start": 1348.51,
+            "end": 1366.66,
+            "text": "Some people think that if we do anything then we will not be able to do our work. We will have to do semantics. That's a good thing. Some people think that we can't do chunking. If we do chunking then our data will be ruined. Don't do chunking. Chunking is on you. Chunking shows how well your rag is performing."
+        },
+        {
+            "start": 1366.66,
+            "end": 1393.41,
+            "text": "How will we know how well this rag performs? This is called eval. This will come in the upcoming lectures. But rag eval means what is the accuracy of your rag. So the better you do the chunking, the more the accuracy of your rag will increase. Chunking is very hard. If you don't do the chunking properly, your rag will not work properly. Let me show you a little bit in the code what all this is. But whenever someone asks you what is the best chunking strategy?"
+        },
+        {
+            "start": 1393.41,
+            "end": 1417.94,
+            "text": "There is no best chunking strategy. It depends on the use case. It depends on the specific use case you are trying to handle. So never say that recursive is best in this amount. Fixed will be best for someone and not for you. It will be such a question that which is the best data structure. This is a stupid question. What is the best data structure? Every data structure is working differently. So what is best? There is no best in that. So in the same way, there is nothing best in chunking. Is it right? Let me show you in code."
+        },
+        {
+            "start": 1417.94,
+            "end": 1445.87,
+            "text": "Today my laptop is a bit damaged so I will show you on Google collab. It is very simple. Today I don't want to learn anything. No LLM, no RAG. I want to see how chunking works. First of all, you have to install this. Where did it go? Yes, look at this. Do not pip. Uv add this. Uv add land chain text splitter. Uv add land chain text splitter. It does all this. We were talking about this. It has all the modes. Look at this."
+        },
+        {
+            "start": 1446.22,
+            "end": 1467.47,
+            "text": "First of all, you have to do two things. Character text separator and recursive character text separator. Character text is used in your fix and paragraph. Recursive is used in your recursive. And it already knows the separator of normal text. You don't have to tell it that space is a separator and comma is a separator and full stop. It knows all these things. You have to tell the separator when you"
+        },
+        {
+            "start": 1467.47,
+            "end": 1496.29,
+            "text": "specific separators, like if he starts coding, he won't know if it's a defex separator or else. For normal text, he will know that yes, it's a fullstop separator. There's no need to tell you about that. So how do we do chunking? First of all, we make a text. And see, now in character text separator, three things are given. Separator? Nothing. There's no separator. So it's a fixed size. Chunk size 100. This is its boundary. If it goes above 100, it will cut in between. It won't care what's happening and what's not happening. Chunk overlap?"
+        },
+        {
+            "start": 1496.29,
+            "end": 1516.21,
+            "text": "zero no overlap when you print it it will go to this text and 100 100 character 100 means character letter 1 letter 2 letter 3 letter space b letter 4 letter it will count like this as soon as it is 100 it will cut so see what is the fix in fix your output will come chunk 1 is here"
+        },
+        {
+            "start": 1516.21,
+            "end": 1544.72,
+            "text": "Chunk 2 is here. See, what did he do? He cut the windows too. Windows was a word that shouldn't have been cut, right? He cut that too. This is 4 feet allowed. And 6 feet was cut, so he cut it in the middle. So this is useless. So fix size will work like this. How will paragraph work? Paragraph, see. Paragraph will also use character text operator. But, what is given in its separator? End line. What is this? End line. This tells that paragraph has come. Paragraph has come. End line means paragraph. If a paragraph ends, then see how it ends."
+        },
+        {
+            "start": 1544.75,
+            "end": 1571.3,
+            "text": "Whenever a paragraph is finished, there is a full stop and the author leaves another line on the next line. This line here is called the end line. This is the end line. The code reads it as the end line. So what did we tell it? How will you recognize a paragraph? Two end lines. One end line will come when there is a full stop. From the end line, you will have the next line and the next line will also remain empty. So assume that there is a gap of one line in every paragraph. Did you understand?"
+        },
+        {
+            "start": 1571.3,
+            "end": 1593.31,
+            "text": "After that, this is also the same. The chunk size is 100 and the chunk overlap is 0. So this is our paragraph chunking. Remember one thing, there is chunk size in the paragraph too. There is chunk size in the paragraph too. Okay? Now, if the paragraph doesn't get the chunk size, nowadays there is chunk size, then the paragraph will cut it from the middle. Meaning, if a paragraph comes and you see that there are 2000 lines, not 2000 lines, as soon as 100 is completed in the paragraph,"
+        },
+        {
+            "start": 1593.31,
+            "end": 1618.29,
+            "text": "will cut it from the middle. If a paragraph is of 20 lines, it's a very good thing. If it's of 80 lines, it's a very good thing. So, what will it do? If your paragraph is bigger than 100 lines, it will cut it from the middle without thinking. So, these days, chunk size has come. When the paragraph started, it was not chunk size. Paragraph means paragraph wise. But, now if you get a paragraph of 2000 lines, it will be cut from the middle. Why? For the too big problem. It will be too big. You don't know how many lines a paragraph has. Very good thing."
+        },
+        {
+            "start": 1618.54,
+            "end": 1640.29,
+            "text": "Now comes recursive chunking. Don't give any separator in recursive chunking. It knows what a sub-separator is. First it will find a paragraph, then a full stop, then a comma. By doing this, it will crack the recursive. Give chunk size and give chunk overlap. What does chunk overlap mean? I told you about overlap. The last three words of the first chunk will be in the first three words of the next chunk. Let me show you the overlap. Where did the recursive go?"
+        },
+        {
+            "start": 1640.29,
+            "end": 1667.1,
+            "text": "Look at this. The detective entered a room where silent and the. Now look. Silent and the. Where did this come from? This chunk 2 came from here. Blood stained letter that. Letter that. Where did this come from? Letter that. Because we have given overlap. 20 characters. Not number of words. 20 characters. So where 20 characters will be there, it will overlap. So this is a small program. What does it do to you? It makes you chunk. Why is chunking important? When you make an array in your rag, then whose array will you make?"
+        },
+        {
+            "start": 1667.1,
+            "end": 1687.79,
+            "text": "We will make an array of chunks. We will not make an array of full text. This is a novel, right? We will not make an array of full text. We will make an array of every chunk. Before that, you will have to learn how to make a chunk. So, experiment on this. You can write whatever you want. Write your own chunk. You can write your own chunk. You may think that we will do it on full stop. Write it on full stop in the paragraph."
+        },
+        {
+            "start": 1687.79,
+            "end": 1716.69,
+            "text": "In paragraph, we have put full stop here. Now what will happen? Every line will become a chunk. Do that and see. If someone thinks that it will not work with full stop, then we will do comma. Put comma here. What is paragraph? Is there any way to identify paragraph? We put next line here. Put anything. According to you, you put anything separated. If someone is coding, then we will do this. Curly bracket. This open one. Means, where one curly bracket will end, we will do chunk there. You can do it."
+        },
+        {
+            "start": 1716.69,
+            "end": 1731.79,
+            "text": "So this is all trial and error. While learning trial and error, you will come to know that this chunk was not made, it was made from that, we will use that one. How will we come to know this? Rag evaluation, which we will study tomorrow. Thank you very much for watching. And meet you in the next lecture. Let's go."
+        }
+    ]
+}

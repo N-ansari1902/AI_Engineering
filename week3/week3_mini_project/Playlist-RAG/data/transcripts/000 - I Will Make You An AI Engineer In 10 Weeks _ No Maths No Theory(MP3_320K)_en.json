@@ -1,0 +1,69 @@
+{
+    "audio_file": "000 - I Will Make You An AI Engineer In 10 Weeks _ No Maths No Theory(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 255.637,
+    "segments": [
+        {
+            "start": 0.56,
+            "end": 28.93,
+            "text": "You must have taken the course of Andrew NG for machine learning AI. 90% of people have taken it. We have also taken it. You must have started it. You must not have finished it. This is a guarantee because the same happened with me. What happened in the beginning is that you took the course. What course did you take? You took the course of AI. You will get so much fun and interest. Then after that he started teaching Maths. After that, Maths, Statistics, Formula, Integration, Differentiation. I don't know what all he gave. There the whole game ended. The whole interest went away. I mean, I felt that when I didn't understand the math of 12, then how will I understand it for an hour?"
+        },
+        {
+            "start": 28.93,
+            "end": 42.5,
+            "text": "For those who don't know me, my name is Pratyush Narayan. I work as SD2 in Makamai. My domain is networking. But for the last 5-6 months, we have been studying AI, LLM, RAG and working in the company. Now see."
+        },
+        {
+            "start": 42.5,
+            "end": 63.01,
+            "text": "90% of the courses available nowadays, whether it is free or paid, have two problems. Either it becomes so heavy on Maths that the students feel that they should have studied Maths instead of Coaching. Or it becomes so light that they show you a demo of LimeChain or N8n."
+        },
+        {
+            "start": 63.01,
+            "end": 83.84,
+            "text": "Both of these won't work if you want to become an AI Engineer. First of all, the AI Engineer you want to become doesn't mean that you will go to Anthropic and develop Claude's new model. No. The person who is developing the model in Anthropic is not doing it as a child of BTech. They won't let the child of BTech do it. They are doing it. They have been doing it for 15-20 years."
+        },
+        {
+            "start": 83.84,
+            "end": 93.86,
+            "text": "Ph.D, Post-doc and whatever they do, they go and develop it. You won't get a job there. You won't get an internship. You won't get a coffee drinker."
+        },
+        {
+            "start": 93.86,
+            "end": 123.17,
+            "text": "The AI engineer you are talking about is not making an open AI model and is making an anthropic model. Other than them, the company that is using AI, the AI engineer they need is the one who uses AI, uses agents, uses LLM, uses RAG, uses VectorDB to make a product in its center and deploy it. That is what the AI engineer means. And we will correct this thing now because you know that"
+        },
+        {
+            "start": 123.17,
+            "end": 143.1,
+            "text": "My problem has not always been with education. We are never against education. We are against the ways of education. There should be a way of education. Most of the people who teach, they teach something by thinking of themselves. No. It is the thought of the children that whether the child will be able to study or not. If the whole mathematics is lost in the beginning, then the children do not study. We know this because we also did not study."
+        },
+        {
+            "start": 143.1,
+            "end": 168.37,
+            "text": "Now, we will teach you the same thing as an Indian student, Indian B.Tech student or BCA student, whichever fresher level job you are looking for. And if you want to go to this field, we will teach you exactly what you need. No Maths, no Stats, we will not teach you any demo. This course will be of 35-40 lectures in which we will teach you R.A.G. which means Retrieval Augment. We will see that later."
+        },
+        {
+            "start": 168.37,
+            "end": 190.34,
+            "text": "Vector DB, MCP, Deployment, LLMs, Open Source LLMs, API LLMs. We will teach you everything. We will prepare you for any AI interview of any company. This is what we think. Now, we will not be able to promise you anything. See, we cannot promise you a job. We cannot promise you a certification because I do not have any company. We will not be able to promise you that your..."
+        },
+        {
+            "start": 190.34,
+            "end": 219.57,
+            "text": "35-40 lakhs package will be required after 2 months of studying. We can't do all that because they are all lies. What can we promise you? We will teach you the education required to know this package. There can't be any promise beyond that and we shouldn't do it because we don't want to lie to you. Now, what do you need for this? You don't need anything. You need a pen, a rough copy, a laptop and a little consistency."
+        },
+        {
+            "start": 219.57,
+            "end": 246.08,
+            "text": "Rest, you will never feel that something is more, something is less, you will not feel anything if you don't know anything yet. I mean, you will know simple errors, right? That's all you need, you don't need anything else. Okay? So, you will never feel that something is very boring. We will never let you feel that. This is my promise. So, subscribe to the channel and we will meet soon and start. We are planning for this. We are making a module for this. We are reading it ourselves. Okay, we don't know the whole thing, but..."
+        },
+        {
+            "start": 246.08,
+            "end": 255.47,
+            "text": "Whatever we will study, my goal will be to transfer it to you as it is in a very easy language. So subscribe and see you in the comments if you have any doubt."
+        }
+    ]
+}

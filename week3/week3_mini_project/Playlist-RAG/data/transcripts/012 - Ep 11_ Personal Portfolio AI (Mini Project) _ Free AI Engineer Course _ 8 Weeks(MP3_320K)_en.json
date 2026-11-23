@@ -1,0 +1,389 @@
+{
+    "audio_file": "012 - Ep 11_ Personal Portfolio AI (Mini Project) _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1872.949,
+    "segments": [
+        {
+            "start": 0.4,
+            "end": 24.94,
+            "text": "Hello guys, welcome to this video. Last time we gave you some homework. So today we will make our project 80% of week 2. Because there are two parts in this project. One is the back-end part and the other is the front-end part. So if you have come for the first time from Instagram, then please watch the whole series. Otherwise, don't watch it. There will be no benefit. Now, what was our goal? When we started, our goal was that"
+        },
+        {
+            "start": 25.1,
+            "end": 43.82,
+            "text": "a portfolio AI website like ChatGPT in which HR can go and ask questions about you and give honest and correct answers according to your resume and data. After this, HR can paste job description and tell you a score whether this candidate is good or not. This was our goal."
+        },
+        {
+            "start": 44.05,
+            "end": 67.92,
+            "text": "Now there will be two parts in this and we will teach you how to make it from scratch and we will also explain to you what is happening every time because it is very important that you understand. If we wanted, we would have given a code and you would have copied the code, but it is very important to understand that when a project is made, how it is made, how it works in the real company. So you guys make the project in a very different way, but in the real company, the project is made in a different way."
+        },
+        {
+            "start": 67.92,
+            "end": 93.46,
+            "text": "So today we are going to show you how to make a backend. In any project there are two parts, backend and frontend. Frontend is the frontend of the chat GPT website. You don't know what the backend is. So today we are going to show you how to make a backend because in one lecture it will be too much. So what is the goal? There should be a website, HR questions should be asked, etc."
+        },
+        {
+            "start": 93.46,
+            "end": 116.61,
+            "text": "To make a backend, you need to understand some things. Whenever you go to any AI website, like chat GPT or cloud, you feel that you are typing on it, you are getting the answer, it is very good, but what is happening? What is happening inside it? Until you don't understand that, you won't be able to make your own one. So see, where does your chat GPT run? It runs on Chrome, on the browser, it is a website, it is a general website."
+        },
+        {
+            "start": 116.61,
+            "end": 137.07,
+            "text": "ChatGPT will also have its own Python script. Like what we were doing till now, we make a Python script every day where our LLM runs and you get a response. So ChatGPT will also have its own Python script where ChatGPT will be run by some logic. What is the code? I don't know, but it will happen."
+        },
+        {
+            "start": 137.07,
+            "end": 157.44,
+            "text": "Now when you write something in a browser, then you can say that chat GPT is written in Python. The main code of chat GPT is the code that asks questions to the model and does streaming pass. Whatever it does is the code of Python. Your browser does not understand Python. What is your browser?"
+        },
+        {
+            "start": 157.44,
+            "end": 186.93,
+            "text": "When you go to Chrome, you write HTTPS Chrome.com. You write Chrome.com, it will appear on the top. When you read the whole URL, it becomes HTTPS. This is a protocol. Browser neither understands Python nor C++ nor Java. Browser only understands HTTP format. What is HTTP generally? It is a request-response type thing. Your browser can only send you a request on any machine."
+        },
+        {
+            "start": 186.93,
+            "end": 216.38,
+            "text": "Who is Pratyush Narayan? So this is a request. Who is Pratyush Narayan? So this string can be sent to the browser. This is called HTTP. A request and response. That means the browser can send a request. If there is a response, it can show you. But where chat GPT is written, it is written in Python. Your Python does not understand HTTP. Python understands Python. That means when will the Python code run? In Python code, if you run with the syntax of Python, it will run. It does not understand HTTP, DTP."
+        },
+        {
+            "start": 216.38,
+            "end": 245.47,
+            "text": "So there is a problem here. ChatGPT is running on the browser. What does it understand? HTTP. HTTP means Request Response Format. Okay. Where is the Python code running? Python doesn't understand this. Python understands Python. So tell me, when you write something on ChatGPT, how does it reach that script? And how do you get the answer of that script? Something should happen, right? Because both don't understand each other's language. You understand it like this. You have gone to a hotel to eat. One is the chef."
+        },
+        {
+            "start": 245.47,
+            "end": 259.71,
+            "text": "He is a direct chef. Now you must have seen in some shows or movies that people order steak. Steak means chicken steak or whatever steak is there. Now there are some things in it. Steak is well done, medium rare, rare, fully done."
+        },
+        {
+            "start": 259.71,
+            "end": 287.81,
+            "text": "what this means is that how much it should be cooked these are the technical terms of cooking that well done, medium rare steak is what we need these are the technical terms of cooking the chef understands but suppose we went to the restaurant for the first time and someone asked us how do you want the steak? do you want well done or medium rare? so we don't understand all this how will we say that we want medium rare? if someone will explain the meaning of medium rare then we will be able to say it so this is the same problem that we don't need the technical term of cooking we can tell in general language that"
+        },
+        {
+            "start": 287.81,
+            "end": 301.23,
+            "text": "I mean cook it well or burn it a little but the chef doesn't understand this general idea. He is asking us what exactly do you want? How will we communicate with him? Same problem. So what does a hotel do for this?"
+        },
+        {
+            "start": 301.23,
+            "end": 321.57,
+            "text": "A waiter stands up. The waiter understands both languages. The waiter is a translator. The waiter understands the language of my Aam Bolchaal. And the waiter also has the knowledge of technical cooking terms. So what will happen is that when we go, the waiter will come and ask us, how do you want it? So we will say, how do you want it? Cook it well. It should be a little burnt. So the waiter will say, okay, understood."
+        },
+        {
+            "start": 321.57,
+            "end": 340.08,
+            "text": "What will the waiter explain to the cook? That he will explain the steak according to the cooking technical terms. The waiter understands my language and gives it to the cook. This is called API. Application Programming Interface."
+        },
+        {
+            "start": 340.08,
+            "end": 364.7,
+            "text": "Every modern AI website runs on the same API. When you write something on cloud, you write it in English. Now the browser cloud will make an HTTP request that we need its answer. There will be an API in between which will convert the request of cloud in Python. It will take it to the Python script."
+        },
+        {
+            "start": 364.7,
+            "end": 373.86,
+            "text": "will be executed there. The answer generated from your Python will be brought back to the browser and the browser will generate and show you that this is the test."
+        },
+        {
+            "start": 373.86,
+            "end": 396.05,
+            "text": "So the middle man, the middle man, the API, the message is doing here and there. This is called API. So people do a lot of web development courses, they don't understand what we are doing. As much as you read these frameworks, read fast API, read Django, read Flask, what happens? This is all API. It is a way to make the browser and Python code talk."
+        },
+        {
+            "start": 396.05,
+            "end": 424.42,
+            "text": "That's why API is important. Do you understand or not? Otherwise, how will the communication between the two be? For example, a code is written in Java. Now there are different APIs for different languages. For Java, there will be an API of Java. In Python, there is a fast API. There is Django. So there are different varieties of APIs. So this is the importance of API. And in this project, what will we do? First, we will make our backend. What does it mean to make a backend? We will prepare our Python script. And we will create a fast API."
+        },
+        {
+            "start": 424.42,
+            "end": 452.86,
+            "text": "It is the most widely used API. It is very easy to use. By using a fast API, we will check whether it can talk to the browser or not without front-end design. We are going to move forward in this direction. This disclaimer was very important to explain to you. If someone asks in an interview, what is an API, then the students get blank. They don't understand what an API is. Let's remember the full form. No, don't remember the full form. API is a middleman who sends the message here and there. Do you understand? Okay, now let's move forward and we will explain to you."
+        },
+        {
+            "start": 452.86,
+            "end": 482.43,
+            "text": "Come, let's start in the laptop. Now you understand what API is. Let me show you how it is made and started. First of all, make a new folder. We are in week 2. First of all, go to week 2 and as soon as we make a new folder, like uvinit, make a folder by doing hire me ai. So when we made a folder by doing hire me ai, this is done. Now go to this folder. Come, let's go to it. First of all, what do we do here? uvi, venv and python."
+        },
+        {
+            "start": 482.43,
+            "end": 509.98,
+            "text": "And 3.11. It's done from here. And activate this too. Activate this too. We have activated this. Very good. After that, we will add the necessary things. If you don't understand, we will add UV. Now look at this. What are we adding? Look. Firstly, we are adding fast API in the new one. I have told you that we are using fast API. What is UV con? You didn't understand UV con. Look. Where does your website run? Consider this as your website is running on Chrome."
+        },
+        {
+            "start": 509.98,
+            "end": 539.44,
+            "text": "So your fast api basically makes your python file an application. Application means when you see a website, it makes it an entire application. The server on which it runs is called uvcon. uvcon runs your fast api application on your machine. What does application mean? Suppose you write a simple python file .py, in that you write sum of two numbers. How do you run it? Python main.py is run like this. When an application is made, suppose you make 2 plus 2 an application."
+        },
+        {
+            "start": 539.44,
+            "end": 557.65,
+            "text": "If you are trying to run an application on a website, then it is called an application. Where will it run? You can't run it by using python main. To show it, localhost is called. How is localhost? It is run by uvconn."
+        },
+        {
+            "start": 557.65,
+            "end": 581.62,
+            "text": "rest, grok, python, what is all this? think about it, this resume parsing work we have already done it in week 1, in week 1 we did it in mini project that parse resume, jd parse, match score, so all this logic was already there but it was in a normal python file, for that also some things were used right? pydantic, pypdf, docs, .env, all these are there so quickly add all these"
+        },
+        {
+            "start": 581.71,
+            "end": 599.42,
+            "text": "Now we will tell you how to do the actual work. Now you are in HireMe AI. A general rule is that whenever you do any application-based work, web development type work or AI development type work, keep a different back-end and front-end folder."
+        },
+        {
+            "start": 599.42,
+            "end": 630.06,
+            "text": "As a rule, you should keep different files in backend as well. But we don't want to confuse you that much. But as a general rule, as a good practice, you should always keep the backend and frontend folders separately. Because the frontend work is different. Frontend is the website that you see. Backend is your main code that runs. Always keep these two separately. So first of all, make two directories. Keep one as backend and one as frontend. What should you keep as one? Frontend. Okay? Now let's go to our backend. Oh man! What will happen?"
+        },
+        {
+            "start": 630.99,
+            "end": 659.49,
+            "text": "Now we will show you what is the meaning of this FastAPI and how it is different from normal Python program. First of all, make a main.py. First of all, what we will do is from FastAPI, import FastAPI. Now we will write a line which will mean app."
+        },
+        {
+            "start": 659.49,
+            "end": 686.06,
+            "text": "The main work of fast API is to make your Python code into an application. App is equal to fast API. Now your application is made which will be run somewhere. Where? It will be run on uvconn. But now imagine a normal website. Imagine my YouTube. When you write YouTube, where do you go? You will see that the URL above is youtube.com."
+        },
+        {
+            "start": 686.06,
+            "end": 710.72,
+            "text": "This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube. This is the home page of YouTube."
+        },
+        {
+            "start": 710.72,
+            "end": 738.43,
+            "text": "It becomes a study with Pratyush and you reach the home page of my channel. Here comes some other content. Okay. Now after reaching my home channel, if someone clicks on my videos, again you will see that your URL changes. If someone goes to my channel and clicks on my playlists, then again you will see that these videos come in the playlists. Any website of the internet works in the same way."
+        },
+        {
+            "start": 738.43,
+            "end": 768.02,
+            "text": "What is this? This is your home page. There is some different content here. If you go to any Padhavit Pratyusha, then there is a Padhavit Pratyusha with a slash in front of your home page. There is some different type of content here. Now if you go into its videos, then you go into the videos with a slash in front of the Padhavit Pratyusha. There is some different type of content here. But who is deciding which content will come on which page? It has to be decided, right? Different types of content means that some person must be sitting and deciding. How does this happen?"
+        },
+        {
+            "start": 768.02,
+            "end": 796.9,
+            "text": "Exactly this thing is called as decorator. So what do we do? We are also making an app like YouTube. Let's say we are making an application like YouTube. I will also have a home page. When my website opens, a home page will open. What should happen after opening a home page? What should be seen in it? What should be the action? How will we decide that? We will decide that by app.get and this home which is the home page of your website."
+        },
+        {
+            "start": 796.9,
+            "end": 822.42,
+            "text": "It is called slash. Those who have studied Linux will know that what is called root directory or home directory? It is called slash. This tells your application that when my application opens for the first time, then what should happen there? For that, you can write your function to tell what should happen. So here we have written definition home."
+        },
+        {
+            "start": 822.42,
+            "end": 841.34,
+            "text": "Home generally returns JSON. So you can write anything here. Here you write return. Return any JSON. Here you write in message. And here we write hire me AI is running. Is running. That's it. That's it. Write this. What is this? What happened? This is your..."
+        },
+        {
+            "start": 841.34,
+            "end": 864.5,
+            "text": "As of now, nothing should happen. As of now, just a message should be printed that HireMeAI is running. You have completed your application. Now, how to run it? I have told you that because it is a fast API application, you cannot run it by typing python main.py."
+        },
+        {
+            "start": 864.5,
+            "end": 892.53,
+            "text": "You can't run this by typing python main.py. To run this, you will need uvcorn. What will you need? uvcorn. How does it run? And what happens after running? We will see how its output is. So that is uv run uvcorn and what is your name? Main's app and slash slash reload. What does slash slash reload mean? We will tell you that too. Let's see. Did all this happen?"
+        },
+        {
+            "start": 894.13,
+            "end": 922.75,
+            "text": "Now you will get a link of a local host. As soon as you click on it, the tab will open. You can see here how it is running. This is the home page of your website. This local host, you can understand it as youtube.com. Because we have not hosted it yet. So this is local host. Means this is running on your local machine. So what is this? This is your home page. This is your home page. The slash we have given here, this is your home page. What is this? This is your home page. If we want,"
+        },
+        {
+            "start": 922.75,
+            "end": 931.44,
+            "text": "We can write one more thing. Let us try one more thing and show you. Assume that we want to make one more thing in this."
+        },
+        {
+            "start": 931.44,
+            "end": 961.25,
+            "text": "what do you want to make? app.get maybe ok we will show that later leave that now it will be too complex but what does it mean to say that this is your home page now what does this reload mean? this reload means that as soon as you change your code this website will be automatically updated what does it mean? see what we say here we have written that AI is running in Pratyush hire now see what is here? Pratyush did not come as soon as you press ctrl s again see here again it reloaded"
+        },
+        {
+            "start": 961.25,
+            "end": 989.6,
+            "text": "Reload it now. Pratyush Hirami is running. So as you change it, you don't have to run it again and again. Leave it running. This is the work of fast API. In which your Python code is developed. In which application or website it is developed. This is happening now because we are not doing anything. But now we will do the actual work in this home function and our backend will start working in real."
+        },
+        {
+            "start": 989.6,
+            "end": 1017.55,
+            "text": "We will show you that in the next part. Let's go. Now let's read our resume. Let's write the pdf parser function here and see if it works or not. What happens? What changes? So first of all, you have to import some more things. What you wrote in your resume will not work with fast API. Import path and import pypdf. Why? Because my resume is here. Now put your resume in the backend folder."
+        },
+        {
+            "start": 1017.84,
+            "end": 1046.67,
+            "text": "Now let's add a reading function to this. What does this mean? Who reads the PDF? To extract the text from the PDF after reading the resume, which we did in the previous project as well. That we read the resume and extract the text from it and send it to LLM. Because LLM will not read the PDF directly, it will read the text. So we will extract it. So copy the PDF extraction and the same function that you had written. Same function means, the function of read PDF that we had told you. Copy and paste the same copy and paste here."
+        },
+        {
+            "start": 1046.67,
+            "end": 1075.2,
+            "text": "Same copy paste, what does it take? It takes a path. What does path mean? It will take the name of your resume. Now, this is a function. This is a general function. Will this function get executed as soon as you go to your home page? No. What will be executed when you go to your home page? Only this home function. When you go to your slash page or your home page, go to this page, what will work? Only your home function will work. What you have written above doesn't mean anything. This is a function you have written, right? Read PDF."
+        },
+        {
+            "start": 1075.2,
+            "end": 1104.98,
+            "text": "Where is the call happening function? Call this on your home page. Call this on your home page. What will we say in this? Now see, what will we say in our home page? Resume text. Resume text is equal to. What is this? Read PDF. Oh man. Read PDF. And what will we pass in read PDF? Path. And. Sorry. A big path. And. My. What is its name? My resume."
+        },
+        {
+            "start": 1105.71,
+            "end": 1136.74,
+            "text": "myresume.pdf This is passed. Now, it will be used on your home page because we are calling it from the home function. Now, what you have to do is to print it. Now, you have to print it. Now, you have to print it. And what do we do in this? What do we do? Resume passed. Resume passed. See this. Reload this."
+        },
+        {
+            "start": 1136.74,
+            "end": 1158.9,
+            "text": "resume parsed resume parsed now see here you go here on the terminal notice one thing that where did it print by printing? on the terminal that is python's print statement it was not printed on your website whatever has to happen on the website will happen in this return this is processing, you have printed it for yourself so print was done here Pratyush Narayan is software engineer 2 he does so and so and so and so it was all printed"
+        },
+        {
+            "start": 1158.9,
+            "end": 1187.44,
+            "text": "What is here? Resume parsed. Whatever you return here will be parsed. Now you have learned how to write your function. So this is done. Read the resume. What is happening in the function till now? After reading the resume, you got the resume text. Now come and repeat the LLM work. Integrate the LLM work. Now let's parse our resume text using grok. So remember there was one in day 5. Where was it? Min.py. Let's open it. See this. No, it was not min.py."
+        },
+        {
+            "start": 1189.1,
+            "end": 1218.64,
+            "text": "resume parser.py so first of all add grok in import so replace the whole import with this see the whole import is done as much as you want the import is done grok is done everything is done after that do this load and model see this is done same model is done grok's client is done everything is done now what to do that our parse resume"
+        },
+        {
+            "start": 1218.64,
+            "end": 1248.72,
+            "text": "copy paste your parseResume as it is. Where is parseResume? ParseResume's function. We will copy paste it as it is. As it is. Don't do anything to it. Because we had already written it. It used to do the same thing. It used to return a JSON object with the resume text. Copy paste it as it is. As it is. We will copy paste it and do it here. Where? Below the app. We will write this. Parsing."
+        },
+        {
+            "start": 1249.01,
+            "end": 1278.78,
+            "text": "resume as it is copy paste kiye ab apna pydantic ka jo hum log class banaye the kaha pe class banaye the kahin pe toh upar class banaye hongi as it is utha ke copy paste kar dijiye kaha gaya class haji ye dono class ye dono class as it is utha ke copy paste kar dijiye class experience se leke apna class resume tak as it is utha ke upar me iske copy paste kar dijiye kaha pe apna hum iske upar me copy paste kar deta hai"
+        },
+        {
+            "start": 1278.78,
+            "end": 1309.28,
+            "text": "Everything is fine so far. We have just copied and pasted everything that was written there. These functions are not being called because the home function has not been changed. So your website will remain the same as it was. Now we have made our parse resume. And now there is no need to do anything. We have to paste this resume schema. Copy and paste the resume schema. And save it and see what happens."
+        },
+        {
+            "start": 1309.28,
+            "end": 1341.18,
+            "text": "Reload it. Okay. Everything is fine till now. Now let's use it. Now where will we use it? We will use it in our home function. Now what is our home function doing? It is taking resume text. Now print resume text is not required. Now what will we do? Yes. Now we will do resume is equal to parse resume resume text and print this. It is finished. Reload it. Name model is not defined."
+        },
+        {
+            "start": 1341.18,
+            "end": 1374.4,
+            "text": "Can't model is not defined. Model is not defined where where where where where where. Okay okay okay. Model is capitalized. Let's make it small. Okay. Done. Reload it. See. Convert to JSON is done. My whole resume has been converted to JSON and printed. Home function is still the same. Nothing has changed in home function because in home function, what return are we printing on the website? We are printing this on the website. We are printing this on our terminal."
+        },
+        {
+            "start": 1374.4,
+            "end": 1398.67,
+            "text": "Now, how is your program now? All the time jams like taking resume, parsing, converting it into JSON, pydantic JSON, everything has been done. Everything that we did there has been done here. Now, let's go to the next part where we will do it in answer. Where we will make a chat bot and see if we can get the answer by using it or not. Let's see."
+        },
+        {
+            "start": 1398.74,
+            "end": 1425.62,
+            "text": "So till now you have made a lot of things but you are not enjoying it. I mean you are not enjoying it in the website. There is a home page in the website saying that this is the home page. Nothing will happen in that. Now see, what was the real goal? A person can chat, can ask questions from the chat and can get the answer. So that too will have to be made. A different page will have to be made. Like when you open chatgpt.com, then you land here. Chatgpt.com, this is its home page. But as soon as you click on new chat,"
+        },
+        {
+            "start": 1425.62,
+            "end": 1447.38,
+            "text": "so you can do chatgpt.com a c e d b b b b five five it will land here what is this? this is his new chat this is his new chat page so we have to make this also then only it will work in end to end so let's make this ok now see first of all make the function what is the function? see what is your work?"
+        },
+        {
+            "start": 1447.38,
+            "end": 1467.23,
+            "text": "Question will come in string format. Someone will have to read that question. And this json resume will have to be read and given its answer. So first of all, let's make its technology. So first of all, whenever you get that."
+        },
+        {
+            "start": 1467.23,
+            "end": 1493.34,
+            "text": "If there is a request from there, then what will the request contain? One question which will be in string format. For this, let's make a class. See, we have made a class. What is this? This is a chat request. When a person will type there, who is Pratyush Narayan, then he will ask a question. And that question will be of which type? It will be of string type. Okay. Now, let's write another function whose name will be askCandidate or askAI or anything else."
+        },
+        {
+            "start": 1493.34,
+            "end": 1510.61,
+            "text": "What will be its work? That person will take this question, this string and will take your resume's JSON object and will combine both of them and answer using an LLM. Means that function will look like this, that function will look like this. Now see what is this function doing? What is this function taking?"
+        },
+        {
+            "start": 1510.61,
+            "end": 1527.18,
+            "text": "it is taking questions in spring format and resume is taking in json format this system prompt is written which tells it that you are such and such AI assistant you have this information available and you have to answer like this and"
+        },
+        {
+            "start": 1527.18,
+            "end": 1556.46,
+            "text": "What is in the user prompt? The person who will ask the question. The system prompt has a system. Whatever question came from the user prompt, you have to return your answer by doing this. So these two things are ready for you which you have to use. But now you have to make a new page in your website and in your application that will do this. Let's make a page. To make a page, just like you made a home page, this will also be made. But one important distinction. See this."
+        },
+        {
+            "start": 1556.46,
+            "end": 1579.55,
+            "text": "We will call this chat. Now, what is the difference between this line and this line? This one takes the root path and this one takes the chat path. It is fine till there. But, here it is written get and here it is written post. What does this mean? Get is used for both the request and response. But, in get, there is nothing in the request. You just give some response from your mind."
+        },
+        {
+            "start": 1579.55,
+            "end": 1602.5,
+            "text": "In a post, a request comes from there and a response is given after reading it. What does this mean? When you type chatgpt.com, then chatgpt.com opens a home page for you. You hadn't written anything there. But when you go to a chat of chatgpt, when you write something there, you are sending a request. You are sending the question string there. The response comes from there."
+        },
+        {
+            "start": 1602.5,
+            "end": 1628.3,
+            "text": "If you write GET here, then it will not work because you have to give the answer of its request. If its request changes, your answer will change. But this doesn't change the homepage. The homepage of YouTube will not change according to you. You will not be given a chance to ask anything. That's why you have to write POST here. What do you have to write? You have to write POST. Now, what will happen when this chat page opens?"
+        },
+        {
+            "start": 1628.3,
+            "end": 1656.98,
+            "text": "It will be what you want. Make a chat function. What will the chat function take? It will take the chat request from there. Now, what is the work of this person? First of all, we will copy the one written in the home function here. After that, we will copy the one written in this here. See, both are copied. Now, what will it do?"
+        },
+        {
+            "start": 1656.98,
+            "end": 1681.31,
+            "text": "Answer is equal to ask a candidate using whatever request was received, whatever the question was. What will be the question? There will be some string. Or using this resume. Now you have taken out its answer. Now you have taken out its answer. What will happen on this website? See this. Answer, answer. This is your chat ready. This is your chat ready. How will you open it? This is the home page. This is the home page."
+        },
+        {
+            "start": 1681.31,
+            "end": 1704.3,
+            "text": "This is the home page. But if you go to the chat. Let's go to the chat and see what happens. Let's go to the chat. The method is not allowed. Why is this happening? Let me tell you. Go to the docs. Oh sorry, there is no docs. Go to the docs. Go to the docs and see the chat."
+        },
+        {
+            "start": 1704.3,
+            "end": 1732.1,
+            "text": "Now, how will this work on Docs? This is auto-generated. That's why Fast API is used because Docs page is auto-generated. Now, the post method that you have written here, you will get it in Docs. But, how is it tried? It is tried like this. Look, open the post method. Look here. In this, say try it out. Try it out. Write your question here. Means, does Pratyush know networking?"
+        },
+        {
+            "start": 1732.1,
+            "end": 1754.94,
+            "text": "Execute. See what happens. Loading. Everything is running inside. See the response. Yes, Pratyush has experience with networking listed among its... Where did this answer come from? This answer came when you went to the chat and requested a post. As soon as you requested a post, where did that request come from?"
+        },
+        {
+            "start": 1754.94,
+            "end": 1783.71,
+            "text": "chat function. What did he do? He sent it to your ask candidate. The answer that came from there, he is printing it and giving it to you. He is printing it and giving it to you. Do it one more time and see. Now suppose we will do what we don't know. Just produce no AI. Try to execute this. Try to execute this. See what happens. Let it happen. Let it happen. Let it happen. It came. I don't have enough information to answer that. Why? Because I have not written AI in my resume. So he is saying that I don't have enough information to answer that."
+        },
+        {
+            "start": 1783.71,
+            "end": 1793.04,
+            "text": "This is how things work. So this whole thing, you have made a mini backend application and have seen that it works end-to-end."
+        },
+        {
+            "start": 1793.04,
+            "end": 1822.69,
+            "text": "In the same thing, when someone writes a frontend, then the work that you are doing here, you do the same work in the website and the same work happens except that you get a website in the frontend and you don't need to try it out in the frontend. There you write in your box, the same request comes. Where? In your chat API. This chat endpoint is connected. Suppose you are making it with React, then it gets connected with it and the work after that is completely the same."
+        },
+        {
+            "start": 1822.69,
+            "end": 1838.58,
+            "text": "Do you understand or not? How will the home page of the website be? This home page is connected to your frontend. So whenever a website opens, what is written in the home is the same. What is written in the home is exactly the same. So this is how you..."
+        },
+        {
+            "start": 1838.58,
+            "end": 1856.88,
+            "text": "We have made the first part, we have made the backend, means you have seen what is going on. We know that fast API will be a little doubtful, it is a little complex, we also do not know that much, but it is fine. Normally this is the concept. Please see it, experiment in it according to yourself, do trial and error, do whatever you want."
+        },
+        {
+            "start": 1856.88,
+            "end": 1872.95,
+            "text": "Make a different page and see. Make a lot of post requests. Do whatever you want to modify it. We will see in the next lecture how to make a frontend and how to deploy it by connecting it. Till then meet you and if you have any doubt then please ask."
+        }
+    ]
+}

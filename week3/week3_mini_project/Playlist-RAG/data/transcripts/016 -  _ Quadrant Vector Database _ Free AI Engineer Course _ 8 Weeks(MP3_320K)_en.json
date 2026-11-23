@@ -1,0 +1,374 @@
+{
+    "audio_file": "016 -  _ Quadrant Vector Database _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1859.173,
+    "segments": [
+        {
+            "start": 0.53,
+            "end": 27.73,
+            "text": "In the last lecture, we had made a fully ragged system with embeddings. First, we made a ragged system without embedding, a useless retrieval function, then embedding. But after that, where is our knowledge? It is in the same code, in a Python dictionary. In the last part, we told you that there is a lot of problem. In this lecture, we will integrate the quadrant in our ragged system."
+        },
+        {
+            "start": 27.73,
+            "end": 46.82,
+            "text": "What is a quadrant? A quadrant can be understood as a vector DB or vector database. Before we get into the quadrant and see what happens in it, we will be asked some questions in any interview or any RAG related interview. First of all, you will be asked why vector DB? Why vector DB?"
+        },
+        {
+            "start": 46.82,
+            "end": 71.28,
+            "text": "Why embeddings? We have already got the answer. Why embeddings? Because we want to make the retrieval function smart. What does embedding do? It converts the string into an array. It is easy to match the array. That is why embeddings. But why vector DB? Why not write it in the same code? Why learn quadrants? Why learn different vector DB software? What was its answer? Its answer was first of all"
+        },
+        {
+            "start": 71.28,
+            "end": 99.54,
+            "text": "In your Python code, it is fine if you want to have a knowledge base of 7 lines or 10 lines. But as soon as your knowledge base increases, your knowledge base will increase in size. First, your knowledge base is of 7 lines. It can be of 700 lines somewhere. In some company, it can be of 7 million lines. So, as soon as the knowledge base size increases, you will have some problems. First of all, time. What is time?"
+        },
+        {
+            "start": 99.54,
+            "end": 124.86,
+            "text": "What did the retrieval function do? Let's say there are 7 lines written. What did it do in each line? It took out the cosine similarity. What did it take out? Cosine similarity. And the line of top 2 cosine similarity returns to you. It is going on every line. So what is this? This is a linear search. This is a linear search. That you are going on every line and taking out the score. What will happen with this?"
+        },
+        {
+            "start": 124.86,
+            "end": 153.58,
+            "text": "When you are running on the knowledge base of 7 lines, then it becomes instant. You don't even know that it happens within ms or nanosecond. But for example, if you start running on the knowledge base of 10,000 lines, that means you have 10,000 vectors, then how much time will it take? It is possible that it will take you 1 second. You have a database of 1 million lines, that means you have a database of 10 lakh lines. You have stored 10 lakh vectors. Then how much time will it take? It is possible that it will take 30 seconds."
+        },
+        {
+            "start": 153.58,
+            "end": 165.63,
+            "text": "This is just for searching. This is for searching for every query. It will take the same time to make its embedding, to make its embedding. But that's a different matter. Embedding should be made in this too, but"
+        },
+        {
+            "start": 165.63,
+            "end": 192.77,
+            "text": "In search, the linear search that goes to every vector, query and get the cosine similarity of this vector and in the end return the top k. This will take time. So 30 seconds is not acceptable. Imagine 30 seconds. You are asking everything from chat GPT, it is taking at least 30 seconds. So the user will get frustrated. It doesn't work in reality. So the first reason is time. Our Python code cannot do this. The second reason is not just time. The second reason is"
+        },
+        {
+            "start": 192.77,
+            "end": 216.37,
+            "text": "Persistence. Yes. Persistence. What is persistence? What is persistence? Suppose we are running our code on our laptop. The electricity in my house is cut. The electricity in my house is cut. Now what will happen? When the electricity comes back, we will have to run this program again. Now what will happen? Again this 10 million line embedding will be made. Again this embedding will be stored somewhere."
+        },
+        {
+            "start": 216.37,
+            "end": 244.94,
+            "text": "What does this mean? As soon as the electricity goes, the whole vector is lost. Assume that it took you 1 hour to make this 1 million vector. As soon as the electricity goes, it will be completely destroyed. Next time when you start, it will take 1 hour again. Why? Just to make that vector. It takes time in embedding, right? In embedding, it says to wait for some time. It took 10 seconds in 7 lines. Calculate in 1 million lines how long it will take. It will take that hour every time."
+        },
+        {
+            "start": 244.94,
+            "end": 272.03,
+            "text": "Persistence. What is Quadrant? Quadrant Persistence. Once you make an embedding and send it to the Quadrant, it will remain there. Whether your laptop's electricity is there or not, you just have to use it. Third challenge. Memory. Yes, memory. Why will we store vectors on our machine? We had told you that to store a vector of 7 lines, 7 KB space or 7 MB space was brought. To store a line of 1 million, 7 GB RAM will be used."
+        },
+        {
+            "start": 272.03,
+            "end": 297.6,
+            "text": "Now how can we store 7GB of RAM in our laptop? Your laptop has 8GB of RAM. So how can we store it in a laptop or a server? So what's the second thing? What's the third thing? Memory. So the first thing is time, persistence and memory. Time, persistence or memory. There are 2-3 more things. Like concurrent access is one thing. What is it? Concurrent. But all this is not that important. It depends on the software. But what is the main reason? Because of these three reasons, we need vector DB."
+        },
+        {
+            "start": 297.6,
+            "end": 325.46,
+            "text": "Now, it's not like that only Quadrant is a vector DB, there are a lot of them. For example, there is a software called Vevolet, which is also like Quadrant. Chroma DB is also a vector DB. There is one called Faiz, which is also a vector DB. And Quadrant. So, what is Quadrant? Quadrant is just a vector DB. Like, LLM is of many types, isn't it? There is LLM of Grog, there is LLM of ChartGPT, there is LLM of Claude, there is LLM of Gemini. Similarly, vector DB is also of many companies. Why are we using Quadrant from this? Because"
+        },
+        {
+            "start": 325.46,
+            "end": 352.0,
+            "text": "There are 2-3 practical things for our course. First of all, there is a free option in this. And there is also pinecone. Pinecone is a very famous thing. First of all, there is a free option available in this. If you use pinecone, then you will not have to pay. You will not get any free access in it. Quadrant gives you up to 1 GB and all your work will be done in it. So first of all, we do not want you to pay to learn. So there is a free option available in this."
+        },
+        {
+            "start": 352.0,
+            "end": 373.17,
+            "text": "It is very easy to use. Easy to write and easy to use. What? Easy to write and easy to use. For example, if we start teaching weevilette, then weevilette has steep learning. What is there in weevilette? Steep learning. To understand weevilette, to use weevilette is very steep. Means, it will take you a lot of time to learn. You will learn the quadrant immediately. You will start using it immediately. You will learn the quadrant by yourself."
+        },
+        {
+            "start": 373.17,
+            "end": 402.99,
+            "text": "If you like work, then you will learn quadrants. So because of these two quadrants, it is not that only quadrants are used, anything can be used. Chroma DB, and what else is there? PG vector, yes, PG vector is also there, but there are some trade-offs in both. For practical reasons, we are using quadrants. It is not that if quadrants give us money, then we promote quadrants, it is not like that, okay? We don't want your work to get money somewhere. So this was the thing that why should we use vector DB? Now let's talk about what is a quadrant. Quadrants say that vector DB is there, but what is it? So see, what is a quadrant?"
+        },
+        {
+            "start": 402.99,
+            "end": 432.48,
+            "text": "A vector database. What? Vector database. Now you must have heard about database. You must have studied SQL in college. So what is SQL? SQL is a database. What is in database? We are talking about SQL database. It has tables. What is it? It has tables. What does tables mean? In tables, it is a table. Now it has columns. Suppose there is a column of ID. There is a column of name. And there is a column of address. So how do things get stored in SQL?"
+        },
+        {
+            "start": 432.48,
+            "end": 457.38,
+            "text": "is stored in a table. How are things stored in SQL? They are stored in a table. So, there are rows in this. For example, ID number 101 and this person's name is Pratyush and his address is Bangalore. 102, this person's name is Sohan and his address is Delhi. So, such tables are stored in SQL. Vector database is also a database but there is no table here. What happens here?"
+        },
+        {
+            "start": 457.38,
+            "end": 481.41,
+            "text": "Collections. We are explaining this to you because you can show a project of a quadrant in an interview but you can be asked what a quadrant is. Tell us what a quadrant is. It comes from top to bottom or you just copy some code. That's why we are telling you. Listen carefully. Like in SQL databases, there are tables. In traditional databases, there are tables. In vector databases,"
+        },
+        {
+            "start": 481.41,
+            "end": 508.02,
+            "text": "Table is called collection. Now what does this table store? It stores rows of text which are rows and columns in the table. What does collection store? Collection stores your vector. Vector means it stores array. The array of embeddings of 384 size. This array stores here. This array stores vector database."
+        },
+        {
+            "start": 508.02,
+            "end": 529.82,
+            "text": "but it does not store only vector like in table vector is its data vector is data which is stored now in table every data is called as row every data is called as row this is row no.1 this is row no.2 and so on and so forth in collection every row is called as point what is called?"
+        },
+        {
+            "start": 529.82,
+            "end": 558.62,
+            "text": "Point is called. Now, there are three things in this point. What are they? There are three things. First of all, the ID of this point. The ID here is the same ID. Suppose its ID is 101. Okay. Second, its actual vector. Its actual vector. This 384 or any size embedding you have made, this is its actual vector here. And thirdly, it is called payload. What is it called? Payload."
+        },
+        {
+            "start": 558.62,
+            "end": 584.03,
+            "text": "What is payload? The actual data of the vector. The data from which the vector is made is the actual data. So suppose this vector is made of some kind of 1, 0, 1, minus 2, minus 3, minus 1, just to tell you that this is its vector. But this vector is made of some data, right? Of some string or of some line. What was that line? Suppose that line was that Pratyush is a good teacher."
+        },
+        {
+            "start": 584.03,
+            "end": 611.38,
+            "text": "Pratyush is a good teacher. This was the actual line from which this vector was made. So what is a row in a collection? A point. There are three things in a point. First of all, the ID of that point. After that, the vector of that point. What vector do you have to store? On which there will be cosine similarity and on which there will be all kinds of things. And the actual payload of that vector. From which data is that vector made? What was the data of that vector?"
+        },
+        {
+            "start": 611.38,
+            "end": 637.94,
+            "text": "on which data did you embed the vector that you got. So these three things are stored in the quadrant. These three things, but why are they stored? You will think that they are not of an empty vector. What is the need to store payload? The need to store payload is that suppose you are making your rag system. Now what is a rag? Retrieval, augmented and"
+        },
+        {
+            "start": 637.94,
+            "end": 664.56,
+            "text": "Generation. There are three steps in RAG. What are they? Retrieval, augmented generation. Retrieval means retrieving data that matches your query from the knowledge base. Who does this? Retriever does the function. Now we are saying that we will not make the function. We will send our entire vector quadrant that you store and you only retrieve and give us the data. For example, what did you do? You prepared a knowledge base."
+        },
+        {
+            "start": 664.56,
+            "end": 688.35,
+            "text": "You have created your knowledge base in your laptop. What is the knowledge base? Suppose this is the data of 7 lines. 1, 2, 3, 4, 5. Suppose this is the data of 5 lines. This is a simple .txt file. This is your knowledge base. Okay. After that what did you do? After that you put it in the embedding, sentence transformer. So now what happened? Every line became one vector. Every line became one vector."
+        },
+        {
+            "start": 688.35,
+            "end": 717.34,
+            "text": "It became a vector. What size vector? 384. Why? Because we are using that mini LLM model. So, it became a vector. Very good thing. Now, you are saying that this is my vector. Now, I will send this to quadrant. I will send this to quadrant. Brother, you store this. What will quadrant do? It will take this vector. Its ID will be 101. And the name of this vector is V1. And its actual line will also be stored. Line 1. How will this vector do? 102."
+        },
+        {
+            "start": 717.34,
+            "end": 745.84,
+            "text": "v2, and its actual line. And let's assume that up to here, 105, v5, and line 5. This quadrant is stored. What is every thing? Every thing has a point. This is point 1. This is point 2. And so on and so forth. So, this quadrant is stored. Now, you write your retrieval function. And you say that we are not our own. We are retrieval, from which we get context. Retrieval function means context function."
+        },
+        {
+            "start": 745.84,
+            "end": 768.85,
+            "text": "which top two lines match with your query. This is what retrieval means. Which two knowledge lines match with your query. This is retrieval. Now you send your retrieval to this quadrant. What will quadrant do? Quadrant will take two things. Quadrant will take the vector of your query. After that what will quadrant do? It will take the vector of your query"
+        },
+        {
+            "start": 768.85,
+            "end": 797.2,
+            "text": "will do cosine similarity with these 5 vectors. Not by doing one by one, I will tell you later how not by doing one by one. It is done by a good method. But in the core, means what is doing in the core? Quadrant is doing this only. With your query vector, cosine similarity of 5 and top 2 will be selected. Assume that quadrant is selected that according to your query, which are the top 2 vectors? One is v1 and one is v5. Now you have to return quadrant to them. But quadrant will"
+        },
+        {
+            "start": 797.2,
+            "end": 819.95,
+            "text": "If it returns only vector, v1 or v5, then what will you send in your LLM? You have to send actual context line in your LLM, right? You have to send actual knowledge line in your LLM, then only LLM will read it and answer your query. If you send vector or array in your LLM, then LLM will not understand what to do with this vector."
+        },
+        {
+            "start": 819.95,
+            "end": 845.12,
+            "text": "LLM will read an array and will not give you the answer of how many vacations you will get. You will have to give it two lines. That's why it will read it. LLM is text-based. Then you will have to do the same in LLM as well. You will have to convert this vector and do something. That's why Quadrant keeps this payload stored. For this purpose only. When Quadrant is sending you its top two results, then it will send you both those things. It will also send you your vector."
+        },
+        {
+            "start": 845.12,
+            "end": 868.26,
+            "text": "And it will also send you the actual line of that vector. That this is the actual line of that vector. What will we pass in LLM? Not vector. Line. We will pass both lines. We will pass both lines. What will happen by sending vector or array in LLM? LLM is a text based machine. Send a real line in it. That is why quadrant works like this. So did you understand the whole thing? How does it work? Listen again. First of all, what did it say?"
+        },
+        {
+            "start": 868.26,
+            "end": 897.38,
+            "text": "We made our knowledge txt file. After that, we used embedding model and converted everything to array. After that, we uploaded everything to quadrant. How is quadrant storing them? Point wise. What happens in point? There is ID, vector and payload. It is a very good thing. We wrote a simple retrieve function. What happened in that? We sent our query vector to quadrant. What did we tell quadrant? Give us top two results."
+        },
+        {
+            "start": 897.38,
+            "end": 926.48,
+            "text": "Quadrant internally what did you do? You took your query vector, run cosine similarity, in all the points in its collection, you took out the top two vectors and what did you send? Top two vectors and their payload, means and their line. You sent this line, who did you send both the lines to? You sent your LLM. What did LLM do? It read the line and you got the answer of your query. This is the whole rag using a vector database."
+        },
+        {
+            "start": 926.48,
+            "end": 943.57,
+            "text": "We will show you the code of this today but there are a lot of things left in it. We have learnt a lot of tuning in LLM. We have learnt temperature in LLM. We have learnt a lot of things like what is its response format. We have learnt a lot of parameters basically. There are a lot of things in quadrant too."
+        },
+        {
+            "start": 943.57,
+            "end": 967.98,
+            "text": "What are its parameters? You can do a lot more in quadrant. You can do category. You can select algorithm in quadrant. Like we told you that it doesn't check line by line. You were also checking that. So what will be the work of quadrant? Quadrant HNSW. HNSW is an algorithm. You can use that. Or there are many other things that can be done in quadrant. We will do all that slowly. We don't want to scare you in one go."
+        },
+        {
+            "start": 967.98,
+            "end": 991.86,
+            "text": "In the simple terms, quadrant is integrated in your code. But how will we write all this in code? It is very simple. It is all syntax. You just have to remember the syntax. You will see that it will happen automatically. Come, we will tell you the rest of the things in code. But this is the introduction or let's say how the RAG system works along with a vector database."
+        },
+        {
+            "start": 991.86,
+            "end": 1010.4,
+            "text": "The code is written part by part. As I said, everything is in syntax. No concept or algorithm is being used here. But before starting, remember one thing that you need two things in your quadrant. Remember, when we set up the first day, we made two things for you. Quadrant URL and Quadrant API Key."
+        },
+        {
+            "start": 1010.4,
+            "end": 1039.78,
+            "text": "Your Quadrant would have expired at that time. It was emailed that it has been deleted. If you don't use it, it will be deleted. What you have to do is the same thing you did that day. Go to the Cloud Cluster of Quadrant. Go to the Cloud Cluster of Quadrant and show your cluster ID and API key. Let me show you. Let me show you. See this. See this. Go to the same website. Click on another cluster. After that, what will you get? Endpoint of your cluster. Endpoint. Okay?"
+        },
+        {
+            "start": 1039.78,
+            "end": 1066.03,
+            "text": "and the API of your cluster will be shown at the same time as the cluster was shown at that time. Where do you have to paste those two? In your env file. How in env file? Quadrant's URL and Quadrant's API key. Quadrant's URL and Quadrant's API key. See this URL. URL will be your end point in this way. Yes, this will be your end point and that will be your API key. Okay. So do that work or else it will not work."
+        },
+        {
+            "start": 1066.03,
+            "end": 1094.59,
+            "text": "and after that to import what do you need in UV add? you need all these things in UV add rest of them are same, grok is same, python.env is same sentence transformer is same for kaiqi embedding and you need to add quadrant client qdrant-client so we have already added it so it will tell us to add it now see first of all you have to import all these things see what new things are imported in this"
+        },
+        {
+            "start": 1094.59,
+            "end": 1116.16,
+            "text": "First of all, this library is imported from the quadrant client. And what do you have to import? Distance, vector parameters, and point structure. Why distance? For cosine similarity. Point structure is to make a point. The point will be made by this. Do you understand? And the rest is the same. Sentence transformer to sentence transformer. Grog to grog. First of all,"
+        },
+        {
+            "start": 1116.16,
+            "end": 1131.01,
+            "text": "make your own variables like grok api key and quadrant url and quadrant api key after that just like we make client for connection with grok you will make client for connection with quadrant"
+        },
+        {
+            "start": 1131.01,
+            "end": 1158.58,
+            "text": "How? Client is equal to this. Give your QDRIENT URL in URL. And give your API key in API key. And print that I am connected to Quadrant Cloud. So, just like there was a connection in GROK, there is a connection here too. This used to happen in GROK too. See, in GROK too, this is how they used to connect. Client is equal to GROK. API is equal to my key. Here too, in the same way, you have made your client. Whose client? Quadrant's client. It is different. LLM's client is different. Quadrant's is different. Okay."
+        },
+        {
+            "start": 1158.61,
+            "end": 1187.41,
+            "text": "Now, we will make a collection in the quadrant. We said that table is called collection in the quadrant. We can give any name. So, we have given knowledge in our collection name. Embedding size 384. Why? Because which embedding model will you use? Mini LLM model. How many size array will it make? 384 size. So, here we have given our embedding size. After that, delete collection if it already exists. Means, suppose you have run it before. That knowledge name collection was made. Something will happen there."
+        },
+        {
+            "start": 1187.41,
+            "end": 1214.7,
+            "text": "remove it and make it again. If you run this program again and again, then it is possible that once you make the knowledge, then you run it again, then again the knowledge. It means that if that collection, if that table, if that data is already with the quadrant, delete it and make it again. After deleting, create the collection. How will we do it? Client, which client? Your quadrant client which was made here. After that, create collection. What all things have to be passed in create collection?"
+        },
+        {
+            "start": 1214.7,
+            "end": 1243.55,
+            "text": "You have to pass collection name. Which collection name? Knowledge. After that, you have to pass vector configuration. What do you have to pass in vector parameters? Two things. Size is equal to embedding size. 384. How many size vectors do you want to upload? 384 size. Write it here. Distance is equal to distance.cosine. What do you want to find out in similarity? Cosine similarity."
+        },
+        {
+            "start": 1243.55,
+            "end": 1257.66,
+            "text": "To find out the similarity of vectors, we said that there can be a lot of algorithms. One simple method can be that if two vectors are similar or not, then it can be that do this, do subtraction in both and take that. That is also an algorithm."
+        },
+        {
+            "start": 1257.66,
+            "end": 1282.05,
+            "text": "Cosine is an algorithm. Let me tell you what it is. Look, in the graph paper, one vector is like this and one vector is like this. So, the angle between these two is found. It is fine. It is just a little. Now, suppose one vector is like this and one vector is like this. So, it is said that it is 90 degrees. It is completely zero. So, the angle of both is 0. So, what is cosine? Algorithm. Which algorithm do you want to use your quadrant when you find a similarity? Cosine algorithm."
+        },
+        {
+            "start": 1282.05,
+            "end": 1310.56,
+            "text": "After this step, your collection is ready. There is no data in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it. There is no point in it."
+        },
+        {
+            "start": 1310.56,
+            "end": 1338.59,
+            "text": "This was the same knowledge in fullrack. Where did we paste this? In knowledge.txt. This is a simple text file. What is simple? Text file. Paste as many lines as you want here. Paste as much as you want in your knowledge base. Okay. How will we load? First of all, we will open knowledge.txt. First of all, we will open files. Okay. After that, we will make documents. What does it mean to make documents? It will make an array. What will it do? It will make an array."
+        },
+        {
+            "start": 1338.59,
+            "end": 1359.63,
+            "text": "it will make an array like this here will be line 1 like this then here will be line 2 like this then here will be line 3 like this and so on and so forth and so on and so forth ok so it will make such a document structure ok so what did it do? it read your knowledge.txt and the structure of the document which was here"
+        },
+        {
+            "start": 1359.63,
+            "end": 1388.37,
+            "text": "You don't need to write a different structure. You write normal text. Python will convert it into this type of list. It's a good thing. After that, what should we do? Make an embedding. Like we made last time. Now, everything is the same. When you made the last program, you had that documents list in your Python program. What happened here? You made your document list with file handling. Now, you have that document. Now, what will you do? Make an embedding. What did you make? Make an embedding."
+        },
+        {
+            "start": 1388.37,
+            "end": 1417.09,
+            "text": "Model. Which model? This model. How many size vector will it produce? It will produce 384 size vector. After that, embeddings is equal to model.encode documents. If you have 6 lines of every line, then you have 6 arrays ready. Very good. So, what all has happened here? Collection has been made in quadrant. Arrays are ready of your knowledge base. Now, create quadrant points. What is points? ID, vector and payload."
+        },
+        {
+            "start": 1417.09,
+            "end": 1445.6,
+            "text": "Now, what is happening here? We are going to every array of embeddings. Meaning, there are 6 arrays in embeddings. There is a loop on every array. After that, what is happening? Point is equal to point struct. What is the first thing that comes in point? ID. ID is equal to i plus 1. For example, i is 0 here. So, what will be the first ID? ID is equal to 1. Vector is equal to embedding.toList. Which vector is here? That vector is done. Payload is equal to"
+        },
+        {
+            "start": 1445.6,
+            "end": 1468.43,
+            "text": "Documents i means, suppose you are on this line, then the vector of this line is gone, but the actual line is there in your document. So how many things are there in the point? ID vector and payload. This has become your single point. Now what will you do? Points dot append point. What is this? Points. Array of points. Now what did you do? All six vectors,"
+        },
+        {
+            "start": 1468.43,
+            "end": 1493.89,
+            "text": "converted into a point and stored all the points in a points list. In every point, vector1 with id1 is line1, vector2 with id2 is line2. This is ready. Now we will upload these points to the quadrant. What will we do? We will upload the quadrant. Client.Upsert. What does upsert mean? Upsert means upload"
+        },
+        {
+            "start": 1493.89,
+            "end": 1520.08,
+            "text": "Plus insert, what does this mean? If there is a certain point in your table, in your collection, don't do anything. How will you know? You will know from the ID. If there is not a certain point in your collection, then insert it. So, what is insert? Insert it. And what is upload? Upload it. So, what does this mean? You have mixed these two. You have upsert it. Upsert means, if there is a point, don't do anything. If there is no point, add it."
+        },
+        {
+            "start": 1520.08,
+            "end": 1547.9,
+            "text": "How will it be? In which collection? In the collection of knowledge. Which one? Points is equal to points. Means, pick up all the points and put them there. Where did your data get uploaded? Your data got uploaded in the quadrant. Now, we will write the function of search. Retrieval. The retrieval that we wrote last time. Last time, we were taking out our cosine similarity. We don't have to do it. We have to ask from the quadrant. How to ask? Depth search. What will be passed in search?"
+        },
+        {
+            "start": 1547.9,
+            "end": 1574.03,
+            "text": "Query and top k, how many top results do you need? How many things do you need to match your query? So, we said we need three top sentences. Okay, but how will we tell the quadrant? We will tell the quadrant, see. First of all, query vector. Query vector means make your query array. When the query is array, then array will be compared against array. You can't make the query array against. First of all, make the vector of the query. Okay."
+        },
+        {
+            "start": 1574.03,
+            "end": 1598.77,
+            "text": "Now, results is equal to search quadrant. How will we do? Client.query points. Query points means, for this query, this query vector is similar to this. Which are the top 3 points that you have? What will you pass in this? Collection name. Which collection? Knowledge collection. Query is equal to query vector. For whom? For this query vector."
+        },
+        {
+            "start": 1598.77,
+            "end": 1625.81,
+            "text": "Limit. Limit means we need three results of the top three. And with payload is equal to true. Meaning whatever you return, do it with payload. Don't just return the vector. Return its payload, its actual line too. So that we can send it to LLM. You will do this. What will you get in the result? You will get top three vectors and top three payloads in the result. Now it is very good."
+        },
+        {
+            "start": 1625.81,
+            "end": 1655.39,
+            "text": "after that you can search it and write the query result is equal to search now in every result there will be 3 results now what we will do is we will print the score first score means the score of cosine similarity the more the score means the better the match is after that result.payload result.payload cut text result.payload text because our knowledge is in text format ok now what we will do we will write our asklm we will make a client of grok"
+        },
+        {
+            "start": 1655.39,
+            "end": 1680.22,
+            "text": "In today's LLM, we have to pass two things Question and Context Context will come from quadrant search Question will be your query It will ask you to read the context and answer accordingly Model is written here Now complete rack pipeline What will happen in this? Ask questions, get results, get context How? Get results from payload"
+        },
+        {
+            "start": 1680.22,
+            "end": 1710.22,
+            "text": "and pass the question and context in LLM and print the final answer. So, this is your end-to-end pipeline. Let's run it. Come, let's run it. Let's see what happens. Okay, did you understand? We have been talking for 14-15 minutes continuously. Look, you can see everything, right? First of all, connected to Quadrant Cloud. After that, we have already run it. So, it already had the knowledge. We deleted it. Now, we created it new. Now, there is nothing new in it. After that,"
+        },
+        {
+            "start": 1710.22,
+            "end": 1739.49,
+            "text": "Its vector size is 384 and its distance method is cosine. After that, we loaded 6 documents. From where? By reading knowledge.txt. After that, we made an embedding. Then we uploaded all the documents in the quadrant. How? By making points. Now see, search results. What was our question? How many vacation days do I get? In search, what came first? With a score of 0.480, employees receive 24 days of paid leave per year. See, this is the best result. What was the second result?"
+        },
+        {
+            "start": 1739.49,
+            "end": 1766.72,
+            "text": "Monday and Friday are optional work from home days. This is not related. Employees having 90 day notice period. This is also not related. But because we had asked them to give us 3 days. This is their score. This is their score. You will see that this line's score is 0.41. Which is less than this. This line's score is 0.3. Which is less than this. Which means which is the best line? This is the best line. After that, you have sent it to your LLM. What did the LLM give you as the final answer? You received 24 days of paid leave."
+        },
+        {
+            "start": 1766.72,
+            "end": 1794.54,
+            "text": "So did you understand full end-to-end rag or not? This is how you use quadrant in your program. So what do you need to use quadrant? You don't need anything. You need knowledge base. You have to upload knowledge base. How much top result do you need? All this you have to do in quadrant. Brother, you do it and tell us. In this, you notice that we don't have to write a program of cosine similarity. We don't have to go to every vector. No, you don't have to do anything. You just have to upload every vector."
+        },
+        {
+            "start": 1794.54,
+            "end": 1813.18,
+            "text": "And what will be the benefit of this? Even if we turn off the computer now, your data is stored in the quadrant. You can query the same data by writing the next program. The same collection will give you the answer. So the quadrant will keep your data. If my laptop breaks, then the quadrant will solve the problem of persistence."
+        },
+        {
+            "start": 1813.18,
+            "end": 1838.86,
+            "text": "We are not storing it. It is not being stored on my laptop. The problem of memory is solved. Time is taking less. Every vector is not searched in the same way. Quadrant uses a good algorithm. So, the problem of time is also solved. So, all three problems are solved by using one quadrant. So, go and try this. Tomorrow, we will tell you about the algorithm of quadrant and what other improvements and tunings we can do in quadrant. After that, we will tell you a project which you will make."
+        },
+        {
+            "start": 1838.86,
+            "end": 1859.17,
+            "text": "fully ragged with quadrant, with all the parameters, with a large knowledge base. We will tell you that project after this. After that, the victory will be over. It means half the course will be over after that. Okay. So, you didn't understand anything in this. Tell me. Update the quadrant URL carefully. Your first day has expired. Okay. That's all. So, let's meet in the next lecture. Thank you for watching."
+        }
+    ]
+}

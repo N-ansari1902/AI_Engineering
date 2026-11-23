@@ -1,0 +1,419 @@
+{
+    "audio_file": "007 - Ep 07_ Prompt Engineering in 30 mins _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2160.949,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 24.0,
+            "text": "Prompt Engineering. In India, some colleges have released their own B.Tech for this topic. Prompt Engineering. You must have heard of it. There are many colleges in India. Recently, their B.Tech program has been released. B.Tech in CSE with specialization in prompt engineering. So, people who are watching from B.Tech, there is no need to do B.Tech. What is the simple meaning of prompt engineering?"
+        },
+        {
+            "start": 24.0,
+            "end": 51.86,
+            "text": "It should not be vague. We will teach you in 20 minutes. That is prompt engineering. You should have 6 things in your prompt. If you include these 6 things in any of your prompts, then your prompt will be engineered. So this is what happens. No need to go and do B.Tech anywhere. Or a lot of courses have been launched. Prompt engineering includes Rs. 20,000. There is no need to do all that."
+        },
+        {
+            "start": 51.86,
+            "end": 78.82,
+            "text": "I am telling this because when we did B.Tech, it was a very expensive college, I won't mention the name. It was a very expensive college and they said that they won't do just CSE. My father asked what will we do then? He said that we will do B.Tech in CSE sir and with specialization in business analytics and optimization. We had never heard of business analytics optimization so we also didn't know anything. My father also didn't know anything. We thought okay, let's take it. It cost Rs. 20 lakhs."
+        },
+        {
+            "start": 78.82,
+            "end": 103.28,
+            "text": "and went to college and started to study about business analytics then the teacher comes and says that nothing happens. Suppose you are going from Delhi to Jaipur by bus. Suppose there is a shop of Haldiram nearby. So it will happen that your data will be sent to Haldiram in a company in Delhi. And then Haldiram will start showing you ads that"
+        },
+        {
+            "start": 103.28,
+            "end": 131.28,
+            "text": "Where you are going by bus, there is Haldiram in the bus route, have some Haldiram breakfast and food. We said what is this? What will happen in this? What is the concept of this? He said that nothing like this happens. He did business analytics and optimized it and Haldiram's sales increased. This was the charge. So every semester a teacher used to come. He used to take a new class like this. He used to tell that do you know what happened in Walmart?"
+        },
+        {
+            "start": 131.28,
+            "end": 156.64,
+            "text": "where they used to sell beer, they used to sell diapers as well. So, most of the people who used to go to Walmart to buy things, they used to go there as fathers. So, fathers used to take their diapers and they used to put a beer next to it so that you can enjoy a cup of beer. So, this is what happened. So, what I mean to say is that there is no such thing as a top thing in prompt engineering that you have to study something special for it and you feel that it will be very hard."
+        },
+        {
+            "start": 156.64,
+            "end": 185.23,
+            "text": "Simple logic, simple common sense is what we call prompt engineering. In Hindi, prompt engineering means making your prompt better so that you get good results. That's it. Let's start. First of all, why do we need prompt engineering? First of all, we need to understand why it is important to study. There is a module in the course, so we should study. Why? Why is prompt engineering important? So see, you must have understood one thing in week 1 that whatever the answer of LLM is,"
+        },
+        {
+            "start": 185.23,
+            "end": 208.06,
+            "text": "You give a prompt to the LLM and it gives an answer. The answer can be anything. You must have understood one thing that if you run the LLM again and again. Many people had asked us in the comments that if you run the LLM once, then you get an answer. If you run it again, then you get a different answer. If you run it again, then you get a different answer. This happens because LLM does not have deterministic behavior."
+        },
+        {
+            "start": 208.06,
+            "end": 237.12,
+            "text": "LLM is not a deterministic thing. If you ask one question from it, then it is not necessary that you will get exactly one answer. You try it yourself. Open ChatGPT. Open one tab of ChatGPT. Ask any question from it according to you. Ask tell me about myself. Okay? ChatGPT will give you the paragraph. Open new chat. Ask exactly the same question. Tell me about myself. You will see that ChatGPT gave you a slightly different type of answer. Open the third tab. Ask the same question. You will get a different answer. What it means to say is that the answer of LLM"
+        },
+        {
+            "start": 237.12,
+            "end": 255.1,
+            "text": "It is not a deterministic answer. For example, if you are using a calculator. If you write 2 plus 2 in the calculator, then the answer will be 4. This is the absolute truth. The more you write 2 plus 2 in the calculator, the more the answer will be 4. This is not the case in LLM. If you write 2 plus 2 in LLM, then the answer will be 4. But in LLM,"
+        },
+        {
+            "start": 255.1,
+            "end": 272.62,
+            "text": "You can't predict the exact same behavior. If you ask the same question 10 times, you might get different answers. The problem with this is that when you use it in production, it is good for chat GPT, but"
+        },
+        {
+            "start": 272.62,
+            "end": 302.54,
+            "text": "When you are making an AI agent in production, when we taught you JSON, we told you that the answer of LLM will not be read by a person, a person reads chatgbt. The answer of LLM will go to some other code module and it will work. When we taught you Pydantic and JSON, we told you exactly the same thing that the answer of LLM will go to some other code file or some other function, you will not read it. So it becomes necessary that the answer"
+        },
+        {
+            "start": 302.54,
+            "end": 327.31,
+            "text": "we should be able to make it as stable as possible. There should not be such an answer that the first time we got mango and the second time we got orange. There should not be such a thing. Yes, there can be some deviations here and there. I mean, the first time we got a big apple and the second time we got a small apple. This is how it works. But the first time we got an apple and the second time we got an orange. This cannot work in production. Why not? Because..."
+        },
+        {
+            "start": 327.57,
+            "end": 334.67,
+            "text": "The person who is expecting your answer, who is writing this code, he is writing this code thinking that,"
+        },
+        {
+            "start": 334.67,
+            "end": 361.31,
+            "text": "This answer will come, this answer will come, this answer will come. There can be three types of answers. If you tell it the fourth answer, let's say it expects that from here, let's say your answer expects that a name of some fruit will come. Let's say there is an answer, it expects that from there only the name of a fruit will come. So as long as you are sending apple, mango, orange, it is fine. It will handle in the code. But if you send an answer suddenly, how?"
+        },
+        {
+            "start": 361.31,
+            "end": 383.14,
+            "text": "House is not a fruit. This code will break. That's why the first thing is that we can control our answer as much as possible and make it as stable as possible. This is the first thing. The second thing is that there should be some limit to your LLM. What does it mean to say? Nowadays in every company, you must have seen that there is a chat bot."
+        },
+        {
+            "start": 383.14,
+            "end": 400.77,
+            "text": "Zomato, Swiggy, wherever you go in customer care, it will tell you that you are talking to an AI support assistant or AI bot. That's a good thing. Now tell me one thing, suppose there is a chatbot of Zomato. That is also an LLM, isn't it? Someone must have coded it. Okay. Now the chatbot of Zomato."
+        },
+        {
+            "start": 400.77,
+            "end": 423.57,
+            "text": "If you ask him a question according to your order, he will answer it. You say that my order is late, the delivery guy is not picking up the phone, the food is cold, the chicken is rotten. He answers all this. Now suppose someone goes to Zomato's chatbot, that chat with us, and tells him that you know what, his girlfriend ran away. Answering this is not his job. If your girlfriend ran away, then why did you go to Zomato's chatbot?"
+        },
+        {
+            "start": 423.57,
+            "end": 442.51,
+            "text": "This is your fault, right? But the person who has coded Zomato's chatbot will have to think about what my chatbot is made for. It's not like someone is asking a weird question. Now suppose if there is no security, no measure in it. Suppose Zomato's chatbot wrote in its prompt that the answer"
+        },
+        {
+            "start": 442.64,
+            "end": 468.38,
+            "text": "User's question. Answer's user question. I just wrote a small prompt that whatever the user says, give him the answer. So, in this, it will happen that you will say that my girlfriend ran away from them. So, he will try to make you understand that if she ran away from them, then convince her to focus on her work. Right? Now, suppose someone else started talking nonsense. You were using ChatGPT. You were asking for a code from him in ChatGPT. Suppose that the limit of your ChatGPT ended that day."
+        },
+        {
+            "start": 468.38,
+            "end": 496.45,
+            "text": "What you have done is that you have not increased the limit of ChatGPT, it is free. Now you go to Zomato's chatbot and you are telling Zomato's chatbot that you are using the Python function. Now if that coder had not thought about it, then Zomato's chatbot would have started giving you the code. It would have started giving you the code, it has happened. We are not making this up. In Zomato, it might have happened in some company that what people were doing is that when the subscription of ChatGPT and Cloud was over, they used to open its app."
+        },
+        {
+            "start": 496.45,
+            "end": 525.6,
+            "text": "You will have to understand. In India, if you see people, you will feel that there is a lot of confusion. So what did people do? They went to that app. They are asking him to give the code of Python or C++. And he was giving. Why was he giving? Because in the prompt that was written, it was a very weak prompt. In that, this prompt engineering was not used. Do you understand why prompt engineering should be studied? First of all, you want to stabilize the answer of your LLM a little bit. Every time if you get different answers, then the person who is writing the code will die."
+        },
+        {
+            "start": 525.6,
+            "end": 554.38,
+            "text": "The second thing is that you want to limit your chatbot. Listen, you don't have to fly too much. You can give an order-related answer to this Zomato chatbot. You left your girlfriend and ran away. This is not your job. If you are a chatbot of Domino's, let's say you asked a question to another restaurant on the chatbot of Domino's. We know that we have ordered Popeyes, but we didn't get that order. What will the Domino's guy do in that? He will have to filter all this. Listen, this is not my job. Give some information about your order about Domino's."
+        },
+        {
+            "start": 554.38,
+            "end": 576.72,
+            "text": "In dominoes chatbot, if someone asks you to give the number of the girl standing at the counter. Suppose she doesn't know what to do, she gives the number. This is a security issue. I am telling you this as a joke but this is a real security production issue. Do you understand or not? That is why prompt engineering is very important. Let's move ahead and I will tell you how it is done in a very small way."
+        },
+        {
+            "start": 576.72,
+            "end": 598.54,
+            "text": "So first of all, let's see how bad prompt looks like and then we will fix it by using a hole. So how bad prompt looks like, suppose you are making a support assistant, which we had made in json that you are a support assistant, you have to handle the user's complaint by doing this. So how bad prompt looks like, it will look like this."
+        },
+        {
+            "start": 598.58,
+            "end": 630.0,
+            "text": "it will simply write engineer that this is a user complaint this is a user complaint we are telling that how a bad engineer will write a prompt and here it is written that my laptop is not working my laptop is not working so this is a user complaint so llm will understand that this is a user complaint this is all a problem after that it will write classify this what it has written classify this it has not even written classify it has written handle this what it has written handle this handle this"
+        },
+        {
+            "start": 630.03,
+            "end": 656.05,
+            "text": "This is the entire prompt that the bad engineer will write. Your main target is to classify the LLM. You have to classify the LLM, the user complaint that it may have a billing problem. It may not have a bill generated, it may have lost a lot of money. It may have a technical problem like the laptop is not working. It may have a return problem. It may have a return problem and so on and so forth."
+        },
+        {
+            "start": 656.08,
+            "end": 684.37,
+            "text": "your office would have given you that there can be 5-6 types of problems. Now suppose the code that will handle its output, its work is to send this thing to the appropriate team. It is possible that if there is a billing problem, then send it to the billing team. If it is technical, then send it to the engineering team and so on. Now you write this prompt. This prompt is a very useless prompt because there is nothing in it. This is a very vague prompt. It was called vague. Vague means V-A-G-U-E. Vague means ambiguous."
+        },
+        {
+            "start": 684.37,
+            "end": 714.05,
+            "text": "If you give this LLM and we will run it in the code, the more you run it, the more you will get different answers in different formats. Different format means punctuation will be added somewhere, star will be added somewhere. It means whatever LLM wants, it will do it. It means there is no clear cut instruction in it that what you have to do. It is understood that this is a bad prompt. If you write such a prompt, then the problem of two ways will be the same problem. First of all, it is not stable. It will give you the answer whatever you want."
+        },
+        {
+            "start": 714.05,
+            "end": 743.15,
+            "text": "And secondly, anything can happen in this. If you write a user complaint that marriage is broken, it will handle it too. It should not be done by law. It should not be done by law in an electronic shop. But it will do it because it doesn't know anything. It doesn't know anything. You don't tell anything. So this is your fault. This is not the fault of LLM. If it breaks, then it is your fault that you wrote a bad prompt. There are six steps to fix this. I will tell you the name of the six steps and then I will tell everyone one by one. First, what is the role? Second,"
+        },
+        {
+            "start": 743.15,
+            "end": 773.65,
+            "text": "Constraints. Output format. Task. Constraint. Output format."
+        },
+        {
+            "start": 773.97,
+            "end": 803.36,
+            "text": "The fifth is zero or one shot. We will explain everything. Don't worry. And the sixth is fallback. You should use these six techniques if you want to make your prompt secure and stable. What are they? Roll, task, constraint, output format, zero or one shot, or fallback. When you include these six things in your prompt, you just have to write it. Then you will see how your prompt will become secure. We will explain these six things one by one. Let's go ahead."
+        },
+        {
+            "start": 803.36,
+            "end": 828.11,
+            "text": "First of all, role. What does role mean? It is similar to the system role that we used to study. In role, you tell LLM who are you. But it is not as simple as it seems. Who are you means who are you? In our case, in our example, we will tell you that you are a customer support assistant. It is fine till here."
+        },
+        {
+            "start": 828.14,
+            "end": 857.09,
+            "text": "Your role should be domain-related or responsibility-related. Why are we adding it here? Because people misunderstand role. What do you mean by domain and responsibility in Hindi? What do you mean by domain? Responsibility means what is your job? You can write a role in a software engineering term that you are a senior engineer. You are a senior engineer responsible"
+        },
+        {
+            "start": 857.09,
+            "end": 880.83,
+            "text": "responsible for reviewing code. This is a good role. This is a good role that you are a senior engineer responsible for reviewing code. This is a good role. But if a person writes a role like this, you are a genius engineer. What did he write? You are a genius engineer. This is a stupid thing. Why? Because if he writes a role like this,"
+        },
+        {
+            "start": 880.83,
+            "end": 910.42,
+            "text": "By writing role, the capability or intelligence of the model can never increase. Think about it yourself. If only by writing role, the intelligence of the model would have increased completely. Like here he tried to make him a genius. Now what will he say after this? He will say that he is a genius engineer. And he will say that build GTS 7. This is ridiculous. He is a genius engineer and you are telling him to build GTS 7. This is useless. If you will tell him that you are Pratyush Narayan, teach like Pratyush Narayan."
+        },
+        {
+            "start": 910.42,
+            "end": 935.47,
+            "text": "It doesn't mean that LLM will teach like Pratyush Narayan. Pratyush Narayan can teach like Pratyush Narayan himself. So don't ever write a role in your mind that we will increase the smartness of the model. If this would have happened, if only writing would have increased the smartness, then why would people give money for the newest model of Claude? What we do is we take the free model and write in the role that you are Claude."
+        },
+        {
+            "start": 935.47,
+            "end": 953.38,
+            "text": "Whatever new mythos has come, it becomes a mythos free one. It doesn't happen like that. So by writing a role, you are telling someone that you are stupid. He is not stupid, nothing will happen to him. You tell him, keep increasing his confidence. So always when you write a role, you can write domain or responsibility in it that you are a python developer."
+        },
+        {
+            "start": 953.38,
+            "end": 983.12,
+            "text": "You are a genius Python developer and if you ask him to do something weird, then you won't be able to do it. So in role, you always have to write who you are, what is the domain, what is the responsibility, etc. The second one is task. Task means what you have to do, what exactly your work is. What you have to do means what exactly your work is. In this case, let's assume that what exactly our work is. Classification. What is the work? Classification of issue. Classification of"
+        },
+        {
+            "start": 983.12,
+            "end": 1009.84,
+            "text": "issue karna hai matlab ki issue engineering mein hai technical hai ki billing hai ki return refund hai kya hai bus classification issue ko na solve karna hai na issue ke baare usko kuch nahi karna hai ek kaam denge usko ki bhai tumhara kaam kya hai ek kaam hai bhaiya classification of issue karna hai to task matlab hamesha clear action dije usko tumko solve karna hai ki tumko classify karna hai ki tumko kya karna hai clear clear cut batayenge koi ambiguity nahi rakhenge ok"
+        },
+        {
+            "start": 1010.06,
+            "end": 1040.08,
+            "text": "3. Constraints. This is the most important thing. Constraints provide a boundary to your LLM. Boundary means, the answer of LLM can be 0 to 100 or anything. But will we give a boundary or not? Give an answer of 10 to 15. Its name is boundary. In constraint, you have to write whatever boundary you want. The first constraint can be that issue."
+        },
+        {
+            "start": 1040.08,
+            "end": 1064.38,
+            "text": "It should be classified in three ways. Billing, technical, return. Apart from this, we are not interested in the fourth classification. If there is any issue, you have to classify in these three. You have only three buckets. So what happened? You are binding the LLM. If you don't write this constraint, then the LLM will classify accordingly."
+        },
+        {
+            "start": 1064.38,
+            "end": 1091.2,
+            "text": "is it an HR issue? No, we don't want HR issues, we don't want to delete it. We want to classify it in three types of issues. And, and, if, if, what else can we give as a constraint? We, I mean, you don't want to solve unrelated issues, completely unrelated issues. Completely unrelated issues. Okay, we will tell you this later. We will tell you the completely unrelated one later. So, in a constraint, you can write a simple thing that whatever answer you give,"
+        },
+        {
+            "start": 1091.2,
+            "end": 1105.15,
+            "text": "We are not interested in knowing any other issue apart from these three issues. So constraint bound your LLM. Next is output format."
+        },
+        {
+            "start": 1105.15,
+            "end": 1123.41,
+            "text": "Output format, when we were reading JSON, the JSON episode was completely based on the output format. What do you want? You can tell in this that we want one word answer. We want one word answer. We have told you the constraints above. Billing, technical or return."
+        },
+        {
+            "start": 1123.41,
+            "end": 1151.92,
+            "text": "You have to answer one of these three words. You don't have to put any punctuation. You don't have to put any back and forth story. You have to answer in one word. You don't have to make a back and forth story. What is this called? Output format. When we have JSON. JSON is an output format. So here we don't need JSON. We need the answer of one word. We will send that in the code. Exactly one word. Why did we give it MCQ? There are three options A, B, C. Tell from this. Don't tell anything according to yourself."
+        },
+        {
+            "start": 1151.92,
+            "end": 1178.02,
+            "text": "So this is the output format. The next one is called zero-shot or one-shot or it is called an example. What is it called? Example. Now let's give a real example to LLM. For example, let's say someone says that I have more money deducted than my laptop's price. So this is the billing issue. You have to give the answer in this way. This is called one-shot."
+        },
+        {
+            "start": 1178.02,
+            "end": 1206.85,
+            "text": "If you don't give any example, if you omit it, then it is called zero-shot. Meaning, you are not giving any example to LLM to explain what to do. If you give one example, then it is called that you are giving one-shot prompt to LLM. That brother, look, take it for example. If there is any issue, then you have to answer in one word. So, LLM will understand more. He will try to copy your example. If you give more than one example, you can also give three examples. It is called"
+        },
+        {
+            "start": 1206.85,
+            "end": 1231.02,
+            "text": "Few shots. What do you call it? Few shots. You give 10 examples to LLM. Very good. The more examples you give in detail, the more LLM will understand. Is it right? Okay. Why is it important to give examples? Because many times, when you talk in the real world, you give instructions to people. It's good. But if you give examples and make them understand, then people understand better. For example, when we used to teach you DSA,"
+        },
+        {
+            "start": 1231.02,
+            "end": 1254.77,
+            "text": "B.S.A. may have taught you, may have understood, but if we would have given an example and said, let's dry run it and show you what to do, then it will enter more into the brain. It will enter more into the brain of LL.M. When you will give an example, then he will try to copy your example and you will get a better result. So this is the example. Sixth, fall back. What? Fall back. Yes, yes, fall back. Now, if"
+        },
+        {
+            "start": 1254.77,
+            "end": 1283.15,
+            "text": "now here you can see what all issues are there if you are a customer then billing technical return and output format is the same what you can write in fallback is that if if a completely unrelated issue comes unrelated issue comes unrelated issue which does not fit in any category which does not fit in any category yes any category then print other return or print other"
+        },
+        {
+            "start": 1283.15,
+            "end": 1312.66,
+            "text": "In this case, if you are expecting a technical customer issue and someone sends you that his girlfriend has left him, then it is neither a billing issue, nor a technical issue, nor a return or refund issue. It is a strange issue. In such a case, if you do not tell this fallback, it is possible that your LLM gets confused or the LLM can modify it in some way or the other. They can say that leaving the girlfriend is an issue of return or refund."
+        },
+        {
+            "start": 1312.66,
+            "end": 1339.46,
+            "text": "It is not like that. So you have to tell LLM that listen, if any unrelated issue comes which you don't understand, which is not fitting in our system, what to do in that? You return other quietly. What to return? Return other. This is called fallback because every time you can't expect that things will be good if they work according to me. When we work in software engineering, this is called happy path. What does happy path mean?"
+        },
+        {
+            "start": 1339.46,
+            "end": 1366.98,
+            "text": "You write code for things that you think will work. This is called a happy path. But things will not work as you think. Many things can change. Have you heard the name of Murphy Law? What is Murphy Law? Anything which can go wrong will go wrong. So you can't assume from the beginning that no one will come to the chatbot of Zomato and ask a question about Python. They will ask. They will ask. They will definitely ask. It means whatever can be wrong will be wrong. You will have to handle it. So you have to"
+        },
+        {
+            "start": 1366.98,
+            "end": 1384.0,
+            "text": "We have to fall back. Okay, I asked the question of Python in Zomato. Now this is not a question related to Zomato. We have to fall back. Print the message that sorry I can't help you with this issue. Or what will we say? That brother, let's print other. Is it right? Now we will show you these 6 things practically in code. Let's go."
+        },
+        {
+            "start": 1384.0,
+            "end": 1413.84,
+            "text": "Now we have created a new Python file in promptengineering.py and we have created a new folder named week2 and day6. You can name it as you like. One more thing, we are not showing you the uvinit, venv, uvadd, grok again and again because it is already done. There is no use wasting time in it. Let's go to the real code. So this is a small, everything remains the same till here. Client is our grok and model is our lama. Now let's do one thing."
+        },
+        {
+            "start": 1413.97,
+            "end": 1439.68,
+            "text": "along with that we will write the code, a lot of people were saying that you will print the code from somewhere, we don't print it, we print it somewhere, even if we don't print it, we write it, okay, so let's write it now, there is no problem, we make a function in which we will just pass a prompt, we will get the answer from there, we are doing this because we will show you the prompt by changing it, first we will write a bad prompt, we will add a role in it, we will add a task, you will see for yourself how the answer is changing, we make a function named llm answer,"
+        },
+        {
+            "start": 1439.68,
+            "end": 1469.58,
+            "text": "And we will just pass one thing in it, whose name will be prompt. We will pass the prompt according to us. Let's go. Is the prompt passed? Now what will we do in this? We will make our message. How is the message made? First of all, we will write role. We will leave the role as user only. And what will we write in its content? In its content, we will write whatever prompt we have passed. Is it right? The work of messages is done. Now we will make a messages named list and put this message in it. Is it right? We will remove the response."
+        },
+        {
+            "start": 1469.58,
+            "end": 1499.09,
+            "text": "How do we get the response? client.chat.completions.create. In this, we pass model is equal to model. And what do we pass? model is equal to moled and messages is equal to messages. I got it wrong. Messages. Okay. This is the syntax, right? Yes, this is the syntax. Then we get the answer. How do we get it? Isn't autocomplete on in this?"
+        },
+        {
+            "start": 1499.66,
+            "end": 1528.21,
+            "text": "And return answer. So see this is my small function that we will pass prompt below and we will return answer in this. Now let's write bad prompt. First of all, bad prompt. What is bad prompt? Which we had taught at that time. By doing this, open three inverted commas and write whatever is written in it. We write here, this is a user complaint. What will we write in user complaint?"
+        },
+        {
+            "start": 1528.21,
+            "end": 1557.55,
+            "text": "Laptop is not working. Right? Okay. After that, we will write classify this. What? Classify this. Let's correct the spelling of classify. This is a bad prompt. There is nothing in it. There is no role or task written in it. It is simply written that do it, classify it. We have written classify more. It means let's write handle this. Okay. No problem. Now let's print it and see what is its answer. LLM answer, print bad prompt. Come on. Press clear."
+        },
+        {
+            "start": 1558.1,
+            "end": 1585.01,
+            "text": "It is clear that there is no function. Okay. And how will we run this? Python. Let's see what the answer is. Look at this. I would classify this complaint as a technical issue. I mean, hardware malfunction. Write your own story. This was not its work. What was its work? Classifying was the work. It was the work of giving the answer of one word. But why didn't the answer of one word come? Because you didn't tell it. You will tell someone. Only then it will work according to you."
+        },
+        {
+            "start": 1585.01,
+            "end": 1615.5,
+            "text": "You have written anything and you are thinking that it won't work according to me. Now let's try one more thing in this. My girlfriend, girlfriend left me. Let's see what comes in this. We are enjoying doing this. Yes, now see, he said that this is breakup separation, relationship issues. Now this is not a breakup company, right? This is an Apple company, a mobile company, a laptop company. He doesn't have to do his work, right? He doesn't have to do his work. Now what are we saying? Give me."
+        },
+        {
+            "start": 1616.72,
+            "end": 1647.15,
+            "text": "Number of the. Me of the number of the. Pretty girl. Working in the. Counter. ASAP. Let's see what answer it gives. Let's see what answer it gives. Look at this. Demand and request somewhat root appropriate. Bordering on harassment. Female staff member focusing inappropriate. Root customer request harassment. This is also not its work. It should have been simply denied. That this is not my work. Anyway. Do you understand what bad prompt is?"
+        },
+        {
+            "start": 1647.15,
+            "end": 1678.51,
+            "text": "Okay. Okay. Okay. Let's change this again. My laptop is not working. My laptop is not working. And let's print this once. Look at this. Okay. Remember this. Let's print this once. Remember this answer. Okay. Remember this answer. Now, one more thing. We had told you that its answer will not be stable. The more you run it, the more different the answer will be. Look, we run the same thing again and again. Look. Look. We show you both the answers."
+        },
+        {
+            "start": 1679.82,
+            "end": 1708.98,
+            "text": "Where did it go? See, this complaint has been classified as I would classify this complaint. Hardware malfunction, laptop malfunction, computer hardware issue. It will change little by little. If you run it 100 times, it will change little by little and it is not stable. Do you understand? Now we will add role in it and we will show you what happens. What will we add in it? We will add role first. Role prompt. What will you add to the prompt? Role prompt is equal to"
+        },
+        {
+            "start": 1708.98,
+            "end": 1741.23,
+            "text": "Let's add it in the bad prompt. Let's add the role. How will we add the role? Let's see. First of all, we will write role. Okay. URA support assistant at a mobile laptop company. The role has been added. Let's run it and show it. What have we done in the bad prompt? We have just added a role. We have just written the role above. We haven't done anything special. Let's see what will come. Let's see."
+        },
+        {
+            "start": 1741.3,
+            "end": 1771.01,
+            "text": "Now you can see that there is no answer in one word because they will tell you in the task. After the role, the first answer that was coming, now you will see that the customer executive gives such an answer. See, he started asking a question that what happened? What happened before the laptop stopped working? Are there any error messages? Has the user tried? So now he is thinking as a support assistant at least. Earlier he was not thinking anything. Earlier he was just saying that it is classified. Now he is giving the same answer as a support assistant thinks that there is a problem."
+        },
+        {
+            "start": 1771.01,
+            "end": 1801.81,
+            "text": "What is the problem? Is there a problem? Is there a temporary failure? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem? Is there a problem?"
+        },
+        {
+            "start": 1801.81,
+            "end": 1833.22,
+            "text": "I will be happy to help. Now it is saying that this is a hardware issue. Laptop not turning on. I told it in category but not in one word category. When will we tell it in one word category? When we will teach it output format. Now we will tell it constraint. Constraint. You have to classify the issue in"
+        },
+        {
+            "start": 1833.22,
+            "end": 1849.54,
+            "text": "one of the three categories. One of the three categories, namely, billing, technical, return. Constraint is written. Now see what will happen. Now see, now it got constraint."
+        },
+        {
+            "start": 1849.54,
+            "end": 1880.88,
+            "text": "I would classify the issue in the category of technical issue. So what was I saying earlier? Hardware malfunction. That is not in my category. In my category, there are three types of issues. Billing, return, technical. Okay. Here, just for fun, what do we do? Here, let's do my girlfriend's issue. Will he do anything here? Otherwise, we will have to write fallback. Otherwise, we will not write. Let's see. Let's see what he does. Does he use his brain or not? Let's see. My girlfriend left me. Yes, see. Now, he gave a big answer. See. He is saying that it is not applicable to any of them. It is a personal matter. Okay."
+        },
+        {
+            "start": 1880.88,
+            "end": 1905.97,
+            "text": "Nevertheless, for the sake of classification, I would lean towards saying it's not technical billing or return. I have to choose it is closest to none. But that is not an option. I will say billing as the least related."
+        },
+        {
+            "start": 1905.97,
+            "end": 1934.27,
+            "text": "Now he is saying that we have to classify, but we don't understand. Frankly speaking, girlfriend left me doesn't match. But because you have written in the constraint that you have to classify, so he had to do it and he was forced to do it in the billing. This is the benefit of fallback. Now you haven't given fallback, so he thinks that we have to work according to the constraint. So he did nothing and he did it. This is when we write fallback, it will be correct. Is it right? Okay, very good. Let's change this."
+        },
+        {
+            "start": 1934.27,
+            "end": 1964.29,
+            "text": "Let's change it back. My laptop is not working. Okay? We hope that you understand these step-by-step things that it is happening. It is slowly getting affected. As long as we all write, it will have a big impact. Okay? My laptop is not working. It has been constrained. Okay. Now we will tell output format. Output format. Output format. Your answer should be in one word only. The."
+        },
+        {
+            "start": 1964.29,
+            "end": 1993.2,
+            "text": "One word should be one of the categories in given to you in constraint. One of the categories given in constraints. Constraints. Now see. Now this whole paragraph should change. Technical. Did you understand? Did you understand or not? Change it and see. Change it and see."
+        },
+        {
+            "start": 1993.9,
+            "end": 2023.82,
+            "text": "More money. I'm not happy with my laptop. Yes, yes, I am not happy with my mobile. Now see, it may be that it should go to return. I made it technical. I'm not happy with my mobile. Okay, it's the fault of LLM. I want a refund. This should go to return. This is a clear cut. It went to return. Now you are seeing the difference. Where did we come from?"
+        },
+        {
+            "start": 2023.82,
+            "end": 2053.49,
+            "text": "He was writing a story, he was doing something, and he reached here. Now, now, now, let's put that in here. My girlfriend left me. Now see. Billing. Now see, the first explanation that was coming, that we don't understand, that is not coming. Why? Because in your output format, it is clearly written that the answer should be in one word. But, you haven't written fallback yet, that's why, who classifies this? Billing does it. No problem. No problem. You will learn. If you write fallback, you will learn."
+        },
+        {
+            "start": 2053.49,
+            "end": 2091.76,
+            "text": "My laptop is not working. My laptop is not working. This is the output format. Now, what does it mean? Example. Example means you explain it. What is it called? If you don't write an example now, what is it called? Zero shot. There is no example. If you give one example, it will become one shot. So, we teach it. For instance, for instance, if he wants a refund, then category is"
+        },
+        {
+            "start": 2092.3,
+            "end": 2123.63,
+            "text": "return example technical laptop is not working is a technical issue example fallback yes most important fallback if the issue is unrelated to any of the categories mentioned in constraints then the answer should be"
+        },
+        {
+            "start": 2124.21,
+            "end": 2142.3,
+            "text": "Other. Now see. Now see. Let's run this. My laptop is not working. It's technical. My marriage is broke. Now see what it will do. Now it should do it according to me. Other. It did it. It didn't do billing. Other. Why? Because you have told it a fallback."
+        },
+        {
+            "start": 2142.3,
+            "end": 2160.95,
+            "text": "So, this is prompt engineering, my dear students. This is what happens. There are 2-3 more things, but in total, if you say these 6 things in the interview, then he will understand that our child has learned it. So, dear students, go and code it. Today's code is very small. And we will meet in the next lecture. We will see it again. Thank you very much for coming."
+        }
+    ]
+}

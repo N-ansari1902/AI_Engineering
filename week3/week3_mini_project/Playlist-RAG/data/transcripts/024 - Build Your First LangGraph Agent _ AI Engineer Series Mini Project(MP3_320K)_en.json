@@ -1,0 +1,534 @@
+{
+    "audio_file": "024 - Build Your First LangGraph Agent _ AI Engineer Series Mini Project(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2829.805,
+    "segments": [
+        {
+            "start": 0.4,
+            "end": 27.7,
+            "text": "Those who haven't watched the previous video, watch the previous one. You won't understand today's video. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this. Don't do this."
+        },
+        {
+            "start": 27.7,
+            "end": 57.73,
+            "text": "write the code. No, no, no, that doesn't work, okay? People do that failure. How is it done? We will explain it to you very deeply. So first, in the first part, we will understand what the project is, what is in my mind. In the second part, what is in my mind, how to put it in Claude's mind. So, let's start. The first step is that you can write your system architecture in your copy or not. What does system architecture mean? Don't learn anything fancy that you have to do this, high level, low level, nothing like that. Whatever you want to make,"
+        },
+        {
+            "start": 57.73,
+            "end": 80.4,
+            "text": "whether you understand it or not, whether you can explain it to someone or not, whether the picture is coming in your mind or not. So first of all, make your system architecture in copy and then write it in English. If you write it directly, you will forget something or the other. According to me, what is its architecture? First of all, the input of the user will come, which we will write in the command line."
+        },
+        {
+            "start": 80.4,
+            "end": 99.47,
+            "text": "we need 2 chicken burger and we need 10 pieces of it sorry i mean we need 10 pieces of chicken burger means dish and quantity ok this request of the user like when you order on Zomato then you understand that this is a request this will go to our LLM ok LLM your request may be that"
+        },
+        {
+            "start": 99.47,
+            "end": 126.3,
+            "text": "Paragraph is that we are very hungry and we want chicken burger and because we are very fat, we want 10 pieces. LLM has to extract from it that what is the order of this person? What is the order of this person? Which dish is he asking for? How many pieces is he asking for? Now for simplicity, assume that when any person orders, he orders only one dish. He can also do multiple, but for now, assume for simplicity that when any person orders, he orders only one dish."
+        },
+        {
+            "start": 126.3,
+            "end": 153.04,
+            "text": "Apart from this, there is no need to entertain the LLM. For example, if a user is asking the LLM of Zomato to give us the code of 3SUM, then there is no need to entertain it. There is no need to return the code. So, just consider the dish and its quantity. When will the LLM remove it? What will the LLM remove from it? The LLM will remove the dish and its quantity."
+        },
+        {
+            "start": 153.04,
+            "end": 182.98,
+            "text": "this thing will go to an order confirm which is a node in the line graph here it will go to order confirm what will be the work of order confirm? the work of order confirm will be that it will look at a menu what will be written in our menu? the name of the dish, how many available pieces are there and what is the price of one quantity of that means there is a chicken burger, there are 20 pieces left and the price of one burger is 60 rupees so this will be written in the menu"
+        },
+        {
+            "start": 182.98,
+            "end": 206.27,
+            "text": "What will the order confirm do? If it is available in the menu, there can be 3 cases in order confirm. In case 1, whatever the user is asking for is fully available. If the user is asking for 2 pieces of burger, then you can give him 2 pieces of burger."
+        },
+        {
+            "start": 206.27,
+            "end": 232.75,
+            "text": "Full available. It can be confirmed completely. In this case, its status will be confirmed. In this case, its status will be confirmed. What can be the second case? Partially available. In the second case, it can be partially available. What does partially available mean? The user was asking for 5 chicken burgers. But in your menu, you can see that I have only 3 chicken burgers. This means that your order is partially available. It is not fully available."
+        },
+        {
+            "start": 232.75,
+            "end": 257.25,
+            "text": "This is possible. The third case is not available. The dish that the user is asking for is not available at all. How is this possible? If a user is asking for an elephant sandwich and I don't have an elephant sandwich, then it is not available. If a user is asking for a piece of chicken burger but I don't have a piece of chicken burger in my menu, there is zero piece available. In this case, his order cannot be available at all. This is good."
+        },
+        {
+            "start": 257.25,
+            "end": 281.76,
+            "text": "If the order is confirmed, it will go back to LLM. Now LLM has to make a decision. If the order is confirmed, then what will LLM do? It will call the cook directly."
+        },
+        {
+            "start": 281.76,
+            "end": 299.39,
+            "text": "If the order is partially available, which means you were asking for 5 burgers and I have only 1 burger available. In this case, LLM will have to ask the user again and he will have to tell that"
+        },
+        {
+            "start": 299.39,
+            "end": 317.5,
+            "text": "You asked for 5 burgers and I have only one burger available. Now what do you have to do? So the user can either say that okay, we will give you a new order, leave it, we don't want a burger, we want to order pizza. That is one scenario. What is the second scenario? The user is saying that leave it, leave it, leave it. Okay, it is partially available, right? Give whatever it is. Two things can happen, right?"
+        },
+        {
+            "start": 317.5,
+            "end": 335.55,
+            "text": "If a user asks for 5 burgers and you tell him that there is only one burger, then the user may say that we don't want a burger, we want to place a new order. If the user says that whatever is there, give it, then there can be two cases. If the user says that we want to place a new order, then this whole cycle will start again."
+        },
+        {
+            "start": 335.55,
+            "end": 361.28,
+            "text": "this whole cycle will start again and yes third case not available in not available also the same thing will happen that you will ask the user that whatever you are asking is not available you place a new order so as soon as the user places a new order then this whole cycle this order confirmed will start again if the user says that give whatever is available or if the order is fully available then there is nothing to worry about if it comes like this then it should go to cook even near cook"
+        },
+        {
+            "start": 361.28,
+            "end": 388.11,
+            "text": "There can be two cases. Either it gets cooked successfully, if it gets cooked successfully, or due to the mistake of the cook, due to the mistake of the cook, the oil is over, the masala is over, that cook fails. Meaning, the chicken burger was available, it went to the cook, now the cook made a mistake, the pan fell, anything happened, the kitchen caught fire, anything can happen, so it failed. If the cook becomes successful, if the cook successfully does it, then what should happen?"
+        },
+        {
+            "start": 388.11,
+            "end": 406.85,
+            "text": "It should update the order status and it should be called cooked or ready. If the cook makes it successful, then the dish should be ready in the state. And after this, what should be called? Serve. After this, serve call should be called. Now similarly, there are two cases in serve."
+        },
+        {
+            "start": 406.85,
+            "end": 432.05,
+            "text": "Either he successfully serves it to the user, which is a very good thing. In this case, the order status should be completed, that the order is completed. Now, it comes here that the serve can also fail. What does it mean to fail the serve? That the waiter left from the kitchen and the plate fell. Anything can happen. In Zomato, the order was made and it was delivered, but the delivery man's scooty got spoiled, so it failed. The delivery has failed, the cooking has not failed."
+        },
+        {
+            "start": 432.14,
+            "end": 455.71,
+            "text": "So what happens if the serve fails? In this case, we want to call the cook one more time. Call the cook one more time that I made a mistake in the delivery. You try to make it one more time. So the cook will try to make it one more time. If that cook is successful, the serve will be called again. If the cook fails, what will happen? Everything was done, but the cooking failed."
+        },
+        {
+            "start": 455.71,
+            "end": 476.66,
+            "text": "In this case, Cook will retry himself once more. Cook will retry once more that this time the tawa had fallen. Let's try once more. If it fails in that too, then what should happen? Then it should go back to LLM and LLM should ask for forgiveness from the user and refund its order. Cook failed twice, right?"
+        },
+        {
+            "start": 476.66,
+            "end": 504.91,
+            "text": "you went to the kitchen to make the chicken burger for the first time, the pan fell down, no problem, try it again, you went to make it for the second time, the oil got over, the cook failed the second time, in this case, the LLM should apologize to the user and refund his money, yes, if the serve also failed twice, it means once the delivery came out with the food, the scooty got spoiled, no problem, he again told the cook to make it again, the cook made it again and gave it to him, if his scooty failed the second time, then in this case also, the LLM"
+        },
+        {
+            "start": 504.91,
+            "end": 534.78,
+            "text": "In this case also, LLM should apologize to the user. In this case also, LLM should apologize to the user. What is this called? This is called retry attempt. This is called retry attempt. How many times will any node retry? It is not possible that any infinite times retry. Meaning, the delivery guy is making a mistake again and again. And the cook is making a cook again and again. This will be a wastage. So, we have to keep a retry limit. That two mistakes are allowed. Or one mistake is allowed. In the same way,"
+        },
+        {
+            "start": 534.78,
+            "end": 556.26,
+            "text": "In order also, let's say a user is asking for something that doesn't exist. We want elephant sandwich. It failed. No problem, try again. We want horse sandwich. It failed. No problem, try again. We want cheetah sandwich. If there are three failures in ordering, in order confirm,"
+        },
+        {
+            "start": 556.26,
+            "end": 581.09,
+            "text": "If there are 3 failures in order confirmation, then what should happen? Then also LLM should apologize to the user that we don't have the order you are ordering, you should go to some other restaurant. In this also, you have to keep a limit on how many times you will take the order from it. How many times you will retry it again and again. Because if you don't think about all this, then it will keep happening. Then it will keep happening continuously. Then what will happen? Suppose there is a hacker. Suppose he repeatedly"
+        },
+        {
+            "start": 581.09,
+            "end": 608.27,
+            "text": "Someone is asking for food that doesn't exist. He is saying that we should eat alien food. If you keep calling the order confirmed without retry limit, if you keep reading the LLM again and again, then your system will get hanged. That's why there is a retry limit in any system that it will not be retried after this. This is my limit. So this is a rough architecture which is in my mind. It is not necessary that your architecture is exactly the same in your mind."
+        },
+        {
+            "start": 608.27,
+            "end": 614.94,
+            "text": "You do it according to yourself. You will say that no, whatever the order is, 10 retry attempts are allowed in the order."
+        },
+        {
+            "start": 614.94,
+            "end": 643.84,
+            "text": "If the cook fails, then we will immediately finish it. We will not even try one more time. If the serve fails, then we will immediately finish it. Your architecture is your choice. But your thought process should be very clear. After this, this will happen, this will happen, this will happen, this will happen. And you will have to tell it very clearly to Claude or ChatGPT that we want this and exactly this should happen. You don't need to use your brain."
+        },
+        {
+            "start": 643.84,
+            "end": 651.82,
+            "text": "If you don't tell Claude in this much detail, then Claude will start using his brain and you won't be able to understand it."
+        },
+        {
+            "start": 651.82,
+            "end": 681.3,
+            "text": "Always remember one thing that people say that we will read the code that Claude will write. This is not possible. If Claude writes a 1000 line code, then you will not be able to read a 1000 line code. It will take you 4 days to read it. So after getting the code written, think whether it happened or not. It is better to tell him in such a clear language that he cannot make a mistake. Consider Claude as a junior engineer who has to give you very clear instructions."
+        },
+        {
+            "start": 681.3,
+            "end": 709.98,
+            "text": "We want this system and exactly this system. Is it a good thing? Okay. Once this system architecture is done, then we come to state. There is a state in your lang graph. State means a whiteboard. Now nodes write their update on the whiteboard. That we did this work. After doing this work, something happened. So what will you write here? First of all, we want that user and llm."
+        },
+        {
+            "start": 709.98,
+            "end": 739.98,
+            "text": "that messages should be written in between. Means, what was the request from the user? What was the response from LLM to that? So, we want the message between user and LLM to be written in whiteboard. Second, order details. Order details means, the dish that was requested, of string type. The quantity requested by the user, of string type."
+        },
+        {
+            "start": 739.98,
+            "end": 763.26,
+            "text": "What is the available quantity of this? This is integer. What will be the benefit of this? Suppose someone asks for 10 pieces of burger. So what will be written in the order? That burger is required in the dish and 10 pieces in quantity is required. Now the order is confirmed. He saw this menu and he came to know that there are only 5 pieces of chicken burger. So what will this person do?"
+        },
+        {
+            "start": 763.26,
+            "end": 790.4,
+            "text": "It will not change the dish and quantity. Instead of available, it will write that I have 5 pieces. What will be the benefit of this? When the response will come from there, then LLM can directly read this state and talk to the user that the dish you asked for is there. The quantity you asked for is there. But it is partially available. You were asking for 10 pieces. I have 5 pieces available. You need 5 pieces. This will be the benefit of this. What will we write next? Status."
+        },
+        {
+            "start": 790.4,
+            "end": 815.33,
+            "text": "every node will update its status for example if the order is confirmed then it will write confirm in status if it is partially confirmed then it will write partial in status if it is not available then it will write not available similarly"
+        },
+        {
+            "start": 815.33,
+            "end": 834.02,
+            "text": "When the cook goes to the cook, if the cook makes it, then he will write ready in the status. If the cook is not able to make it even after retry, then he will write cook fail in the status. Similarly, if the serve goes to the serve, if the serve becomes successful, then he will write complete in the status."
+        },
+        {
+            "start": 834.02,
+            "end": 863.71,
+            "text": "If there is a mistake in the service, if the delivery fails, then it may be that the service fails here. What is the benefit of this? That every person keeps knowing what is happening in the whole. Every person means from LLM to order confirmed to kitchen to delivery boy, everyone keeps seeing what is happening, where what is happening. When you order on Zomato, you can see that when you place the order, you can see on the screen that the order is placed."
+        },
+        {
+            "start": 863.71,
+            "end": 890.45,
+            "text": "then you see that the order is confirmed then you see that the order is under preparation then you see that the order is out for delivery then at the end you see that the order is delivered so what is the benefit of this? every person, every stakeholder, every node keeps seeing on the board that this is happening, this is happening, this is happening, this is happening so every person can take a decision according to them okay and what else will be written on this whiteboard? everyone's retry attempts first of all"
+        },
+        {
+            "start": 890.45,
+            "end": 911.39,
+            "text": "Order attempts. How many orders do you allow before your system is shut down? We say that we will allow three orders. You can give wrong orders three times. If you give an order three times which will not be possible. For example, you say that we want five pieces of chicken burger. The response is, sir, it is not five pieces, it is two pieces."
+        },
+        {
+            "start": 911.39,
+            "end": 923.57,
+            "text": "You said, no, no, leave it, we will retry. Give us two pieces of pizza. The response came from there, sir, pizza is not available, do it again. You said, okay, give us noodles, three plates. The response came from there, no, sir, there are three plates, there is one plate."
+        },
+        {
+            "start": 923.57,
+            "end": 953.38,
+            "text": "Even after this, if you are saying that no, we will not be able to do this, we have to do something else, the system will shut down. The system will shut down. Meaning, you will get three chances. If you waste all three chances, if you don't agree with all three chances that we don't want this, then your retry attempt will end there. The system will shut down. Okay. What is the second one? Cook attempts. Cook attempts. Meaning, how many times will you try the kitchen? You got an order from the kitchen, make a chicken burger. You tried the kitchen. Meaning, you tried cooking. You failed."
+        },
+        {
+            "start": 953.38,
+            "end": 980.48,
+            "text": "This is one attempt. This is one attempt. How many attempts? One attempt. Okay. After one attempt. After one attempt. Sorry. Let's write two here. This is one attempt. It failed. Try one more time. Try one more time. If it fails the second time. If it fails the second time in the kitchen. Close it. Tell the user that you can't make it now. What does it mean? Cook will attempt two times. Okay. Second. Serve attempt. Serve attempt. Same. Two times."
+        },
+        {
+            "start": 980.48,
+            "end": 1008.93,
+            "text": "the first time delivery boy came out with the food, the food fell down and the scooty got spoilt. No problem, one attempt was done. When the second time came out, if the second time delivery boy makes a mistake, your system will go to the end, your system will shut down and will say sorry to the LLM user. So, this is also the second attempt. Now, for example, for example, it is possible that the cook has failed twice, the serve also failed, the serve again asked the cook to make it again."
+        },
+        {
+            "start": 1008.93,
+            "end": 1019.04,
+            "text": "then the cook will say that we have already retried once, now we will not make it, the system will end. What does this mean? Suppose the cook made a mistake once and used one attempt."
+        },
+        {
+            "start": 1019.04,
+            "end": 1048.61,
+            "text": "Now, he gave this to the serve. The serve made a mistake. The serve sent the cook back and asked him to make it again. But the cook said, no, no, no, no. We have already retried once. Tell him that it will not be possible. So, again, he will say, this is your decision. This is not my decision. We have not made any rule that this happens. This is not written in any book that this has to be done. This is your decision. When you make a system, then you have to take all these decisions. Finally, after going, a result will come that what happened in the result. Whether the order was complete or whether it was"
+        },
+        {
+            "start": 1048.61,
+            "end": 1077.5,
+            "text": "Incomplete along with a reason. Along with a reason. What was the reason for this order? It was completed. Very good. If it failed, why did it fail? Cook made a mistake twice and failed. Order didn't come properly and failed. Delivery boy made a mistake and failed. So what will happen? This will be your state. Which will be maintained. Which will be visible to everyone on board. Once you make your IA architecture, everything comes to your mind."
+        },
+        {
+            "start": 1077.5,
+            "end": 1099.26,
+            "text": "then you can start writing the prompt. Without thinking about all this, without copying all this, and without understanding all this, if you go to write the prompt, then it will be a mistake. After this, after this, when we will write the prompt, now we are saying that when he will write the code, I don't have a way to read the code. We will also tell him test cases. Telling test cases means"
+        },
+        {
+            "start": 1099.26,
+            "end": 1126.48,
+            "text": "that we will tell it that we will give you a scenario. We will give you a scenario. This expected result should come. When you write the code, then run my test cases. If all the tests pass, then the code is good. We will go and push it on the git. If the test cases fail, then we will see it again and debug it. Whenever you get a code written from LLM, always think of test cases. What does test cases mean?"
+        },
+        {
+            "start": 1126.48,
+            "end": 1155.9,
+            "text": "like in the lead code test, there should be a certain output on a certain input. By doing this, write 3-4 test cases and think about them. Only then you will get to know whether the code is correct or not. Everything looks correct in the code, but you will never feel that it can be a wrong code. You will not be able to read it, you will not be able to understand it, but test cases tell you whether it is correct or wrong. So it is very important to write test cases. Now let's go to the laptop. Now we will show you a detailed prompt to show you how the prompt is written. Come on."
+        },
+        {
+            "start": 1155.9,
+            "end": 1185.42,
+            "text": "Let's go to the laptop. First of all, let's create a folder. Let's create a folder. In week 4, we will name it RestProject. We will name it RestProject and it will create its own folder. Let's go inside it. CT RestProject. Let's start our venv. Python 3.11. Okay. Activate this. Activate this. Now, let's start writing our prompt. So, what do we make in this? Code."
+        },
+        {
+            "start": 1185.42,
+            "end": 1212.82,
+            "text": "prompt.md, md means markdown file which you tell to Claude that this is my prompt we will show you by writing prompt, we will not write anything magical in prompt we will write what you know in detail so see how to write prompt"
+        },
+        {
+            "start": 1212.82,
+            "end": 1243.54,
+            "text": "using langraph. Don't worry about spelling mistakes. You will understand that. Langraph. I will explain you very clearly what I want and what is the architecture. I will also explain you the nodes, the state and the edges. In the end, I will give you"
+        },
+        {
+            "start": 1243.54,
+            "end": 1274.51,
+            "text": "Test cases to simulate and to tell me whether they pass or not. Okay. Now let's start writing. System architecture. So the rough architecture. The rough plan is as follows. The rough plan is. Okay. What is the rough plan? There will be a user. When the code runs, the user will."
+        },
+        {
+            "start": 1274.51,
+            "end": 1305.26,
+            "text": "give an order or order this will be taken as an input which i will type this order should go to the llm the order as of now as of now should contain dish and the"
+        },
+        {
+            "start": 1305.26,
+            "end": 1336.56,
+            "text": "required quantity required quantity for simplicity purpose for now we will limit the order to one particular dish and whatever quantity the user wants"
+        },
+        {
+            "start": 1336.56,
+            "end": 1368.98,
+            "text": "extract the order name and the quantity from the user input if the user input is unrelated to to food ordering the llm should not uh process that and tell the user the same thing that it is an"
+        },
+        {
+            "start": 1368.98,
+            "end": 1402.13,
+            "text": "AI agent of food ordering and not a general purpose LLM means chat GPT is a general purpose LLM chat GPT you can ask anything but if someone is making that we have food ordering AI agent then you can't ask anything about food ordering AI agent so he will tell you to order food don't talk nonsense once the LLM has order dish and quantity it will"
+        },
+        {
+            "start": 1402.13,
+            "end": 1432.75,
+            "text": "send that to a node called order confirm. This is the work of our node. This is the name of our node, order confirm. The task of this order confirm is to look at the menu. I will tell you the menu later in this prompt."
+        },
+        {
+            "start": 1433.14,
+            "end": 1463.38,
+            "text": "then this node will decide one of three cases the order is available the order is partially available means quantity is not sufficient the order is not available at all not available at all the is not available at all"
+        },
+        {
+            "start": 1463.57,
+            "end": 1493.3,
+            "text": "in the menu or zero quantity available. It means either it is not in the DC menu or zero quantity available. It means there is not even one burger left. You are asking for only one piece, so I can understand. But there is not even one left. Okay. It will put this in the status of the state. Okay, we will tell it the state later. I will tell you the exact content of the"
+        },
+        {
+            "start": 1493.42,
+            "end": 1525.34,
+            "text": "langraph status well okay once the llm receives this if the status is confirmed confirmed meaning full available it should call it should call another node called cook another node called cook okay now if the status is partial or not available"
+        },
+        {
+            "start": 1525.34,
+            "end": 1554.98,
+            "text": "it should again prompt the user to decide the user can either place a new order or can confirm if he wants to go ahead with the partial order this order retries will be"
+        },
+        {
+            "start": 1554.98,
+            "end": 1584.05,
+            "text": "limited to three attempts meaning if after three attempts the user is not satisfied the system will come to the end node. Now when the cook node is called"
+        },
+        {
+            "start": 1584.05,
+            "end": 1612.42,
+            "text": "there can be two cases there can be two cases either the cook is done then the status will be ready and if the cook fails"
+        },
+        {
+            "start": 1612.42,
+            "end": 1637.92,
+            "text": "that whenever you call a function, if you want multiple results, there will be a real question whether it will fail or not. How will you write in the function that sometimes it will fail, sometimes it will pass? For this, we use probability, a random function. In this, what will happen is that the cook will go to the function, the cook will roll a dice. Now the cook will say that if there is 1 or 2 in the dice, then the cook has failed. If there is 3, 4, 5, 6, then the cook has succeeded. So what will happen?"
+        },
+        {
+            "start": 1637.92,
+            "end": 1667.66,
+            "text": "2 by 6 means 33% chances of fail and 66% chances of failure. We will use a probability function. We will tell it to give 40% chances of fail and 60% chance of success. Cook is done. If the cook fails, there should be one more attempt"
+        },
+        {
+            "start": 1667.66,
+            "end": 1696.66,
+            "text": "allowed for cook to succeed if the cook fails even after these then the llm should issue a apology then the llm should apology to the user and come to end state come to end state okay if the cook succeeds the uh the"
+        },
+        {
+            "start": 1696.66,
+            "end": 1727.79,
+            "text": "status will be ready and the next node will be called which is serve which is serve similar to cook this also has two cases serve pass or serve fail this also has two retry attempts"
+        },
+        {
+            "start": 1727.86,
+            "end": 1758.67,
+            "text": "If the serve fails two times, then the LLM should end state. If the serve succeeds, the status should become complete and the LM should issue a"
+        },
+        {
+            "start": 1758.93,
+            "end": 1788.59,
+            "text": "message to the user saying your order is complete if serve fails then cook should be called one more time to retry retry note that note that if note that if cook has exhausted its retry attempts"
+        },
+        {
+            "start": 1788.59,
+            "end": 1814.35,
+            "text": "then it should not cook again and LLM should issue an apology and come to end state. Now the state of land graph."
+        },
+        {
+            "start": 1815.06,
+            "end": 1840.4,
+            "text": "there should be a annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated meaning of annotated"
+        },
+        {
+            "start": 1840.4,
+            "end": 1870.05,
+            "text": "you are writing the user's and LLM's message on the whiteboard. You will not delete the user's message and write the LLM's message. No. After that, you have to extend it. You don't have to reset it. Do you understand? Annotated means one line of the user and one line of the LLM. To write the LLM's line, we will not delete the user's line from the board. Everything should be visible. The whole conversation should be visible. This, this, this, this, this happened. User said this line in LLM, then user said this in LLM. We don't have to delete it. What does it mean? Annotated."
+        },
+        {
+            "start": 1870.05,
+            "end": 1900.34,
+            "text": "There should be an annotated message between llm and user. And what did we say? Order details. There should be order details. Dish name as spring. Required quantity as int. Available quantity as spring. And what will we say? Order confirm."
+        },
+        {
+            "start": 1900.62,
+            "end": 1932.77,
+            "text": "order confirm will write the available quantity by reading the menu by reading the menu the llm should get to know the order confirm status by reading the state if a dish is not available in the menu"
+        },
+        {
+            "start": 1932.77,
+            "end": 1964.54,
+            "text": "then order confirm should write zero as available quantities. What does this mean? If you are asking for an elephant sandwich, then order confirm will write that elephant sandwich is available zero pieces. So, you will understand that zero pieces means not at all possible. It's a good thing. Then there should be status. Each node will update the status as specified in the above rules."
+        },
+        {
+            "start": 1964.54,
+            "end": 1995.28,
+            "text": "above rules status ho gaya aur kya karna hai haan then order retry attempts which are 3 cook retry attempts which are 2 serve retry attempts which are 2 each time a failure happens and a node is retrying and a node is retrying it should"
+        },
+        {
+            "start": 1995.28,
+            "end": 2026.38,
+            "text": "it should decrement the counter decrement the counter if any retry counter becomes zero it means it is over it is over means how will LLM get to know that cook has to be done one more time or not if cook retry attempt is zero LLM will get to know that retry attempt is zero means two things have happened now we don't have to do it LLM should understand understand"
+        },
+        {
+            "start": 2026.83,
+            "end": 2061.39,
+            "text": "whether it has to whether it has to give a retry or issue apology by reading this counter in the end there should be final result whether order was completed or not order was completed or not"
+        },
+        {
+            "start": 2061.55,
+            "end": 2091.38,
+            "text": "and ask if there are any open questions means always call your cloud that if it is not clear to you that there is an open question from your side then ask I will give you some test scenarios to test later on is it correct? save it after this open your cloud now see open your cloud"
+        },
+        {
+            "start": 2091.63,
+            "end": 2121.84,
+            "text": "Okay, now let's tell you how to write code. Read this prompt.md and write the code. That's it. This is how it works. This is the method. Now see, how many lines are there? There are 70-72 lines of prompt. How does your prompt look like? Two lines. I am making a restaurant agent. Write the code. So obviously it will write the wrong code. The more you explain in detail, the better your cloud will write the code. Now see, it has started writing the code. Wait till it writes. Let's see how much it has."
+        },
+        {
+            "start": 2121.84,
+            "end": 2148.82,
+            "text": "so it will take some time but what is the way to say that if you write prompt then write like this this is called prompt this is called prompt if someone writes this then someone will know that yes he knows what to do means he knows he has everything in his mind to write code he is not writing code now writing code is not a heavy task if we are sitting then we will write in 2-3 hours but that is time waste when we are understanding"
+        },
+        {
+            "start": 2148.82,
+            "end": 2179.06,
+            "text": "We will get the code done. Getting the code done is the lowest level of engineering. Okay? This is the real engineering. What do you have to worry about? Did you understand? Now see. He will do something. Ah! One thing we made a mistake. See. What mistake did we make? Claude will understand. There won't be any mistake. We didn't tell him about LLM. What is the name of LLM? Which model to use? OpenAI GPT one. Did he tell? No, he didn't. But he will understand. You are seeing this. This is inspecting the structure. So that structure inspector will understand which model. But"
+        },
+        {
+            "start": 2179.06,
+            "end": 2209.3,
+            "text": "We made a mistake. We should have told you that you have to use grok in LLM and LLM keys are in my environment. We forgot to tell you that. We should have told you that. But you will understand. There will be no mistake. If you don't understand, we will tell you. I noticed the prompt references in menu that was never actually. We told you here. Yes. We told you here that we will tell you the menu. We will not tell you the menu. We will tell you the menu. We will tell you the menu. Okay. In the end."
+        },
+        {
+            "start": 2210.03,
+            "end": 2242.05,
+            "text": "This is the menu. See, we made a mistake. We caught it. That's why we told it that if it's an open question, tell us. If it's an open question, tell us. Okay? Let's make the menu. Let's make the menu that burger, 10. And pizza, 20. And momos, 4. Okay? We made the menu. Okay. Let's do it. We have written the menu. Okay? We made a mistake in the menu. Now it's doing something. Let's see what code it writes."
+        },
+        {
+            "start": 2242.05,
+            "end": 2276.02,
+            "text": "write write write let's see what it is writing it is doing something or the other ok in this linux command is not working ok till it is not writing do something ok it has written something in main.py let's see what is written in main.py where is it in main.py see it has written come let's see its code let's see what is written in its code did it do everything or not see model we said it will catch the model how did it catch"
+        },
+        {
+            "start": 2276.02,
+            "end": 2298.03,
+            "text": "I have already written this in every folder, so I have written it. LLM is equal to this, this, this. I have made the menu by myself. Let me make the menu by myself. See, what is this? Order retries, cook retries, serve retries. And the probability of success of cook is 0.6. Okay. What else have I done?"
+        },
+        {
+            "start": 2298.03,
+            "end": 2326.43,
+            "text": "status status status status status status status status status status"
+        },
+        {
+            "start": 2326.43,
+            "end": 2337.94,
+            "text": "What will LLM do to understand it? If you are writing a paragraph, how will the dish and quantity come out of it? Exact prompt is written. Extract order is written. Say is said. Okay."
+        },
+        {
+            "start": 2338.13,
+            "end": 2367.7,
+            "text": "after that for user input and llm node this is what I mean now you will not think about test case now you will say that we will write any code and read it it will take 2 days to read it we are not saying that we are very good people it will take 2 days to read this code and to know what this code is doing that's why clarity is very important that's why order is confirmed that this is a node why is it a node because this state is reading and this is returning the dictionary"
+        },
+        {
+            "start": 2367.7,
+            "end": 2391.74,
+            "text": "Outcome is for 60-40. What is the outcome of cook? Is it a success or a failure? Cook is a node. Serve is a node. What is in edges? How do you make edges? So, edges means where should the cook go if it fails? Where should the success go? Where should the serve go in success? Where should the order go if it fails? So, that's it."
+        },
+        {
+            "start": 2391.74,
+            "end": 2419.87,
+            "text": "Now see here, I have added all the nodes, all the edges, and by doing all this, it will be finally running. Let's see what it has done. Open questions, I have asked some questions. Open question says menu, we will leave it as menu. Unrelated input, I made it to cost one of the three order attempts. So now see, suppose someone asks you to tell the code of two sums. LLM will say that this is not my work, but your one order attempt went in it, now you can do two more. Okay, we need this."
+        },
+        {
+            "start": 2419.87,
+            "end": 2447.22,
+            "text": "Available quantity you wrote as string but also 0 as I used int. Yes, I made a mistake. Available quantity should be int. Serve fail and cook again. Means the recook only consumes a cook retry. If the cook fails, a successful recook is free. Is that the intent? No, this was not the intent. What is he saying? Cook retry was consumed in recook. Now when serve is saying to recook the cook, then retry will not be consumed in that. No, this should have happened."
+        },
+        {
+            "start": 2447.22,
+            "end": 2476.69,
+            "text": "Cook retry will be done twice. Now, it will be done twice by anyone. Cook retry will be done by Cook. Yes, it will be counted. Server retry will also be counted. So, we will correct it. So, we will tell it. Dish matching is exact. Lowercase match on the, okay. Do you want fuzzy matching? What is fuzzy matching? See, if someone orders margarita pizza, it means pizza. We want this. We don't want to be strict. Okay. We say, one is okay. Means, we agree with your menu. Two is okay."
+        },
+        {
+            "start": 2476.69,
+            "end": 2507.7,
+            "text": "Three is okay. Four, no. Cook retry means over all two attempts. Over all two attempts, it does not matter whose mistake it is. Okay? I mean, over all, two retries will happen by any mistake. And in five, yes, I want fuzzy match. I have written it. Okay. Now, he will correct it. The one who asked the open question, he will correct it. Okay?"
+        },
+        {
+            "start": 2507.7,
+            "end": 2537.94,
+            "text": "now we will fix it now we will fix it now we will fix it now we will fix it now we will fix it now we will fix it now we will fix it"
+        },
+        {
+            "start": 2538.22,
+            "end": 2567.63,
+            "text": "user ask unrelated question then he places a order which is partial then he rejects the partial and wants to order again again he orders a again"
+        },
+        {
+            "start": 2567.63,
+            "end": 2597.44,
+            "text": "Windows console is... Okay, everything is fine. Again, see order edition which is not available. Expected and due to order retry. This means you made a mistake three times. You made a mistake three times. First, you ordered which was partial. First, you asked an unrelated question, one attempt. Second, you placed an order which was partial. LLM said, do you want this? You said, no, we will place it again. Two attempts are done. Third, you again said..."
+        },
+        {
+            "start": 2597.44,
+            "end": 2627.7,
+            "text": "After that, let's say a good case in TC2. User places a order which can be available. Cook makes it. Fails once. Cooks again. Success. Serve fail once. Cook repries. Success. Serve does. Success. Overall."
+        },
+        {
+            "start": 2627.7,
+            "end": 2661.01,
+            "text": "And let's say one more thing."
+        },
+        {
+            "start": 2661.1,
+            "end": 2688.83,
+            "text": "serve fails again cook does not retry due to cook retry exhaust overall failed in this case I have written everything we will say test scenarios are appended in rom.md run them then tell me if they pass"
+        },
+        {
+            "start": 2688.83,
+            "end": 2719.7,
+            "text": "see the test case now it will run the test case and will tell whether it passed or not not tc2 but tc3 ok you understood the test case what is the test case there are 3 types of test case if you want more then you can give 10 types of test case as much complex as you want do whatever you want from here to here now let's see whether it passes or not ok it is doing something till then let's see whether the fuzzy change in the code or not"
+        },
+        {
+            "start": 2720.05,
+            "end": 2745.3,
+            "text": "Fuzzy match is changed. And what has been done about retries? Retry counter. Okay. Okay. Okay. Okay. If state cooked retries. Okay. Okay. Okay. I realized the retry to first run is three. Each rerun cost a retry. Okay. Okay. That's the wording. What is he saying?"
+        },
+        {
+            "start": 2745.3,
+            "end": 2774.64,
+            "text": "it doesn't take retry in the first try, it takes retry in the second try suppose you ask the cook to make it, he is making it if it fails once, he retries once more, then that will be one attempt that will not be the second attempt, that is one retry if it fails the second time, that is the second retry if it fails the third time, then it is over that means this is it, so let it be there is no problem in it, you can change it anytime now you have seen move retry, now let it run the test, then let's see what it does"
+        },
+        {
+            "start": 2776.27,
+            "end": 2801.5,
+            "text": "Tc2 needs three cook run to succeed. All three tests passed. So by doing this, you can make sure that my code is sane. This does not mean that there is no bug in this code. This code is ready for production. No, there will be a bug. But how will you test according to yourself? You will test according to yourself. If this test fails,"
+        },
+        {
+            "start": 2801.5,
+            "end": 2829.81,
+            "text": "so if there was a bug then it would have fixed it now if you write as many complex tests as possible then you will get to know that in this much also it holds and holds and holds whether there is a bug or not no one can tell this when there is a bug then you will get to know that yes this also happened ok whatever you can think of you will have to do it accordingly so this was a full project and this is the method of coding with any LLM and we hope that you have understood it in a very clear way ok let's meet in the next video we will start the next week 5"
+        }
+    ]
+}

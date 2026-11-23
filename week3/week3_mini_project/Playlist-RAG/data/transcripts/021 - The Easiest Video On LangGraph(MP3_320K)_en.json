@@ -1,0 +1,249 @@
+{
+    "audio_file": "021 - The Easiest Video On LangGraph(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1162.381,
+    "segments": [
+        {
+            "start": 0.37,
+            "end": 29.68,
+            "text": "Lang graph, bro, teach me Lang graph, bro, Lang chain, teach me Lang graph. The most comments we have seen in this AI course are about this only. Okay. I mean, a child who does not know the full form of LLM was also asking from the beginning when will Lang graph come. It has come, bro, take it, read it, you will get a job. Okay. So, now look, Lang graph is a simple thing. Lang graph looks complex because if you search on YouTube, you will get a playlist. 100 lectures, 200 lectures, 3, I mean, people"
+        },
+        {
+            "start": 29.68,
+            "end": 50.69,
+            "text": "Languagraph is not as complex as it is explained in depth. It is a simple thing, a small logical thing. So there are three parts of Languagraph. The first part is what is Languagraph? Why is Languagraph? And how is Languagraph? There are only three ways to read anything. There are only three parts. What is that thing?"
+        },
+        {
+            "start": 50.69,
+            "end": 77.02,
+            "text": "Why is that thing and how do we use it? In today's lecture, we will cover what and why. In tomorrow's lecture, we will cover how to use it. It will be simple, okay? Without any fancy word, without any complicated mathematics, we will simply read it. So see, Lang graph. There is a graph in it somewhere, so remember this. Now see, what is a Lang graph in very simple terms?"
+        },
+        {
+            "start": 77.02,
+            "end": 101.41,
+            "text": "In the previous lecture, what did we learn? We learned how to make a simple AI agent. What did we learn? How to make a simple AI agent. What did we do in that? We told you that what does AI agent mean in Hindi? When you give LLM the access to a function or API, what do you call these two together? It is called an agent."
+        },
+        {
+            "start": 101.41,
+            "end": 124.4,
+            "text": "When you provide a functionality to LLM, like if you give a calculator function to LLM or if you give a web search function to LLM, then we start calling it AI agent. So we made the agent ourselves. What does it mean to make it ourselves? We had written two functions. What is called a function? It is called a tool. After that, what did we do? We had explained those tools to LLM."
+        },
+        {
+            "start": 124.4,
+            "end": 142.88,
+            "text": "Now what used to happen is that when you used to send a query, then our LLM, the LLM of our GROK used to take the decision of which tool to use. And when he used to take a decision, then he used that tool and returned you the final answer. It used to work in the same way that if you are asking that"
+        },
+        {
+            "start": 142.88,
+            "end": 166.45,
+            "text": "In the case of Pratyush Narayan, LLM thought that the web search tool would be better in this case. Or if you ask what is 10x21, then he thought that the calculator tool would be better in this case. And we had made an AI agent like this. Now what is the problem? This was a simple AI agent, it had two functions, one calculator and one web search. It was very good that it was made."
+        },
+        {
+            "start": 166.48,
+            "end": 184.91,
+            "text": "Imagine when you are joining a company and they ask you to make an AI agent. There will not be 2 functions. There will be 20 functions. There will be 20 functions or 20 types of tools."
+        },
+        {
+            "start": 184.94,
+            "end": 199.62,
+            "text": "Now, it will not be the case that you have to use every tool only once. It will not be the case that you have to use every tool only once. You will have to use multiple tools. Suppose you get a problem statement."
+        },
+        {
+            "start": 199.62,
+            "end": 219.66,
+            "text": "Assume you get a problem statement. We are just explaining it to you because we don't want you to read something and you don't even know why you read it, why you read it in vain, why you wasted two hours. No. Assume you join a company and there you get a problem statement that listen, make an agent who"
+        },
+        {
+            "start": 219.66,
+            "end": 244.37,
+            "text": "purchase parts, let's say there is a hardware company, let's say there is a chips company, let's say NVIDIA, consider NVIDIA, it is a very good example, NVIDIA, now you are told that NVIDIA will buy a lot of things, it will buy to make chips, let's say it will buy something from a semiconductor, it will buy RAM from somewhere and so on, whatever hardware it has to buy, it will buy a machine, it will buy anything, now you are told that this whole parts purchase system,"
+        },
+        {
+            "start": 244.56,
+            "end": 271.44,
+            "text": "Now this is very human that from somewhere an engineering team requests that we have to buy RAM. Now he goes to a desk, a manager is sitting on that desk, the manager approves him. Now after that he sends a request to the shop, the shopkeeper sees him, then the part is delivered. So this is a very big cycle. So do one thing, automate this process. What to do with this process? Automate the whole process in the AI agent. Okay, so you say, okay, let's make it."
+        },
+        {
+            "start": 271.66,
+            "end": 293.73,
+            "text": "Now you make an LLM for this. For which? LLM. Now see there can be a lot of tools in this. First of all, what can happen is that a review tool should be made. A review function should be made that the request that is coming. Suppose someone is saying that we want RAM. Is it necessary or can it be done without it? Because it costs money. RAM does not come for free. It is not like that if any person is requesting then you do not review him."
+        },
+        {
+            "start": 293.73,
+            "end": 317.41,
+            "text": "so there should be a review from an engineering team that we need a 3D printer there should be a review that do you need a 3D printer? send it to them and ask them why do you need a 3D printer? what are you printing? why not? so there should be a review after that there should be a human approval step that if the review is done"
+        },
+        {
+            "start": 317.41,
+            "end": 344.67,
+            "text": "A human approval step means that a human gets a mail and is asked whether you approve this or not. After that, let's say there is an update of a database. A database has to be updated. How can a database be updated? It has to be updated on what has been lost this month. After that, the vendor will receive a request."
+        },
+        {
+            "start": 344.67,
+            "end": 367.22,
+            "text": "Once the vendor says yes, I have it available, then there may be a payment function that goes to Nvidia's bank account. And while doing all this, there is a final delivery. So you are understanding that this system is a bit complex. What is this whole system? That you will get a request from an engineering team that we want this thing. Now, first of all, you will review its LLM."
+        },
+        {
+            "start": 367.22,
+            "end": 396.54,
+            "text": "then you will get the human approval, then the database will be updated that this thing is being purchased according to this person. After that, the vendor i.e. the shopkeeper will get the request. After that, the payment process will be done from NVIDIA. After that, delivery will be done. So, this is the whole cycle. Now, look at this. In this, all the tools are dependent on each other. It is not like every tool is different. No. Every tool is dependent on each other. Why is it dependent? Assume that your first tool is called."
+        },
+        {
+            "start": 396.54,
+            "end": 423.95,
+            "text": "Your first tool is called review. Suppose that the review fails. In this case, should we go to human approval? It is possible that we should go as per the use case. If it fails, then we should go to human approval. Let's assume that if the review passes, LLM really needs it, then it is possible that if the review passes,"
+        },
+        {
+            "start": 423.95,
+            "end": 440.22,
+            "text": "So the next step is to update it in the database. Suppose the database update fails. Anything can happen, right? Update in the database doesn't work, it doesn't work, it doesn't work. It failed. Now what will happen? There should be some other things."
+        },
+        {
+            "start": 440.22,
+            "end": 469.47,
+            "text": "If the database is passed, then the next step should be to go to the vendor for the request. Suppose the vendor refuses and fails, then what will happen? I don't know what will happen. Something else will happen. If by chance the vendor also says that we also have it, then the next step should be the payment. Suppose the payment fails and Nvidia doesn't have that much money to pay. The payment can also fail."
+        },
+        {
+            "start": 469.47,
+            "end": 497.17,
+            "text": "After that, a different process will take place. If the payment is passed, then the final stage will come that the delivery is ready. So, you can see that this is a bit of a complex process. Other tools depend on the output of one tool. It will not happen that you call the review and place the order irrespective of what happened in the review. No. Everything is dependent on each other. There is a chain, a small chain that this will happen, this will happen, this will happen."
+        },
+        {
+            "start": 497.17,
+            "end": 511.33,
+            "text": "For example, human approval is taking time. Even after this, it will be more like retry and see, ask the human again if it is needed. It is possible that the manager who went for approval said that it is not needed."
+        },
+        {
+            "start": 511.33,
+            "end": 536.5,
+            "text": "Now you are again contacting the engineering team. You are telling them that this request has not been passed. The engineering team sends you some other data that no, we need this. This product that we are launching needs a 3D printer. You send it to the human again. So you are seeing that there are many to and fro cases. What will happen if this does not happen? What will happen if this fails? What will we do if this is successful and this fails? So it is a very complex system."
+        },
+        {
+            "start": 536.5,
+            "end": 555.78,
+            "text": "Now imagine, the agent code that we had written, which had two Python functions, call this Python function, then call this one. If you go to write this in code, then your code will look very useless, very ugly. If else, if else, it will look like this. Your code will look like this."
+        },
+        {
+            "start": 555.78,
+            "end": 581.5,
+            "text": "a very useless if-else if-else type of code will be made. That first of all, send here, here it failed, send here, here it passed, send there. You will keep writing this. In total, this will become very ugly and complex. This will become very ugly and complex. The person who wrote it, if someone is trying to understand it, that what happened in it. Suppose someone placed an engineer order and it failed."
+        },
+        {
+            "start": 581.5,
+            "end": 610.94,
+            "text": "Now what has failed? Database failed, approval did not come, payment did not go, vendor did not have it, something came and it was faulty. What happened? So this system will become so complex that you will not be able to handle it by yourself. If you start writing its code that we need this and that, you will not be able to handle it. What comes here? Lang graph."
+        },
+        {
+            "start": 610.94,
+            "end": 631.57,
+            "text": "Lang graph behaves like a management service. Whenever you try to build a complex agentic system, Lang graph behaves like a management service or orchestrator service."
+        },
+        {
+            "start": 631.57,
+            "end": 643.3,
+            "text": "It hides all these complexities. You don't have to do so much mathapachi. This mathapachi makes the length graph easy. Now I will explain what it means."
+        },
+        {
+            "start": 643.3,
+            "end": 673.02,
+            "text": "Now you will say that how does a land graph solve this? You said that it will be such a complex system that after this, this, this, this, how will we handle that much? What is the option from which tool? How will we handle that? So see, land graph gives it a structured way. It provides you with a structured way. What to do? To make an agentic system. There are three things in this. First is state. Second is nodes. And third is edges. What is the third? Edges."
+        },
+        {
+            "start": 673.02,
+            "end": 701.78,
+            "text": "First of all, state. What is state? You understand state like this. A big white board. A big white board. A big white board. Shared white board. Shared white board. What does this mean? Suppose there are 20 types of tools in your agentic system. There are 20 types of tools. After this tool, this tool, that tool, whatever is happening. What is every tool doing? Every tool's"
+        },
+        {
+            "start": 701.78,
+            "end": 726.93,
+            "text": "What is the result? Suppose you have used 4 tools till now. According to that, there must be some result. You have used approval, review, database. Now what happened in that? Review was passed. Human approval was passed. Database failed. So there is a state of your system now. For this request, what is the state? Like if someone asks for an update. If 5 people are working in an office."
+        },
+        {
+            "start": 727.06,
+            "end": 756.66,
+            "text": "5 people are doing different things. Some are making front-end, some are making back-end, some are making database, some are making payment gateway. They are doing different things. But suppose there is a manager. The manager will come and ask the team what is the state of the team, what is the state of this project. So 5 people will have to tell that this is the state. That the back-end is running and the payment gateway is running. The database is not running and there is no red button in front-end, there is a green button, there is a bug. So how will all this happen? This will happen only then."
+        },
+        {
+            "start": 756.66,
+            "end": 785.76,
+            "text": "when these five people will write their things on this whiteboard. Suppose a person makes a backend, then he will write on the whiteboard that we have made the backend well. If the database person gets an error, he will write on the whiteboard that this type of error is coming in the database. The front-end person will write that the red button had to be made, but the green button has been made and it is being debugged. So whatever the state of the system is now, it is written on this whiteboard. This is what state means in the lag graph."
+        },
+        {
+            "start": 785.76,
+            "end": 809.2,
+            "text": "What is happening so far? When all the tools are working together, LLM is sending a message to the tools, the output is coming from the tools, LLM is reading it, according to that, what decision is being taken? Where is all this found in Langraph? In a kind of shared whiteboard, which is called state. When we will code this and make an agent, then it will be more understandable."
+        },
+        {
+            "start": 809.23,
+            "end": 838.08,
+            "text": "What does state mean? It is a shared whiteboard. A shared update of everyone. Here you can see the current status of the system. What does nodes mean? Nodes means every tool that is working. Suppose you have 20 tools. T1, T2, T3, T4. You have LLM too."
+        },
+        {
+            "start": 838.08,
+            "end": 861.38,
+            "text": "So everything is a node. Like what happens in a graph? Vertex. What happens in a graph? Vertex. Everything is a node. Tool 1 calculator is a node. Tool 2 web search is a node. Tool 3 payment is a different node. LLM is a different node. So what is all this? It is a graph node. And what does edges mean?"
+        },
+        {
+            "start": 861.38,
+            "end": 888.96,
+            "text": "Edges means the same thing that is in the graph. Edges between nodes. So nodes means the things that work. For example, callllm is a function that calls llm. That will be a node. Human review is a function that mails a human and takes its response. That will be a different node. Make payment is a function that transfers payment from a bank account. That will be a different node. And what does edges mean?"
+        },
+        {
+            "start": 888.96,
+            "end": 917.52,
+            "text": "edges means how all these nodes will be connected to each other how all these nodes will be connected to each other means you can see something like this in the final agentic system that you say that I have one node which is review and the other node is review if it passes then you have to go to the next node which is human approval if it fails"
+        },
+        {
+            "start": 917.52,
+            "end": 946.26,
+            "text": "then who should we go to? Let's say we have to mail it to the engineering team that we have failed the review. Similarly, if the human approval is passed, then who should we go to? We have to go to DB Entry. If the human fails, then who should we go to? We have to mail it back to the engineering team. So what is this? See, this is a graph type structure. What is this? This is a circle node where the actual work takes place. What are the edges?"
+        },
+        {
+            "start": 946.26,
+            "end": 971.89,
+            "text": "After every node, what should happen? If this type of output comes in this node, then what should happen? Call this node. If this type of output comes from this node, then what should happen? Call this node. So you can see that it is a graph type structure. It will start and end somewhere. That is why this thing is called Lang graph. That is why this thing is called Lang graph because it represents your agentic system in this way."
+        },
+        {
+            "start": 971.89,
+            "end": 991.49,
+            "text": "It is not that you have to go somewhere and press the button to use the line graph. Or you have to go somewhere and make a circle and this. No, you have to write the code. But the best way to understand the line graph is that it converts your system into a graph. And you can go and see what is happening in my system."
+        },
+        {
+            "start": 991.49,
+            "end": 1017.5,
+            "text": "Assume that something has failed. Now you can see very clearly which thing has failed. Assume that something has failed here. It means that human approval has failed. Now you don't have to go and see the whole graph. What happened here? It has failed exactly here. So the work of land graph is that it gives you a structured method of making your system. So you define what information will be stored in my state."
+        },
+        {
+            "start": 1017.5,
+            "end": 1043.39,
+            "text": "What will be my nodes? Now, what will be the relationship between nodes? Meaning, what will be my edges? If an output of a node comes, then after that, which node should be called? Which node should be called in one type of output? Which node should be called in another type of output? So, basically, you are converting your system into what? You are converting it into a graph. This is called a land graph. This is all it is."
+        },
+        {
+            "start": 1043.39,
+            "end": 1072.88,
+            "text": "Now, one more question will come that when this was such a good thing, then why did you write that agent program by yourself? Why didn't you use Langraph there? That's why you didn't use it. Because you should also know how to write by yourself. When we wrote Calculator and Web Search, we could also use Langraph there. But you should also know how to write by yourself. It won't happen that if you have access to Langraph, then you will be able to make an agentic system. If not, then you won't be able to make it. This shouldn't happen."
+        },
+        {
+            "start": 1072.88,
+            "end": 1102.85,
+            "text": "you should have come to make it yourself. This was the purpose of that. What is the purpose of a land graph? Now, take your learning towards the complex. Now, you can see how complex the system is. You can make it very easily. There are one or two lines in this. Add a node. Add a node. Add an edge. Add an edge between them. This means that whatever the graph is, there is a very simple syntax to make this graph. Which we will show you tomorrow or day after tomorrow in the next lecture. But land graph in a nutshell is this."
+        },
+        {
+            "start": 1102.85,
+            "end": 1111.02,
+            "text": "Langraph is a framework or a library to represent your agentic system in a structured way."
+        },
+        {
+            "start": 1111.02,
+            "end": 1134.45,
+            "text": "Langraph gives you the opportunity to make it. That's why Langraph is so important. Because whenever you make a complex agentic system, you have to use Langraph. That's why it happens. Langraph is not a separate thing. It's a different technology. No, no, no, no. It's a management system. It's a way of doing management. It's a way of structuring. Okay? So, a lot of the headless stuff, if-else, if-else, if-else, that's what Langraph"
+        },
+        {
+            "start": 1134.45,
+            "end": 1162.38,
+            "text": "Thank you."
+        }
+    ]
+}

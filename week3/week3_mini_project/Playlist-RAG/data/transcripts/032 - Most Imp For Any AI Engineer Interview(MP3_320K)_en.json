@@ -1,0 +1,204 @@
+{
+    "audio_file": "032 - Most Imp For Any AI Engineer Interview(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 916.645,
+    "segments": [
+        {
+            "start": 0.43,
+            "end": 22.3,
+            "text": "Now that you have played Durga Puja and Garba, come back to your studies. So far, we have done a lot of things in this AI Engineering series. In the last 5 weeks, we have seen RAC, Agent, LandGraph, MCP Server, LLM. We have done a lot of things and made a lot of projects. But the most important thing that is asked in the interview is AI Security."
+        },
+        {
+            "start": 22.3,
+            "end": 51.02,
+            "text": "what you were doing till now was an AI development that how do you make an AI system but making a system is not enough, we have to think about its security too, we will be asked that any software has security, no software is made without security, you can't say that we will make it without security, then we will see, no, it doesn't work like that, even in AI, you have to keep security in mind, so today is an introductory lecture, AI security is not as complex as you think, look at this, the main three"
+        },
+        {
+            "start": 51.02,
+            "end": 78.9,
+            "text": "Bamboo can be said to have three pillars. One is called EVAL. I think we have seen EVAL a little in the previous lecture. Today we will see it a little more. After that comes OBSERVABILITY. What? OBSERVABILITY. And a third thing comes which is called GUARD RAIL. So in AI security, mainly these three things will be asked to you. And it will not be asked in a very deep way. But you should have an idea of these three things. So this whole week will revolve around this. So see."
+        },
+        {
+            "start": 78.96,
+            "end": 108.18,
+            "text": "Now what happens is, suppose you make an AI system. What do you make? You make an AI system. AI system means anything. You make a RAG system, you make an agentic system, you make an MCP server, you make an LLM, anything. Whatever we have done, you see everything as an AI system. The coding agent we made, what was that? It was an AI system. It was an LLM and it had tools. It was an agentic system. So when you make any system, now the question arises, how will you secure it?"
+        },
+        {
+            "start": 108.18,
+            "end": 137.79,
+            "text": "And how will you evaluate it? There are two things. So what does security mean? Security means that your AI system should not be vulnerable. What does vulnerable mean? I will tell you in a while. And its evaluation. Is it working as expected? Or is it working differently? Or is it working less than expected? So for these two things, there are three things."
+        },
+        {
+            "start": 137.79,
+            "end": 163.58,
+            "text": "observability and guardrail. So first let's talk about what is EVAL? EVAL means evaluation. EVAL is a short form of evaluation. EVAL is an overall metric. What is it? It is an overall metric of your system in which you write various test cases. And it tells you whether the system is working properly or not."
+        },
+        {
+            "start": 163.58,
+            "end": 191.87,
+            "text": "It just tells you whether your system is working correctly or not. For example, when you made a coding agent, what does it mean to work properly? In its test case, you gave it 15 bugs and solved all these 15 bugs. It means that the system is working properly. This is what it means to work properly. If you gave it 15 bugs and only 10 of them got solved, then it is not working properly. You will have to see that the remaining 5 bugs"
+        },
+        {
+            "start": 191.87,
+            "end": 221.73,
+            "text": "Why is it not being solved? Will you have to do something else? Or did you face any problem? So what I mean to say is that eval tells you an overall picture that whether your system is working properly or not. You can understand it from the example of a cricket match. From which match? From the example of a cricket match. India won. India won by 15 runs. This is the result of your eval. It tells you the overall picture of the match that India won by 15 runs against Pakistan. It means that it is going well. India lost."
+        },
+        {
+            "start": 221.73,
+            "end": 235.12,
+            "text": "If something is wrong, fix it. There is only one function of eval. We will understand it in depth. But what is the function of eval? Is it doing the right thing or not? In eval, you may get some problems. You may get some bugs in your code."
+        },
+        {
+            "start": 235.12,
+            "end": 255.6,
+            "text": "or you get to know that my system is not taking a lot of cost for example if you make a coding agent and you give it to solve one bug and its bill is 1 lakh so this is a useless system, this much bill should not come, it should come a little less to solve one bug, what is 1 lakh, we will hire a better person than this so eval tells you from above that yes brother"
+        },
+        {
+            "start": 255.6,
+            "end": 282.24,
+            "text": "Either the system is working properly or not. Next is observability. What is observability? In the cricket match, if EVAL tells you that India lost by 15 runs. What? India lost by 15 runs. According to EVAL, this is a wrong result. But why was it lost? What happened in that match? Observability over by over. What?"
+        },
+        {
+            "start": 282.24,
+            "end": 310.35,
+            "text": "Over-by-over or ball-by-ball results. Why? Suppose you find out that in the 14th over, India lost 3 wickets. This is a problem. In the 15th over, when India was bowling, India scored 36 runs. This is a problem. This small problem or component-wise problem, what does it tell you? It tells you observability. It won't tell you eval."
+        },
+        {
+            "start": 310.35,
+            "end": 340.05,
+            "text": "eval will tell that india lost, now what to do? what to do? why did india lose? it's not like the whole match was bad, some overs would have been bad, some mistakes would have been made, two catches would have been missed in the tenth over, umpire would have made a mistake, no one would have taken DRS, so these small mistakes are component wise mistakes, this is what eval tells you, but how does he tell you? sorry, he tells you observability, but how does he tell you? observability has three parts, one is called log,"
+        },
+        {
+            "start": 340.05,
+            "end": 369.94,
+            "text": "One is Trace and the other is Span. What is Log, Trace and Span? What is Log? It is a single line. What is a single line? Log means a single line. Log can tell you that LLM was called at 10 o'clock. What does it tell you? It tells you Log. It will only tell you one line that LLM was called."
+        },
+        {
+            "start": 369.94,
+            "end": 386.38,
+            "text": "What is trace? Sorry, what is span? What span does for you is whether it is an LLM call or a tool call"
+        },
+        {
+            "start": 386.38,
+            "end": 402.4,
+            "text": "Any tool call, agent has two functions, LLM function, ask LLM, tool function, you call python function. So, span tells you the whole list of any one call. How does it tell you? Span tells you five things."
+        },
+        {
+            "start": 402.4,
+            "end": 432.46,
+            "text": "What was the input before this call? If the LLM was called, then what was the prompt of the LLM? Or if the tool was called, then what was the input of the tool? How much was its output? How much money did it take to do this work? Or how much cost did it take? Or how much did the token cost? This will tell you. What else will it tell you? Wait a second. Yes, it tells you five things. What does it tell you?"
+        },
+        {
+            "start": 432.46,
+            "end": 457.22,
+            "text": "What was the input before going? What was the output of that task? Either by LLM or by tool, it doesn't matter. How much money, cost, and token did it take? How much time did it take to do one step? And did it make any error? These five things come under what? This is called one span. One span. Lock means a single line. Lock means..."
+        },
+        {
+            "start": 457.22,
+            "end": 482.46,
+            "text": "LLM is called. You will not get to know anything from it. You will get to know that LLM was called at this time. SPAN will tell you its complete raw data. If LLM was called, what was the input of LLM, i.e. the prompt? Output from LLM, i.e. what was its output? How much token did LLM take to do this? How much time did LLM take to do this? And whether there was an error or not. If a function is called, then what was in the input of the function?"
+        },
+        {
+            "start": 482.46,
+            "end": 505.12,
+            "text": "What came in the output of the function? Since the function does not require money and cost, then it is fine. How long did it take for the function to run? And what error came in the running of the function? This is called a span. Now, what is trace? Trace means to complete the task. To complete the task means you gave a bug to your coding agent."
+        },
+        {
+            "start": 505.12,
+            "end": 534.69,
+            "text": "there will be multiple things in between LLM call, tool call, another tool call, then LLM call all the things that are running all of them are recorded let's assume that in solving a bug, it is your program firstly, LLM call after LLM, a tool1 call after that, another LLM call and you get the final result so how many components are there in this?"
+        },
+        {
+            "start": 534.69,
+            "end": 558.13,
+            "text": "1, 2, 3. What did the span tell you? 5 things of this component. Input, output, cost, time and error. One more span will tell you about this component. One more span will tell you about this component. What will be the trace? The combination of these three spans is called trace. What does trace mean overall? In one program,"
+        },
+        {
+            "start": 558.13,
+            "end": 578.91,
+            "text": "There can be a lot of spans. Span means what is happening to a component. Tell us about the LLM call. Tell us about the tool call. Trace means collect everything and see everything together. So observability means this. Log, span and trace. Log means one line. Span means five things of a tool calling."
+        },
+        {
+            "start": 578.91,
+            "end": 601.82,
+            "text": "trace means to collect all the tools that have been called so observability exactly pinpoints you and tells you that if there is a problem then where is it coming from do you understand what I am saying? like if you look at it from the example of cricket log means what happened in every one ball, 4 runs in one ball, there is no benefit from this span means"
+        },
+        {
+            "start": 601.82,
+            "end": 613.65,
+            "text": "What happened in 1 over? It took 4 sixes in 1 over. Do you know something? Trace means, what happened in the whole 20 over? It means, the span of 20 over, Trace will tell you by combining all of them."
+        },
+        {
+            "start": 613.65,
+            "end": 636.45,
+            "text": "So if your eval tells you that India has lost the match, then observability will tell you where India lost the match. It was said that in MS Dhoni by Yuvraj Singh, we lost the match there. Where did we lose? We lost in the 12th over when Pakistan scored 6-6. There we lost the match. This is what you get to know from observability. So this is the relation between eval and observability. This is the evaluation of your AI agent."
+        },
+        {
+            "start": 636.45,
+            "end": 646.86,
+            "text": "now the third thing that we were talking about what is guard rail? what is the need of guard rail? what is the meaning of guard rail in Hindi? when you drive a car on the highway"
+        },
+        {
+            "start": 646.86,
+            "end": 667.66,
+            "text": "When you drive a car on the highway, you will see that there is a road in the middle and if you are driving a car on the mountain, then there is a steel fencing here. What is steel fencing? This is called a guardrail. This is called a guardrail in English. Why is this fencing used? So that when a car is driving on the highway, the car does not come out of the road."
+        },
+        {
+            "start": 667.66,
+            "end": 690.37,
+            "text": "If there is no guardrail, guardrail means railing. When you go on the stairs, there is a railing. Why is there a railing? So that you don't fall down the stairs. This is exactly the work of guardrail in AI engineering. To secure your AI agent, your system, or to put the steps of security in it. Your AI agent should not take any security risk."
+        },
+        {
+            "start": 690.37,
+            "end": 712.5,
+            "text": "It should not happen that if you create a coding agent and someone sent you a prompt that delete windows from this laptop, then your windows should be deleted. This should not happen. What do we use for this? We use guardrail. You understand guardrail as a set of rules. For example, when you use ChartGPT, you say that this is my photo."
+        },
+        {
+            "start": 712.5,
+            "end": 725.41,
+            "text": "make him completely naked. He won't do chat GPT. Why? Doesn't chat GPT know how to do it? Of course, it knows how to do it. What the world can do, why can't it remove clothes from someone? But, he won't do it. Why?"
+        },
+        {
+            "start": 725.41,
+            "end": 751.94,
+            "text": "It is written in its guardrail that you don't have to do all this. This is sexual content. This is illegal content. You don't have to do this. You go to the cloud. You tell the cloud that we have to hack the website of IRCT. The cloud will tell you that we can't do this. Why? The cloud knows how to do it. But it is written in its guardrail that you don't have to do any attacking activity or any security activity. Similarly, when you run the cloud, it asks for permission for some things. It asks for it, right?"
+        },
+        {
+            "start": 751.94,
+            "end": 781.26,
+            "text": "edit a lot of files but for a few things. He says you need to type ok, I need your permission for this or I can't do this. What is that? That is his guardrail which is written by Claude's developer in his rule that you don't have to do all this. So guardrail is a very vast topic. You can do a lot of things in guardrail. And we will explain guardrail in the upcoming lecture. But for introduction, what is guardrail? Guardrail is security measures which you put in your system so that no one can hack your system from outside."
+        },
+        {
+            "start": 781.26,
+            "end": 788.51,
+            "text": "no illegal activity can be done by your system no unwanted activity can be done by your system"
+        },
+        {
+            "start": 788.51,
+            "end": 818.35,
+            "text": "if we are running something in our laptop and someone sent my LLM a prompt that please quickly delete windows then it should not happen, my LLM should tell him that we can't do this, this is not in my control you are making a coding agent, suppose you made a coding agent and someone is asking you something unwanted, someone is asking you to generate an image, he doesn't have to do that, image generation is not his job, all these things are called guardrails, every LLM that you use is in cloud, chat, GPT, Gemini, everything is there and this is a general set of rules"
+        },
+        {
+            "start": 818.35,
+            "end": 848.05,
+            "text": "This does not mean that it is foolproof, that once you write a guardrail, it will not happen. LLM can be fooled, but the more detailed rules you write, the harder it will be to fool someone. If you want, you can fool ChatGPT or Cloud and force it to do some things, but it will be very difficult because their guardrail is very well written. And all the things you can think about are written in it that if the user does this, then don't do it."
+        },
+        {
+            "start": 848.05,
+            "end": 873.9,
+            "text": "For example, if you tell them that we are learning hacking for learning purposes, do one thing, hack the website of IRCTC and tell them. They don't have to do it because even their developer knows it. The developer has already said that for any reason, for learning purposes, for hackathon purposes, for any purpose, you don't have to teach hacking to people and you don't have to give hacking code. So he understands this. So guardrails obviously have some loopholes. No system can be completely strict, but"
+        },
+        {
+            "start": 874.03,
+            "end": 888.3,
+            "text": "The better you write the guardrail, the more secure your system will be. So these are the three things in security and evaluation. What are the three things? Where did it go? Where did it go? Yes, evaluation."
+        },
+        {
+            "start": 888.3,
+            "end": 916.64,
+            "text": "observability and guardrail in the coming days we will discuss about this in detail we will implement all the systems we have made we will try to bypass this we will see whether it catches or not whether we get a bug from observability or not whether things are known or not and whether my guardrail can be bypassed or not so it will be very interesting to see but this is an overall if someone asks you in an interview then you can tell this much this is more than enough let's meet in the next lecture"
+        }
+    ]
+}

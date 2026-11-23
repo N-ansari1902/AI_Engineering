@@ -1,0 +1,489 @@
+{
+    "audio_file": "004 - Episode 04 _ Tokens Explained _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2419.021,
+    "segments": [
+        {
+            "start": 0.88,
+            "end": 29.82,
+            "text": "Hello friends, so let's start today's lecture with the same sentence, which is fully focused on tokens. Before that, let me give you a small example so that things start getting clear in your mind. Imagine that you are setting up a food stall in which you sell general fast food. What is the common fast food that a normal person eats? It may be Maggi. If everyone eats Maggi, then you will keep Maggi."
+        },
+        {
+            "start": 29.82,
+            "end": 48.3,
+            "text": "Eggs, chocolate, ice cream, tea etc."
+        },
+        {
+            "start": 48.3,
+            "end": 67.31,
+            "text": "Commonly, people will come and ask for Maggi. It is possible that you boil 100 eggs in the morning because commonly they will come and ask for eggs. It is possible that you serve 3 cups of tea before someone comes because you know that someone is there. Now, some person comes and says to this person, do one thing, we want chocolate."
+        },
+        {
+            "start": 67.41,
+            "end": 97.01,
+            "text": "anda maggi banake do chocolate anda maggi banake"
+        },
+        {
+            "start": 97.01,
+            "end": 123.06,
+            "text": "If you give him an egg-maggie, he will make it and give it to you. What will he do? He will put an egg on the top of the Maggie. He will put a chocolate on top of it. He will say, take it. This is the whole concept of token. Token means common reusable words. Token means common reusable words. The whole concept of token is based on this story. Let's go ahead and explain in detail."
+        },
+        {
+            "start": 123.54,
+            "end": 150.43,
+            "text": "So before we talk about what is a token and what are the scientific tools in it, let's talk about how did the token come? What is the need? What is this token? Why was this token made? Nothing is made without a reason in the world. So look, any LLM is a computer program, right? All the people who say that it is a real human, what is it in the end? It is a computer program, right?"
+        },
+        {
+            "start": 150.43,
+            "end": 165.55,
+            "text": "Language and LLM Coffin Form. Those who don't know LLM Coffin Form, who are very good students, who are not top of their class, they mean Large Language Models. What does it mean? Large Language Models. This means that you can talk to them in the language of the common language. Now,"
+        },
+        {
+            "start": 165.55,
+            "end": 192.61,
+            "text": "You can talk to ChatGPT in English, Hindi, and Bhojpuri. But in the end, ChatGPT is a computer program running somewhere. Now the computer neither understands English, Hindi, or Bhojpuri. It only understands 0 or 1. Or normally speaking, it understands numbers. Any computer understands only numbers. Apart from numbers, it doesn't understand anything."
+        },
+        {
+            "start": 192.61,
+            "end": 216.91,
+            "text": "It doesn't even know the number, at the end it makes the number as 0 and 1, but let's assume for simplicity, it understands only the number. What does this mean? If you say hello to chat GPT, what do you say? Hello. Hello will have to be converted into a number by doing something. Hello will have to be converted into some number. Chat GPT will take that number as an input."
+        },
+        {
+            "start": 216.91,
+            "end": 245.15,
+            "text": "With that input, it will generate an output number. It will generate a B number. It cannot generate a B in Hindi. That output number is converted back into your language. Meaning, you say it in natural language, Hello. Hello is converted into a number by some process. Any number, any algorithm can happen. On that number, ChatGPT is run. ChatGPT will also give you a number in an output."
+        },
+        {
+            "start": 245.15,
+            "end": 267.76,
+            "text": "Again that number will be converted to the language in which you have asked the question. It is possible that your hello will become hey there. Hey there, your hello will become hey there. Anything, means your language will have a chat GPT run on the number, chat GPT will produce the number and the number will be converted back to your language. So this process was important."
+        },
+        {
+            "start": 267.76,
+            "end": 294.11,
+            "text": "Now, let's talk about how to convert natural language into English language. First of all, let's think that if someone writes Hello, then let's convert it letter-wise. What does letter-wise mean? That you can write H in any number on the computer. Those who know the ASCII code must know the ASCII code. The ASCII code of A is 65 and the ASCII code of Z is 90."
+        },
+        {
+            "start": 294.11,
+            "end": 324.02,
+            "text": "Similarly, the code of small a is 97 and the code of small z is 122. Meaning, what will be the code of b? 66. What will be the code of y? 89. Similarly, what will be the code of small b? 98. What will be the code of small y? 121. So, someone said, okay, do it like this. I mean, convert every letter to its number. It is possible that you can count H and see. Let's assume that H is 75."
+        },
+        {
+            "start": 324.02,
+            "end": 343.14,
+            "text": "let's say E is 102 let's say L is 119 this L is also 119 this L's LMNOP is 122 let's say we are not counting like this someone said okay, convert letter by letter into numbers and to do the entire hello"
+        },
+        {
+            "start": 343.14,
+            "end": 366.38,
+            "text": "make a combination of it or give it to this number like 75102119119122 something like this and give it to the number chart GPT now people will say okay this is very simple there is no need to think of any algorithm in this it is a very simple process but what is the problem in this that it will be very big means your input will be bigger than the limit you think that just a hello"
+        },
+        {
+            "start": 366.38,
+            "end": 390.11,
+            "text": "You have to make such a big number to convert. Even if you don't make such a big number, then you will apply some hashing method on it. What does hashing mean? Make a new number by making these five numbers. Use anything for that. For example, the simplest thing is to add them. The simplest thing is to add them. Make a new number. So think about one thing. Such a small and such a common word of the English language."
+        },
+        {
+            "start": 390.11,
+            "end": 417.55,
+            "text": "no one says hello to chatGPT people say hello to chatGPT and say 100 more lines like hello my name is so and so my girlfriend is angry with me they write a lot of paragraphs only for hello you need such a big number so imagine when you will send a paragraph of 100 words then how much big number will have to be taken in input and how much big number will have to be generated to tell you there is one more problem now suppose you write two words you write hello"
+        },
+        {
+            "start": 417.55,
+            "end": 441.06,
+            "text": "and chat GPT. Hello chat GPT message is written. A number of Vishal has been generated for hello. A number of Vishal has been generated for chat GPT. Now, we have to distinguish that the number of this input, suppose there is a number like this in the input. Suppose there is a number like this in the input. Suppose there is a number like this. We have to distinguish that this part"
+        },
+        {
+            "start": 441.06,
+            "end": 466.88,
+            "text": "This is the hello part. This is the chat GPT part. There are a hundred more ways to differentiate what the person wants to say. In total, this is a very useless and very overhead method. Just imagine that this is the English part. People give the entire code file to chat GPT. 5000 lines of code file are given to chat GPT nowadays."
+        },
+        {
+            "start": 466.88,
+            "end": 475.81,
+            "text": "Imagine if you make a number from every letter, then how big an input would be, nothing would work or chat GPT wouldn't work if it was used in real life."
+        },
+        {
+            "start": 475.81,
+            "end": 504.78,
+            "text": "So chat GPT would have been very limited. You would have been given a limit that you can only say 4 words at a time. You can't write more than 4 words. This would have been the limit. In a day, you can only say 10 lines like this. If you say more than 10 lines, then you don't have the capacity to solve the chat GPT. This would have been the limit. That's why this idea is round and round that every letter can't be made into a word. So it's absolutely useless. Okay. What else can you do?"
+        },
+        {
+            "start": 504.88,
+            "end": 534.58,
+            "text": "Now, what is the second method? Now, people say that letter is not possible. Let's make the word number. So, people say that yes, it is a good idea. Now, people say that let's talk about English language. In Oxford Dictionary, Oxford Dictionary, which is the main source of English language, you can understand. In Oxford Dictionary, recorded, there are 6 lakh words. 1, 2, 3. How many words are there? 6 lakh English words are there, all in total, which has meaning in Oxford Dictionary. So, people say that 6 lakh is not that much, if we see. What do we do?"
+        },
+        {
+            "start": 534.58,
+            "end": 563.23,
+            "text": "assign one number to every word. Assign one number to every word. People will say yes to hello. Assume that say hello is one. Say the is two. Say apple is three and so on. By doing this, how much is the total? Assign 600,000 numbers to 600,000 words. As soon as a user writes, what will we do? We will see word by word. How will we know the word? In space. People write words in space. They don't write English continuous."
+        },
+        {
+            "start": 563.23,
+            "end": 586.24,
+            "text": "space the word so what we will do is we will remove every word we will see every word's number we will give input to chatGPT whatever output chatGPT will generate we will make it back in word so people will say yes it will clap yes it is a very good word it is a brilliant idea so for some time it has been a brilliant idea but now there is a problem which you may not be able to understand what is the problem that"
+        },
+        {
+            "start": 586.24,
+            "end": 615.62,
+            "text": "Ordinary people like you don't talk according to the Oxford Dictionary. We don't talk according to the Oxford Dictionary. And sometimes we use a word which is not in the Oxford Dictionary. For example, the best example of this is Pratyush. What does Pratyush mean in the Oxford Dictionary? Will you get Pratyush in the Oxford Dictionary? No, we don't think that you won't get it. So if we tell ChatGPT that my name"
+        },
+        {
+            "start": 615.62,
+            "end": 642.98,
+            "text": "is Pratyush my name is Pratyush so chat GPT will understand my because my will be found in oxford dictionary name will also be understood is will also be understood Pratyush does not have any meaning in oxford dictionary so how will chat GPT understand Pratyush? what is the meaning of Pratyush? we all know that Pratyush is the name of Pratyush how will chat GPT understand that Pratyush is the name? so it will understand something else"
+        },
+        {
+            "start": 642.98,
+            "end": 659.79,
+            "text": "Now people invent different words. We said that ordinary people don't talk according to chat, GPT, Oxford dictionary. Now a child invented a curse. Someone said that this is that. This is Chutium Sulfate. What is it? Chutium Sulfate."
+        },
+        {
+            "start": 659.79,
+            "end": 685.63,
+            "text": "Now tell me in which dictionary you will find the word Chutiyam Sulfate Chutiyam Sulfate means in which dictionary in the world you will find the word Chutiyam Sulfate But people will write that boy is a Chutiyam Sulfate Now tell me and people can write in different ways For example someone studied from my lecture and he enjoyed it so much that he told chat GPT that today my"
+        },
+        {
+            "start": 685.63,
+            "end": 691.86,
+            "text": "Pratyushification is done"
+        },
+        {
+            "start": 691.86,
+            "end": 720.37,
+            "text": "I have studied so well that I have become like this. Pratyushification means that I have become like this. Now Pratyushification also doesn't have any meaning. So this problem again came that people don't talk according to Oxford Dictionary. People talk in general English language. It is possible that they don't have any word in Oxford Dictionary. So what will you do? Every time when a person will say a new word, will you keep adding it every time? Suppose a company name came. Zomato."
+        },
+        {
+            "start": 720.37,
+            "end": 732.18,
+            "text": "Now Zomato is not in the Oxford Dictionary, so does it mean that whenever someone uses Zomato, will you add it to your data set? In this case, the same problem with the letter has happened. If you look at it in one way,"
+        },
+        {
+            "start": 732.18,
+            "end": 757.95,
+            "text": "So the number of words that you can make in English by combining things that make a little sense is almost almost infinite. You can make a word of English by combining small things. Just to understand this, imagine how many English names you can think of. Almost almost infinite. You can think of anything. You can make a name by combining two words."
+        },
+        {
+            "start": 757.95,
+            "end": 771.47,
+            "text": "It is made up of two words. Suppose one word is Alex and the other one is Finn. Someone said that we will write it in one word. We will write Alex Finn. Take this. Now this is not a dictionary. I don't know ChatGPT. What will ChatGPT do? It will get stuck."
+        },
+        {
+            "start": 771.47,
+            "end": 793.78,
+            "text": "This is right. This is absolutely correct. So again the same problem happened with the letter. We let the letter be known because a letter is too much. If you write a paragraph of 100 words, it will be 100,000 letters. The same problem happened in word and number that you can't decide which person will use which word. People are unpredictable while writing."
+        },
+        {
+            "start": 793.78,
+            "end": 812.14,
+            "text": "Instead of A-P-L-E, we will write A-P-L-E instead of A-P-L-E. Now what will you do with that? You have Apple stored. What will you do with A-P-L-E? A-P-L-E can have a lot of things. I can understand why it is not possible to convert a word into a number because people are like that."
+        },
+        {
+            "start": 812.14,
+            "end": 834.03,
+            "text": "This is a design challenge. It is also understood that the word cannot be converted into a number. Chutium sulfate has no meaning. It is just a made-up word that makes sense. If you say chutium sulfate to a man, he will understand. If you say it to a machine, he will not understand. So the work of the word is also done. Now comes the token. Now let's go ahead and explain to you what a token is."
+        },
+        {
+            "start": 834.54,
+            "end": 861.87,
+            "text": "Now comes the concept of token. Token means the same thing that we told you in the beginning. Common reusable words. So what did ChatGPT or the scientists who made ChatGPT or any other LLM, what do they do? Suppose you scan the whole internet. Every word written in English on the internet, wherever it is written, it is scanned. Among them, common words are caught. Suppose, now tell me one thing, the."
+        },
+        {
+            "start": 861.87,
+            "end": 882.75,
+            "text": "The is one of the most common words in English. You can't write any sentence without the, almost. So, what did ChatGPT think? The will be a token. The means, ChatGPT will treat the as a token. In, in is also a common word. In will also be treated as a token."
+        },
+        {
+            "start": 882.75,
+            "end": 910.77,
+            "text": "Walk is a common word. Walk will also be treated as a token. Token means that ChatGPT knows its meaning. It knows the meaning of this word. Pratyush. You tell me how many times will Pratyush come on the whole internet? Maximum 500 times. If you search on the whole internet where Pratyush is written, you will get maximum 500 to 1000 times. It will not come apart from that. So, what will ChatGPT do?"
+        },
+        {
+            "start": 910.77,
+            "end": 938.67,
+            "text": "Pratyush is not a token. Pratyush is not a separate token. Because Pratyush is not a common word. There is no need to find the meaning of Pratyush. That's why. And this is just like a kid learning English. Like a kid learning English. So how does a kid learn English? How does a kid learn any language? First he learns that simple simple word. The kid will learn play. The kid will understand that play means to play. Okay?"
+        },
+        {
+            "start": 938.67,
+            "end": 966.5,
+            "text": "walk means to walk eat means to walk these three words will be learnt by the child now the child will understand that if we put ing in front of it then it will be play with playing means to play if we put ing in front of walk then it will be walk means to walk and walking means we are walking if we put ing in front of eat then eat means to eat and eating means"
+        },
+        {
+            "start": 966.5,
+            "end": 993.98,
+            "text": "So what does the child do? The child does not remember the whole thing. The child understands that play means to play. And he understands that if generally we put ing in front of it, then it will mean that we are playing. Any child or you and I when we learned English language or any language, then we learned in this way. You must have forgotten. But you must have learned in this way. You did not remember the separate meaning of all three words."
+        },
+        {
+            "start": 993.98,
+            "end": 1022.5,
+            "text": "Remember the common word. You will learn that if you add ING to it, it changes a little. This is generally applicable to everything. If you say watch, what is watch? Watch means to see. If you add ING to it, you are seeing. So chat GPT will do the same work. When chat GPT will see a word on the internet, programming, what will it see?"
+        },
+        {
+            "start": 1022.5,
+            "end": 1050.8,
+            "text": "Programming, so how will it store this? It will learn what is the meaning of program. It will understand the meaning of program. Program means computer program. And after this, attach m-i-n-g. So it will treat m-i-n-g as a separate token. So what is the meaning of token? On the internet, ChatGPT will find out which are the most common words. The building blocks, you can call them building blocks of words. It will remember the meaning of that."
+        },
+        {
+            "start": 1050.8,
+            "end": 1079.74,
+            "text": "For example, if we talk about Pratyusha. Who should we talk about? Let's talk about Pratyusha. It is possible that he doesn't know the overall meaning of Pratyusha. But he will break Pratyusha. It is possible that he will know the meaning of Pra. How will he know the meaning of Pra? It is possible that he might have seen a lot of names. He might have seen Pranay. He might have seen Pranjal. He might have seen Pragya. What else might he have seen? He might have seen Pratsar. He might have seen a lot of names."
+        },
+        {
+            "start": 1079.74,
+            "end": 1106.86,
+            "text": "From that, he got the PRA and stored the PRA by doing something like this. What is its internal algorithm? We will know that when we learn tokenizing. TY, it might have seen TY somewhere. TY can be seen anywhere. TY can be seen in any N number of words. So when TY sees this, he will say that TY is a different token. USH, he might have seen this somewhere. He will say that USH is a different token."
+        },
+        {
+            "start": 1106.86,
+            "end": 1127.7,
+            "text": "If you write one word in your prompt, then ChatGPT will break it into three tokens to understand it. But if you write a common word, for example, you might have written Bangalore. What did you write? Bangalore. It is possible that Bangalore is much more common than Pratyush. Bangalore will be many times more common than Pratyush on the internet."
+        },
+        {
+            "start": 1127.7,
+            "end": 1148.82,
+            "text": "It is possible that it can understand Bangalore as it is, without breaking it. So sometimes people teach other teachers that what is a token? That a token is four letters and one token. No, a token is not four letters and one token. Even if it is a big word, but it is a very common word, then ChatGPT will understand it as one token. One more, aeroplane."
+        },
+        {
+            "start": 1148.82,
+            "end": 1177.94,
+            "text": "What? Aeroplane. Aeroplane is a common word. So, it is possible that chat GPT will understand it as it is. But, now suppose you have written chutiyam sulfate. Now, chutiyam sulfate is a bad word. Okay. You have written pratyushification. What have you written? Pratyushification. Now, he does not know the whole meaning of this word. So, he will break it little by little. And he will understand after breaking it. Just like a child understands. When you tell a child that,"
+        },
+        {
+            "start": 1178.0,
+            "end": 1204.05,
+            "text": "What is the meaning of walking? The child may not know the meaning of walking, but he sees that he knows the meaning of walk. Walk means to walk and ing means to do. So the child tells you that it means to walk. The way a child understands the language, the way a child understands the complex word, the same way a child understands the complex word. What does he understand?"
+        },
+        {
+            "start": 1204.05,
+            "end": 1228.26,
+            "text": "Every word of your prompt is broken into tokens. What does tokens mean? It is a reusable part of the word which means that ChatGPT knows that it is a token. And when you need money, you must have heard that my token price has increased a lot."
+        },
+        {
+            "start": 1228.26,
+            "end": 1258.03,
+            "text": "Any LLM or any tool like 4GPT does not charge you with words, it charges you with the number of tokens. Meaning, if a person writes Pratyush and it breaks in 3 tokens, then you may have to pay 3 rupees to 4GPT. But if a person writes Bangalore and there is only one token left, then it is possible that that person will have to pay only 1 rupee."
+        },
+        {
+            "start": 1258.03,
+            "end": 1285.76,
+            "text": "Bangalore is a bigger word than Pratyush. Pratyush has 8 letters. Bangalore has 9 letters. Even then, how much money did the Bangalore person take? One rupee and the Pratyush writer took 3 rupees. This concept is called tokenizing. A word has small reusable parts. Which means that the chat GPT knows. Which means that he understands. To break in it. And then this token is converted into a number."
+        },
+        {
+            "start": 1285.76,
+            "end": 1306.45,
+            "text": "So this whole game is called tokens, which you keep hearing that it is a token, it is a token, it is a token. What does it mean? This is exactly what a token means. A token is a word, but it is a subpart of a word, which means even if the GPT knows it already, then it is a token. Now let's talk about any concept of a token."
+        },
+        {
+            "start": 1306.45,
+            "end": 1335.26,
+            "text": "Why is it important to read a token? Do you understand what a token is? What is the meaning of a token? ChatGPT needs a token because words can be unlimited, letters can be unlimited. The token will decide that maybe a ChatGPT will decide that we will extract 1 crore tokens from the internet and we will operate on the same 1 crore tokens. It is possible that someone will decide that we will extract only 1 lakh tokens from the internet and we will operate on the same 1 lakh tokens. Is that right? Okay. Why is the use of the token being read? Why is the use being read? Because"
+        },
+        {
+            "start": 1335.26,
+            "end": 1360.46,
+            "text": "When you write a prompt, then the prompt will break in the token. Let's say if you write a prompt in English, then the prompt will break in the token. Let's say whatever your prompt was, no matter how many letters or words are there in your prompt, it may break in 100 different tokens. Now this token has been converted to the number and went to the chart GPT."
+        },
+        {
+            "start": 1360.46,
+            "end": 1389.84,
+            "text": "ChatGPT will generate an answer. ChatGPT will generate an answer. This answer will break again in tokens. This answer will break again in tokens. It is possible that the response of ChatGPT is of 200 tokens. What will be your overall cost? 100 plus 200, 300 tokens. This means that you did one interaction with ChatGPT through which you sent a message and you got a response. In total, what was the cost of this? 300 tokens."
+        },
+        {
+            "start": 1389.84,
+            "end": 1418.1,
+            "text": "That's why token is important. For example, if you are in a company and if your manager is telling you that we need such an AI agent, keep the token a little limited. What does it mean to keep the token limited? The chat GPT response, suppose it is of 200 tokens, your manager can tell you that we need an agent whose response, any response"
+        },
+        {
+            "start": 1418.1,
+            "end": 1426.26,
+            "text": "It should be in under 100 tokens. In which? It should be in under 100 tokens. So how is this thing decided?"
+        },
+        {
+            "start": 1426.26,
+            "end": 1451.57,
+            "text": "Let's calculate this with a variable. Let's calculate this with a variable. You tell chat GPT that whatever answer you are giving, give under 100 tokens. Maybe you feel like giving an answer of 500 tokens. You don't want 500 tokens because it will take more money from my pocket. Give an answer of under 100 tokens. If you feel like giving a code of 100 lines and if in 100 lines you are taking 600 tokens in total,"
+        },
+        {
+            "start": 1451.57,
+            "end": 1476.64,
+            "text": "We don't need it. Just give us a code of 100 tokens. What will happen with this? Your chat GPT will start giving you the answer and that answer will be cut in the middle. As soon as the chat GPT will count that its 100 tokens are done, cut it. What to do? Cut it. Your manager can also tell you that the input we are giving should also be under 100 tokens."
+        },
+        {
+            "start": 1476.64,
+            "end": 1504.21,
+            "text": "Now how will you understand this? When you will understand token, tokenizing then only you will be able to understand all these things. Otherwise how will you understand? So what is this whole concept of tokens and how will you understand? We will also show you in the laptop that when you write a prompt and you get a response then how do you see it? There are two types of tokens seen in it. One will be input tokens means how much your prompt broke in the input. One will be output or"
+        },
+        {
+            "start": 1504.21,
+            "end": 1531.89,
+            "text": "How many tokens are there in the response that came from the completion token? And by combining these two, total tokens are made. Then we will also show you how to limit it by changing a variable. So let's move towards the laptop. Let's hope that you have understood the whole thing. Let's go to the code. See, we give a warning first. Now we will make a folder of day 3. We will make a new file in it. After doing UV etc. Token.py"
+        },
+        {
+            "start": 1531.89,
+            "end": 1557.14,
+            "text": "In the 8 minutes of the video, there will be an error. We were debugging it 8 minutes ago. If you want, you can skip it. But the Python file that you will make cannot be token.py. Token.py is a reserved name in Python. What will happen in it is that you will get the .env error and it will not be known. Because internally, .env also uses a token.py. You cannot make the same name file."
+        },
+        {
+            "start": 1557.14,
+            "end": 1581.87,
+            "text": "So, those who have less time, skip 8 or 7 minutes. In that, we rename the file. Rest of the process is the same. Uvinit, VENV, everything is the same. But the file, instead of token.py, use tokens.py. So, we could have put this in the video if we wanted. It was not needed. But we have not put this video to make it long. We have put it to show you that..."
+        },
+        {
+            "start": 1581.87,
+            "end": 1611.31,
+            "text": "We also get errors. Tutorials are generally a perfect version. Teacher is not getting any error. Teacher is running smoothly. You get an error. You think there is something wrong. Then you leave it. We also get an error. It took 7-8 minutes. But we put this part to show that okay, there is an error. Everyone gets an error. Solve it. Copy paste it and give it to ChatGPT. If you don't understand, what will happen? Do you understand or not? So see, we will do all this. ue add grok python.env"
+        },
+        {
+            "start": 1611.31,
+            "end": 1638.64,
+            "text": "The code file was made by mistake by token.py because we didn't know. Now token.py will not work. Token.py will say that no, we are not getting .env. We don't understand why we are not getting .env. Do you understand or not? So now see 8 minutes. 8 minutes is not much to do. Now we don't understand what to do. See what we do. We did a lot of things. We deleted the folder of day 3 and then made it."
+        },
+        {
+            "start": 1638.64,
+            "end": 1667.95,
+            "text": "VENV deactivated and then went inside but it didn't solve until we changed the name of the file and changed it to token.py. So you guys take care of this. And if there is an error like this, then don't worry about it. You know that the error is coming or not. There is no error. It is permanent. Everything works fine. So see what happened in day 3. We did everything. We copied VENV in day 3. We did everything but .ENV will not work. So see what we can say now. Let's see what happens."
+        },
+        {
+            "start": 1667.95,
+            "end": 1690.58,
+            "text": "So let's see what we did after day 3. Yes, we tried to import again. Did token.py work? It didn't work. It is saying circular import. When circular import came, you should understand that the thing you are using also has such a file and you also made such a file of the same name. So Python gets confused that what is this? So in Python, generally there is a problem that reserved names."
+        },
+        {
+            "start": 1690.58,
+            "end": 1715.79,
+            "text": "You can't use it. There are many things. If you make delete.py, then delete.py will also be an internal file. If you make the same file, it won't work. It will go somewhere and get stuck in the error. So take care of the file name as well. Keep anything else. Keep tokens. Keep tok.py. Keep your name. Keep your name under token. That is the safest. Because there won't be any file of your name internally. So keep all that. Okay?"
+        },
+        {
+            "start": 1715.95,
+            "end": 1745.55,
+            "text": "So now you can see what I have done. I have deactivated and deleted the code. I have done a lot of work. I have done this work for 5 more minutes. In the end, I had to ask the chat GPT what to do. If you don't want to ask the chat GPT, then you can keep an extension in the VSCode. If you see in my VSCode, on the left side, you can see the symbol of Claude, the symbol of Gemini, the symbol of Codex. So what is all that? It is an extension. It is integrated in your VSCode. So you don't have to copy and paste it again and again on Chrome. You can click here and see my terminal."
+        },
+        {
+            "start": 1745.55,
+            "end": 1774.13,
+            "text": "then it will be much easier. We are not showing you that now because we don't want you to get used to it. You don't understand anything from yourself. Again and again you have to write code from it. You have to do everything from it. Then you won't learn that much. We are not showing you that because of that. But as you go ahead, when you want to maintain efficiency, then you have to do it. When it works in any company, then it is integrated in your VSCode. You don't need to go to Chrome. Do you understand? Now see what we have done. We have deleted token.py."
+        },
+        {
+            "start": 1774.13,
+            "end": 1801.01,
+            "text": "After that, what did you do? You deleted token.py. After that, you checked all the files, whether the 2mlp file is correct or the python file is correct. So, you didn't understand what to do. Right? After that, you ran it again and again. Nothing happened. So, after that, what did you do? After that, if you do DIR, you will see things. In this also, you will see that,"
+        },
+        {
+            "start": 1801.01,
+            "end": 1830.11,
+            "text": "everything is there, we thought that nothing is there. If you will do uv pip list then you will see what all imports are there. So you see in this list there is grok and python.env also. Everything is there. So both things are there. Even then it is saying that it is not available. So what does it mean? Token.py is a non illegal file name in python. Especially when you are using load.env, in that token.py is used internally in the code. Now what will be done? Now we will maybe"
+        },
+        {
+            "start": 1830.11,
+            "end": 1859.34,
+            "text": "and then read it and then think what happened and then look at the file name and then what can we do. We wanted to put this, we thought that we will trim it and put it but you guys skip it, you understood that you don't have to see much, skip it. But it is important to put all this because you will get stuck. This is the biggest problem especially in online tutorials because the video that is put is the perfect version of the video. If we get an error, what do we do? We solve it, we understand it."
+        },
+        {
+            "start": 1859.34,
+            "end": 1889.07,
+            "text": "After that, we will make a token.file and show it to you. You don't understand it. So you can make a token.file and then it doesn't work for you. You think it worked for him, it didn't work for me, why didn't it work for me? So it is very important to show all this. The video gets a little long, a little boring, but that's okay. That's not my aim. We don't know how to dance here. So look at this, we removed the entire folder, run the vnv again, then also it won't work. Because it won't work. Until we change the file name, it won't work. Whatever you do, it won't work."
+        },
+        {
+            "start": 1889.07,
+            "end": 1918.62,
+            "text": "So let's see, let's see, let's see, then add, do whatever you want to do, it won't work, it won't work, the file name is wrong, okay, then maybe it will make something, code python.token.py, okay, okay, okay, okay, then token.py, then the wrong file is made, then copy the code of hello.lm.py and paste it again, paste anything, until .env remains, it won't work, it won't work, after that I understood that the file name is wrong, the file name should be renamed."
+        },
+        {
+            "start": 1918.62,
+            "end": 1946.96,
+            "text": "You can rename it with any command or you can rename it by right-clicking on the file. Both are allowed. Usually, people do it from the terminal but when we work in the office, we are used to the Linux terminal. Now, a lot of the command of Linux doesn't work in Windows. A different type of command works in PowerShell. For example, a very good command in Linux is RMRF. RMRF means Recursive Remove. Now, you have to write the whole thing in Recursive Remove. That's why we do most of the work with the same VSCode. With the mouse button."
+        },
+        {
+            "start": 1946.96,
+            "end": 1973.42,
+            "text": "There is no need to worry about it. So, what will happen now? One minute of debugging is left. 7 minutes have passed. Day 3 has been completed. After that, everything is fine. There is no problem in the structure. Because we have followed the same method. We have followed the same step. We have done UV-init, UV-VNV. Everything is the same. There is no difference. So, there is no difference in our method. Okay? Those who were asking this, we will address it in a while."
+        },
+        {
+            "start": 1973.62,
+            "end": 1995.04,
+            "text": "some people were asking for mac command and some were asking for java command and some were asking for javascript command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command and some were asking for java command"
+        },
+        {
+            "start": 1995.04,
+            "end": 2024.75,
+            "text": "don't keep us in the middle, ask me directly these doubts could have been in 2020 we used to have this doubt that teacher is teaching in Linux, I have a Windows laptop, how will mine work? in today's date, this doubt is not a genuine doubt that if you have a Mac, how will you run it? pay attention to understanding the concept, don't pay attention to the command we said that command is different in different ways in some, the name of the command is CMD, in some it is CD, in some it is something else command is not something to remember, it is gradually remembered with practice"
+        },
+        {
+            "start": 2025.07,
+            "end": 2053.65,
+            "text": "So, one more thing is that you can make it in java and javascript as well. But then we will not be able to make videos. One video will be 30-40 minutes long and the other video will be 3 hours long. So, making a 3 hour long video in java and javascript is not possible right now. So, we apologize to you that it is not possible right now. So, now we have renamed it. Now, let's start."
+        },
+        {
+            "start": 2053.65,
+            "end": 2082.66,
+            "text": "Now we will show you three types of prompts. In hello LLM, there was one prompt. Now we will pass three prompts together. How will we do it? Write all three prompts. Prompt 1, prompt 2, prompt 3. We had written, do you know Paravit Pratyuj? Make three variables of the same type. Prompt 1, prompt 2 and prompt 3. In prompt 1, we will write a simple one. Hi. In prompt 2, we will write, explain time travel in detail. Time travel in detail means, explain time travel in detail. Okay. In prompt 3, we will write, write an essay. Write an essay in machine learning."
+        },
+        {
+            "start": 2082.66,
+            "end": 2112.46,
+            "text": "How many? 300 characters or 500 characters whatever we want to give. 1000 words, right 1000 words essay on machine learning. So there are three different prompts. The first prompt, what is your first message? Hi. It is a simple prompt, its message should also be simple. What is the response of hi? It is hi. Time travel in detail. Now how much detail will it explain? We don't know. 1000 words essay on machine learning. Okay, so how many 1000 words essay will its response be? Now how do you have to pass? For prompt in, make a list of it. Put the three prompts in a list. Prompt is equal to"
+        },
+        {
+            "start": 2112.46,
+            "end": 2132.16,
+            "text": "prompt1, prompt2, prompt3. So, prompt is a list. It is an array of prompts. So, there are total 3 prompts in the prompt. We will do the work done in the loop after looping it. Let's see how we will do it. So, first of all, we have made the prompts. After that, we have looped it on this list. For prompt in prompts. So, now each prompt will come in the prompt variable."
+        },
+        {
+            "start": 2132.16,
+            "end": 2159.1,
+            "text": "Now what you did below, you made a message, gave a prompt in the message, then made a list of messages, do all that work in this loop. So what will happen to you is that when you were sending one message in hello llm, now you will send three messages back to back. So if you ever want to run multiple prompts, then you can run it this way. There is no rocket science in this, there is general Python syntax. We hope that you have seen the playlist of DSA basics. Now comment the one below."
+        },
+        {
+            "start": 2159.1,
+            "end": 2187.02,
+            "text": "Let's run it and see if it is working properly. Nothing has been printed yet. We are simply sending three prompts to the GROK and see if there is any error. There will be no error. Now we will show you how the token is printed. As we told you that there are two types of tokens. One token which will be converted into your prompt token and its response will be converted into a token. The token which will be converted into your prompt token is called prompt token."
+        },
+        {
+            "start": 2187.02,
+            "end": 2216.29,
+            "text": "and the response that will be converted into a token is called completion token. What is made by combining both? Total tokens. So to print it, your response has usage. We had shown it on the first day. So usage is equal to response.usage. Now what will we print? We will print the prompt. We will print its prompt tokens. Which means how many tokens did your prompt convert into? Then we will print the completion tokens. Which means how many tokens did the response of GROK have? And"
+        },
+        {
+            "start": 2216.29,
+            "end": 2242.48,
+            "text": "you will print total tokens means how much money will you take to run one prompt from your pocket so how will you print it? see we have printed the prompt then how to print the completion tokens? we have printed usage.completion tokens then before that we will print the prompt tokens so when you will print usage.prompt tokens then prompt tokens will also be printed so we have printed your tokens so what will we do in your tokens?"
+        },
+        {
+            "start": 2242.48,
+            "end": 2269.94,
+            "text": "Prompt tokens. How many tokens will your prompt be converted into? Okay, very good. What will you print in the last? Total. Total tokens. It means the sum of these two. There is no need to print the total. See, there is no limit in this. But what will be the total tokens? Prompt tokens plus completion tokens. How much will your total cost to run that prompt? It means how much money will it take from your pocket? Is it working well? Okay. Now we will run this and show you what will happen. See, it will be a very interesting thing."
+        },
+        {
+            "start": 2269.94,
+            "end": 2297.9,
+            "text": "See, first of all, Hi. Hi has become a Satish token. Now you will say, how can Hi be a Satish token? You said that the common word is converted into a token. No, every group has a different algorithm. You know, it is a general concept. We will understand it in the interview. But now it will put some space in front of Hi and some space behind it. That is its internal algorithm. So your Hi has become a Satish token. Your explained time travel in detail"
+        },
+        {
+            "start": 2297.9,
+            "end": 2325.5,
+            "text": "41 tokens. And your third prompt is 45. Now look at the completion tokens of all three. The completion token of high is 23. Because the response of high will be less. The tokens of time travel in detail are 1009. Because you said to explain it in detail. So 1009. Now what we did is we made it under 100 words. Now look at the completion tokens of all three. The completion token of the second one is 77. And the completion token of 1000 word essay is 1320."
+        },
+        {
+            "start": 2325.5,
+            "end": 2354.11,
+            "text": "So you understand how token is calculated? This is how token is calculated. As long as it is. Now your manager said to limit it. Now what have we passed in response? Max tokens is equal to 50. Max token is equal to 50. Means its response, max token should be 50. We will print one more thing, finish reason. Now assume, what does finish reason mean? Is its response stopped naturally or you have cut it?"
+        },
+        {
+            "start": 2354.11,
+            "end": 2381.54,
+            "text": "If it has stopped naturally, then the finish reason will be stop. What will be the finish reason? Stop. If it has not stopped naturally, if you have cut it in the middle, then its finish reason will be something else. I don't remember the exact word, let me show you. Let's see what will happen. Yes, the finish reason is length. The finish reason of high is stop. The response of high was naturally under 50 tokens, but of these two, you have cut it in 50 tokens, you have limited it. Let's see what is their finish length."
+        },
+        {
+            "start": 2381.54,
+            "end": 2411.25,
+            "text": "Length means because of you, it had another response. If we make max token 500, now look at the second prompt, the second prompt is over. It was called time travel in detail, but it was called under 100. It is done. The third one is still saying that what is the finish reason? Length. Now make max token 5000. All three will stop naturally. What does it mean to stop naturally? That the finish reason of all three is stop. It means that LLM did not have to give anything else. He has given whatever he had to give. Because of you, nothing has happened. So today we will"
+        },
+        {
+            "start": 2411.25,
+            "end": 2418.48,
+            "text": "We have learnt many things like printing tokens, max token and finish reason. Let's meet in the next video."
+        }
+    ]
+}

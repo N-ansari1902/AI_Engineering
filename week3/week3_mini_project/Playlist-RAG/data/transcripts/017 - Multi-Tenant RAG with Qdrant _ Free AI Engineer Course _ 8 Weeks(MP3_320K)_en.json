@@ -1,0 +1,464 @@
+{
+    "audio_file": "017 - Multi-Tenant RAG with Qdrant _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2241.349,
+    "segments": [
+        {
+            "start": 0.5,
+            "end": 24.75,
+            "text": "Hello guys, welcome to my channel. If this is your first time here, then watch the entire video from the beginning. Don't watch it from here, you won't understand. Today, we are going to discuss three small things. Filters. In which? In quadrant. HNSW. Introduction. What is HNSW? And after this, the idea of the minor project of week 3, which we will give you to make. First of all, listen to the idea of the minor project. We will make it tomorrow and give you the video."
+        },
+        {
+            "start": 24.75,
+            "end": 48.19,
+            "text": "In this minor project, we will teach you how to make a YouTube reviser. When many people follow my DSA course, they get a common question that they have watched 100 videos. Now, while revising, they got stuck in this question. Do you remember that this question was asked? But in which video was this question asked? In every video, it is written that 4 questions were asked or 3 questions. It must have been asked."
+        },
+        {
+            "start": 48.19,
+            "end": 76.38,
+            "text": "the question is of binary search but in which minute of which video of binary search you were talking about this question this concept in which minute you were talking about this there is no way to know this so you have to go and open my video suppose you understand after seeing the question and you remember that it was somewhere in binary search now there are 6 videos in binary search so you are opening every video and you are trying to find it by scrolling like this it takes time and effort we will automate this thing how will we automate? in youtube"
+        },
+        {
+            "start": 76.38,
+            "end": 91.6,
+            "text": "There is a transcribing option. What does transcription mean? Transcription means that if you watch a video, YouTube transcribes the video. What does it do? It transcribes. Okay, that's a good thing. Transcribe means that the video..."
+        },
+        {
+            "start": 91.6,
+            "end": 114.4,
+            "text": "converts it into text. This will convert it into transcription. It can be in Hindi, English, or any other YouTube algorithm. But there is a free tool available. You can convert any YouTube video into text. Let's say it's a 40-minute video. YouTube converted 40 minutes into 3-page text. Every word we say is converted into 3-page text. That's good."
+        },
+        {
+            "start": 114.4,
+            "end": 131.66,
+            "text": "So what you have to do is, first of all, we have to do it on our own channel. We don't want any copyright. My channel, whatever you want to do, is my content. We will never put any copyright on you. Okay? So we own that content. You go to my YouTube DSA playlist. On which? On YouTube DSA playlist."
+        },
+        {
+            "start": 131.66,
+            "end": 153.97,
+            "text": "Now suppose there are 100 videos in it. You will get a free tool. Ask Claude what is the tool to transcribe YouTube. Suppose you put a link of my video in that tool. You will get a transcription of 3 pages. You will get a transcription of 3 pages. You have done this for 100 videos. You have done this for 100 videos. Now what will you do? The whole transcription."
+        },
+        {
+            "start": 153.97,
+            "end": 168.72,
+            "text": "We will make the entire transcription a rag. Where will we upload it? We will upload it in the quadrant. We will upload it in the quadrant. There is only one thing to do. By making a collection in the quadrant, we pushed the entire knowledge there and it became a vector database."
+        },
+        {
+            "start": 168.72,
+            "end": 198.34,
+            "text": "Now, if you ever need to revise while reading, if you ever need to know where this sliding window question is from, then you won't open my video and see what happened here minute by minute. Who will you ask? You will ask your LLM. What will LLM do? LLM will use your RAG. Quadrant will do all this work for you. Quadrant will do all this work for you. It will read the entire transcribe."
+        },
+        {
+            "start": 198.34,
+            "end": 216.14,
+            "text": "According to your query, the better you write your query, the better the matching of your query will be. The transcription will return you the quadrant and will also give you the link of the video. How will it give you the link of the video? With payload. We will also enter the link of the video in the payload. So you will also get the link of the video."
+        },
+        {
+            "start": 216.14,
+            "end": 235.25,
+            "text": "Moreover, at what time did this happen? At what time stamp did this happen? Suppose you ask the concept of sliding window. Quadrant thinks that this happened in video number 12. And at what time? At 30 minutes 7 seconds this happened. You will get this. What do you have to do?"
+        },
+        {
+            "start": 235.25,
+            "end": 264.18,
+            "text": "Open the video and go and see that exact thing. So how useful is this? This is a very unique idea. There is no such software so far. This is also useful for you. The idea is also very unique. It is also good for me because you keep on asking us how to revise and how to not revise. So it is also good for me because now we can't go to the description of every video and write all these things. So you make this. How will you make this? After today's lecture, you will fully understand how to make this. So this is your rough idea. What is it?"
+        },
+        {
+            "start": 264.18,
+            "end": 294.13,
+            "text": "It is a rough idea. Implement this thing. Make this thing. As much as this thing will teach you about RAC, my 100 videos can't teach you that much. Okay? Let's go. Now, let's talk about these two things. Filter and HNSW. So, yesterday we had read the quadrant. Yesterday we had done basic things in the quadrant. What did we do? Let's revise you once. What did we do in the quadrant yesterday? First of all, we made a knowledge. What did we make? Knowledge. Which was a text file. In this, 6 lines of text was written. It is a good thing. After that,"
+        },
+        {
+            "start": 294.35,
+            "end": 324.24,
+            "text": "We had made a collection on the quadrant. What is a collection? Collection is a collection of points. Like there is a row in SQL, there is a point in the quadrant. What is a point? Point is made up of three things. First of all, ID, its vector and its payload. What is ID? ID is its identifier."
+        },
+        {
+            "start": 324.24,
+            "end": 346.1,
+            "text": "Vector means the array of 384 size. What is payload? Actual data from which the vector is made. Now, what did you do to these points? Upsert means upload."
+        },
+        {
+            "start": 346.1,
+            "end": 375.86,
+            "text": "Plus insert, upload plus insert. If this is not the point, then upload it. If it is, then don't do anything. It's a good thing. After that, what did you do? After that, you used to write a search function. What does a search function mean? Suppose the quadrant has a total of 6 vectors. You get a query. An array of that query is created. This query and the matching results of these 6 vectors, the most matching results, the best results, the most relevant results, the top k results."
+        },
+        {
+            "start": 375.86,
+            "end": 397.34,
+            "text": "Top k results. This returns. Where does this top k result go? This top k result goes as context. Where? Ask LLM. Ask LLM. And LLM finally gives you the answer. This was covered in yesterday's quadrant. And this is an actual drag. Now two things come. Filters and"
+        },
+        {
+            "start": 397.34,
+            "end": 425.65,
+            "text": "HNSW Now I will tell you what HNSW is. I will tell you in a very short time. Don't get too much into math. Try to understand what HNSW is. The full form of HNSW is Hierarchical. If the spelling is wrong, then forgive me. Hierarchical. Navigable. Navigable or navigation. Something like that. Small world. Small world. What is this? HNS"
+        },
+        {
+            "start": 425.65,
+            "end": 449.28,
+            "text": "HNSW Hierarchical Navigable Small World. This is a kind of algorithm. This is a kind of algorithm. Now I will explain to you what actually happens. See. Now there is a problem in search. Now how will quadrant search? What is the main work of quadrant? Suppose quadrant has 6 vectors. Quadrant has 6 such arrays. Quadrant has."
+        },
+        {
+            "start": 449.28,
+            "end": 477.79,
+            "text": "and this is the array of your query. So, what is the work of quadrant? In this query and these vectors in your database, you have to find maximum similarity things. Maximum similarity, which similarity? Cosine similarity. Which similarity? Cosine similarity. You have to find maximum similarity top 3. So, how will quadrant do this?"
+        },
+        {
+            "start": 477.79,
+            "end": 500.16,
+            "text": "One way is to take this query, do cosine similarity with this, you will get its score. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this, you will get this. Do it with this"
+        },
+        {
+            "start": 500.16,
+            "end": 512.74,
+            "text": "It will be done in small vectors. There is no problem in 6 vectors. Cook it. Cook it in 100 vectors. Cook it in 1000 vectors also. But, now when your vector size is 10 crore. How many vectors do you have? 10 crore. How much is the size of every vector?"
+        },
+        {
+            "start": 512.74,
+            "end": 539.97,
+            "text": "384. Now if you get down to this linear search that I will look at every vector and take out the score of every vector, then you will keep doing this. Your each query will take 5-5 minutes and it will not work. So your time will end completely. So this is not possible in 10 crores. We are saying less than 5 minutes. Your each query will start taking 20 minutes. Your user will be completely frustrated. So this linear search is not possible. To tackle this, what was made? HNSW was made. What is HNSW?"
+        },
+        {
+            "start": 539.97,
+            "end": 559.34,
+            "text": "HNSW says that we are telling you the concept of this. Don't look at what is its maths and tell us about ML. No one asks that. What is the main concept of HNSW? You will understand from its full form. Hierarchical Navigable Small World. It says that when you tell the world"
+        },
+        {
+            "start": 559.34,
+            "end": 589.28,
+            "text": "When you see your real world from above, you think about your world from above, you think about our earth, then you think that it is very big. You think that it is very big. You think that the earth is very big. How big is India? Take India, how big is India? Think from above and see how big India is. How many places are there in India? There are crores of types of places, there are varieties of things of crores of types of people. So India is very big. Okay."
+        },
+        {
+            "start": 589.28,
+            "end": 613.9,
+            "text": "Delhi's Connaught Place. Do you know Delhi's Connaught Place? Where the CJP incident took place. There is a small shop in Delhi's Connaught Place. Its name is Kalyan Jewellers. A small shop in Delhi's Connaught Place. Kalyan Jewellers. If someone tells you to go to its exact route. Its exact route means reach here and show."
+        },
+        {
+            "start": 613.9,
+            "end": 637.84,
+            "text": "Now where are we sitting? We are sitting in Bangalore. We are sitting in Bangalore. We are sitting in a small house in Bangalore. Now if someone tells us to do one thing. You go to the Kalyan Jewellers of the Connaught Place in Delhi. Go to the Kalyan Jewellers of the Connaught Place in Delhi. If you think about it from above, then you will feel that this is a very big task. How far is it? How many places are there? Meaning from Bangalore to Delhi."
+        },
+        {
+            "start": 637.84,
+            "end": 659.81,
+            "text": "There will be thousands of streets, thousands of shops, basically lakhs of shops. So when you see this from above, you will feel that this is a very unsolvable problem. This is very big, means this will not be possible. We don't know this. But what does HNSW say? That the world is not that big, the world is actually very small. The world is actually very small. Now what does HNSW do?"
+        },
+        {
+            "start": 659.81,
+            "end": 675.71,
+            "text": "First, let me tell you what linear search does. What does linear do? We come out of our house from Bangalore. We come out of our house from Bangalore. The smallest lane in front of me. When we came out of our house, the lane turned. We entered the lane in this. Okay."
+        },
+        {
+            "start": 675.71,
+            "end": 701.44,
+            "text": "Now we see that there are three shops in the street. Now we start asking from each shop one by one. Are you Kalyan Jewellers? They will say no. We are in Bangalore, right? They are in Delhi. It is obvious that no. Are you Kalyan Jewellers? They will say no. Are you? No. After that we will say that street number one is over. Enter the next street. Enter the next street. Enter the next street. Enter the right one. There are five shops there."
+        },
+        {
+            "start": 701.44,
+            "end": 723.23,
+            "text": "They are roaming around, crying, asking in every shop that you are Kalyan, you are Kalyan, you are Kalyan. While doing this, there will come a time when we will ask from all the shops in Bangalore the same question that are you Kalyan or not? Are you Kalyan or not? Every shop will refuse us from Bangalore that no brother, we are not Kalyan, we are Delhi people. It is a good thing."
+        },
+        {
+            "start": 723.23,
+            "end": 751.07,
+            "text": "We are going from Bangalore to the next city. We are going from Bangalore to Delhi to the next city. Same work, same thing. We are asking from every street, every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city. We are asking from every shop in every city."
+        },
+        {
+            "start": 751.07,
+            "end": 778.32,
+            "text": "will search the whole of India and will reach the real Kalyan Jewellers of Delhi at some point. Then you will get the answer. But it will take a lot of time and it is a very useless process. Exactly this is linear search. Exactly this is linear search. From here, all the shops in the middle of Delhi are being asked by everyone that are there Kalyan Jewellers? We are saying that we are not Kalyan Jewellers. What is this? This is linear search. HNSW does not say to do this. HNSW tells you that listen, wait a little."
+        },
+        {
+            "start": 778.45,
+            "end": 806.72,
+            "text": "First of all, you are in Bangalore. First of all, you are in Bangalore. Okay. Where is your destination? To go to Delhi. To go to Connaught Place in Delhi as well. And to go to Kalyan Jewelers in Connaught Place as well. To go to Kalyan Jewelers. Okay, Nazdablu says, wait, the world is too small. First of all, stop asking in the streets of Bangalore. Stop asking in the streets of Bangalore. When to start asking? When you go to Kalyan Jewelers."
+        },
+        {
+            "start": 806.72,
+            "end": 830.86,
+            "text": "as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible as close as possible"
+        },
+        {
+            "start": 830.86,
+            "end": 858.85,
+            "text": "We don't have to ask Kalyanjolars. We have forgotten Kalyanjolars. We have to ask one question in Bangalore. Where is the airport of Bangalore? Will anyone tell us? The airport is there. The airport is here. We have to ask only one question from the airport. Which is the next flight to Delhi? Which is the next flight to Delhi? We have to ask only one question. Kalyanjolars have forgotten. They have left Kalyanjolars. Which is the next flight to Delhi? Which gate is it going to? Climbing the next flight to Delhi,"
+        },
+        {
+            "start": 858.85,
+            "end": 883.01,
+            "text": "They landed at Delhi airport. Where? They landed at Delhi airport. At Delhi airport. We just have to ask one thing. Where is the way to go to Connaught Place? Tell us the way to go to Connaught Place. We don't have to ask Kalyan Jewellers. Tell us the way to go to Connaught Place. You reached Connaught Place. Now when you reached Connaught Place."
+        },
+        {
+            "start": 883.01,
+            "end": 907.26,
+            "text": "then you have reached as close as possible. Now you start roaming in every street of Connaught Place and start asking every street shop that you are, you are, you are, you are. What will happen? You will see 10 shops, you will get Kalyan Jewelers. This is the intuition of HNSW. What does it say? That you are sitting in your house and you have to find something."
+        },
+        {
+            "start": 907.26,
+            "end": 932.93,
+            "text": "Don't think that the world is so big and we will find everything and we won't. Reach as close as possible. The world is very small. Everyone knows someone or the other. Everyone is connected to something or the other. Bangalore is connected to the airport. Airport is connected to Delhi airport. Delhi airport is connected to Kanot place. Kanot place is connected to your Kalyan Jewellery. Everything is connected. Taking advantage of the connection,"
+        },
+        {
+            "start": 932.93,
+            "end": 957.41,
+            "text": "Hop slow. What low? Hop low. Now see, we went to the airport from Bangalore. In one go, we skipped 1 lakh shops. In one go, we removed 1 lakh shops. No, this will not happen. We took a flight from the airport to Delhi airport. In one go, in all the cities coming in between, crores of shops. Everything was skipped. No need to ask anyone. We went to Connaught Place from Delhi airport. In one go, again, 1 lakh shops were skipped."
+        },
+        {
+            "start": 957.41,
+            "end": 983.36,
+            "text": "Once you reach the correct place, then start your linear that you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are you are"
+        },
+        {
+            "start": 983.36,
+            "end": 1011.73,
+            "text": "Which vector is closest to this? So, what does HNSW do? It checks if there is something in this query. In which region will we get the closest vector of this query? It went directly to that region. It went directly to that vector of region. Now, suppose there is a lakh vector in this region. Again, it did the same thing. There is a lakh vector in this region. In which region can it be found? It went directly to that sub-region."
+        },
+        {
+            "start": 1011.73,
+            "end": 1036.78,
+            "text": "By repeating this process, the nearest vector HNSW finds. Exactly what we did here. Exactly what we did here. If we want to go to Kalyan Jewelers, how will we go? How to reach the closest? What is the region? So we came to know that first of all, go to the airport. Go to Delhi from the airport. Go to the region of Cannot Place from Delhi. Go there and continue your search. What is the name of this thing? HNSW."
+        },
+        {
+            "start": 1036.78,
+            "end": 1063.76,
+            "text": "And QuadrantDB uses HNSW to create the top theme for your query. Did you understand this? Now let's move on to filter. Next comes filter. What is filter? Nothing. Fake. Fake thing. Fake. Absolutely fake thing. Let's see what filter is. Yesterday when we uploaded text in Quadrant, what was it? There were six lines. There were six simple lines. But in real production, six lines are not like this. Okay? We showed you this to tell you. In real production,"
+        },
+        {
+            "start": 1063.76,
+            "end": 1091.26,
+            "text": "Everything is in JSON format. For example, suppose there is a company's HR policy. Suppose there is a policy that 24 days of leave. It is written here. 24 days of leave. Okay. This is a policy. It is possible that this is its text. This is its text. But now there is a category in HR policy. There are many categories. Leave policy, salary policy."
+        },
+        {
+            "start": 1091.26,
+            "end": 1119.39,
+            "text": "working policy, posh policy, there are all types of HR policies. So, let's assume that you have added a category field to this. HR has added their own category field. And it is written in the category that this is vacation. This category is vacation. Yes. Category is vacation. Okay. And it has added one more category. Is active. Is active. It is possible that some policy gets deprecated. It is possible that first the company gave 24 days. Now the company is saying that we will give 8 days. So, the 24-day"
+        },
+        {
+            "start": 1119.39,
+            "end": 1146.46,
+            "text": "If it becomes non-active, then HR will update it. Assume that this active is written here as true. This is one item of HR. Assume that there is one more item of HR. Its text is 8 hours of working per day. Now, its category is not vacation. What is its category? Assume it is work-life balance."
+        },
+        {
+            "start": 1146.46,
+            "end": 1172.5,
+            "text": "Life balance, this comes in the work-life balance category. Okay. And it also has is active. It also has is active, which is true. This is one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take one more item. Take"
+        },
+        {
+            "start": 1172.5,
+            "end": 1200.34,
+            "text": "Its category is also vacation. But now you will say that here it is written 24 days. That is why we are saying. Suppose this was of earlier. This was earlier. This was 2 years earlier. Is active? False. This is not active. This is not removed from vector db. But is active? Someone updated it. So these 3 items are there. These 3 items. Now where are these 3 items stored? In your vector db. In your vector db. Either in your quadrant. Good thing. Good thing. Now see."
+        },
+        {
+            "start": 1200.34,
+            "end": 1227.28,
+            "text": "Where is it stored? It is stored in the quadrant. Now, what is the meaning of filter? Someone asked a query. How many days of leave? Yes, someone asked this question. Now, tell me one thing. After seeing this question, what category do you think this question is?"
+        },
+        {
+            "start": 1227.28,
+            "end": 1241.81,
+            "text": "Is it a question of vacation category or work-life balance category? For us, it is a question of vacation category. When we didn't have filters, what used to happen in quadrant? All the vectors used to get searched."
+        },
+        {
+            "start": 1241.81,
+            "end": 1262.94,
+            "text": "HNSW used to exist but all were considered. So all the vectors will be searched and you will get the top 2 or top 3 whatever you want. But you tell me one thing when you have this category, this category was not given to grow or someone wanted to write more, it was not given for that, it was written for some work."
+        },
+        {
+            "start": 1262.94,
+            "end": 1292.27,
+            "text": "If you have this field named category in which it is written that which category's knowledge is this? When you have the facility of this category, then why are you not using this category? Why do you check the whole vector every time that we will check the whole 1 crore? No, right? So, you have to use this category. Assume that you have to use it in such a way that listen to one thing, quadrant, search for the same vector in which this category is, in which this category is, what happens?"
+        },
+        {
+            "start": 1292.27,
+            "end": 1321.55,
+            "text": "this category is of vacation you have to tell the quadrant in some way that listen brother search the same vector whose category is vacation and search the same one whose is active true don't need old information don't need old information so suppose you should have some way to tell quadrant that listen brother quadrant search the same category"
+        },
+        {
+            "start": 1321.55,
+            "end": 1351.12,
+            "text": "whose vacation is a category and is active true. Now how will this be implemented? You must have seen that the people who work in the company, you must have seen that the people who work in the college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there will be a website of your college, there"
+        },
+        {
+            "start": 1351.12,
+            "end": 1371.81,
+            "text": "You can search about leave, salary, work-life balance, etc. Now, when this section is implemented, if someone is asking a question about leave on your website"
+        },
+        {
+            "start": 1371.81,
+            "end": 1400.94,
+            "text": "Obviously, he is interested in the category of leave. That's why he went there to ask the question. If someone presses the leave button on the website, will he ask how much is my salary? No, he won't ask. Now, if someone presses the salary button on the website, goes to the salary page and asks how much does our PF cut? Obviously, he is interested in the salary category. No one will go to the salary button and ask whether we have to work for 8 hours or 9 hours. No, he won't ask. That's why it can be implemented. Now, you should have a way that we have vacation or is active."
+        },
+        {
+            "start": 1400.94,
+            "end": 1421.04,
+            "text": "this thing is called as filters this thing is called as filters in quadrant it is very simple it is a game of syntax first of all what happens in quadrant first of all your collection is created first of all your collection is created suppose your collection is created knowledge session your collection is created ok now"
+        },
+        {
+            "start": 1421.04,
+            "end": 1443.66,
+            "text": "Whoever you want to search on, you should already know that we will use a category in the filter or we will use this active. Suppose there is a category called gender. You already know that we don't want to use this category. We don't want to use this category. Then you don't need to include this."
+        },
+        {
+            "start": 1443.66,
+            "end": 1461.54,
+            "text": "If you think that we will use this category field in our filter, then you have to make an index. What is an index? I will tell you in short. Suppose there are 6 vectors in your quadrant."
+        },
+        {
+            "start": 1461.54,
+            "end": 1486.13,
+            "text": "1, 2, 3, 4, 5, 6 are on this ID. If all the vectors go to the point, then it is on this ID. What does index mean? The quadrant will remember from the beginning that the category of vacation, its vectors are 1 and 4. And the work-life balance category, its vectors are 2, 3, and 5."
+        },
+        {
+            "start": 1486.13,
+            "end": 1511.65,
+            "text": "This quadrant will remember it from the beginning. You will tell it that listen quadrant, you are making a collection. Make an index. Make an index on two things. Make it on category. Make it on category. And make it on is active. Make it on is active. So quadrant will remember from the beginning that what is there in your category? Vacation, work-life balance. This is in the in vector. And what is there in your is active?"
+        },
+        {
+            "start": 1511.65,
+            "end": 1540.43,
+            "text": "True and false. True and false. So which are the true ones? 1, 3, 5 are true. And the false ones are 2, 4, 6 are false. So quadrant will remember them from the beginning. So that when you search, it will be convenient. It will not have to find out whose category is what. Otherwise it will have to find out. So quadrant will do this work from the beginning. When? When you do indexing. Index means the index page in the dictionary. Index page. Index page. That's where indexing happens."
+        },
+        {
+            "start": 1540.43,
+            "end": 1569.49,
+            "text": "So index means to make a quadrant that when we insert a point, then you have to keep remembering. We have chosen a category, right? So there are many things in the category, right? Vacation, work-life balance. You have to keep remembering that where is the vacation, where is the work-life balance? Which is true and which is false? So that you get comfort later. This is how to make an index. Now how do we use this filter? We use this filter with three things. We use this filter with three things. These are. First is must."
+        },
+        {
+            "start": 1569.49,
+            "end": 1594.9,
+            "text": "First is must, then must not, must not, must not, and one more is should, should. Now how do you write them? I will show you in the syntax code. Must means you can write more than one condition, you can write more than one condition. Suppose you want that my category, my category should be vacation and"
+        },
+        {
+            "start": 1594.9,
+            "end": 1623.52,
+            "text": "My isActive should be true. These are your two conditions. What does must mean? Both should be true. Yes, both should be true. Means the same vector will be seen whose category is vacation and isActive is true. What does must not mean? If you write a condition in must not category vacation then"
+        },
+        {
+            "start": 1623.52,
+            "end": 1631.52,
+            "text": "jiska category vacation nahi hai sirf wo dekha jaega to must not ka kya matlab hota hai not jiski category vacation nahi hai"
+        },
+        {
+            "start": 1631.52,
+            "end": 1660.32,
+            "text": "must must must must must must must must must must must must must must must must must must must must must must must must must must"
+        },
+        {
+            "start": 1660.32,
+            "end": 1688.53,
+            "text": "If one of these two is true, then it will search. So, what happened in computer science? What does should mean? Or operator. Or operator. Did you read bitwise? Or operator. What does must mean? And operator. All should be true. What does must not mean? Not operator. This should not happen at all. This is what a filter is. While searching, you pass a filter that take this filter. According to this filter, search and tell us."
+        },
+        {
+            "start": 1688.53,
+            "end": 1716.85,
+            "text": "First of all, everyone was searching, right? No. Take this condition. Take this condition. The vectors that match with this condition. Suppose, 10 vectors match with this condition. Out of them, tell us the top 3. What were you doing earlier? You were looking at 1 crore vectors. And out of them, you were telling about the top 3. No. Apply this condition first. Out of the top 3, tell us. In the real production, it is like this. Implementation is done so that it is convenient for people. And time is also less. Now, time is less in this."
+        },
+        {
+            "start": 1716.85,
+            "end": 1732.75,
+            "text": "If we apply HNSW, then HNSW on 1 crore vector will be slower than HNSW on 10 vectors. This is the thing. It seems the same in both. That is why we use filter. Let's see in code. It is syntax. See the syntax. While practicing syntax, you will remember. We also don't remember syntax. So don't worry."
+        },
+        {
+            "start": 1733.1,
+            "end": 1754.46,
+            "text": "Today we are going to show you a simple code on a laptop. You will remember the syntax. Don't worry. There is a comment saying that you can't remember the syntax. You can't even remember the syntax. No one asks for the syntax. Tell me what it is. You forgot the name of the model. Instead of the model's mini LMM, you wrote mini LMM. It's okay. It gets lost. There is no need to worry. First of all, make a folder."
+        },
+        {
+            "start": 1754.46,
+            "end": 1778.13,
+            "text": "add all these things like uv add quadrant client uv add quadrant client add all these things after that we will explain you part by part that what is happening first copy yesterday's code see knowledge yesterday it was knowledge.txt today it is knowledge.json so we have made this json for you so copy it see what is in this text is"
+        },
+        {
+            "start": 1778.13,
+            "end": 1801.33,
+            "text": "category hai aur is active hai text hai category hai aur is active hai to text mein kya hai jo aapka normal text hota hai category mein ye leave category ki hai aur is active matlab abhi ye true hai abhi dekhiye saara is active hai saara cheez is active mein hi hai to aap dekhiye category mein kya kya hai leave hai workplace hai reimbursement hai aur career hai to 4 tarike category hai aap dekhiye sabse pehle to"
+        },
+        {
+            "start": 1801.33,
+            "end": 1830.72,
+            "text": "Import all of them. Now you have to import all these things from quadrant. Because all these things are used in which? When you start filtering, these things. Yesterday so many things were not imported. Yesterday what was imported? Yesterday only distance, vector parameter and point structure. What is distance for? For cosine. What is vector parameter? To make vector. And what is point structure? To make point. Today you have to import extra. Filter, field condition, match value, match any or payload schema type. These all things have to be imported. See. First of all,"
+        },
+        {
+            "start": 1830.72,
+            "end": 1855.89,
+            "text": "Now import the key. Now first of all create a quadrant client. Connect with quadrant client. Okay it is connected. Now create a quadrant collection. What have we created a new collection? Knowledge and filter embedding size 384. Why? Because we are using mini llm. Okay. Delete collection. If collection is already there then delete it and create a new one. And create collection. Till here everything is same as yesterday. Now see."
+        },
+        {
+            "start": 1855.89,
+            "end": 1884.51,
+            "text": "Payload index, which we said you have to make an index. If you don't make it, your filter will not work. You have to tell the quadrant on what you want to do. We said that we want to use filtering on category. There are many things in it. There is ease active too. But for now, we said we don't want ease active. We have to run our filter and condition on category in this collection. So what does it do? It makes your index on category. So what will the quadrant do? Your category is reimbursement."
+        },
+        {
+            "start": 1884.51,
+            "end": 1912.99,
+            "text": "it will see which is the vector of reimbursement category so reimbursement has 4 or 5 vector which is of career? career has vector number 6 so when you will upload point then quadrant will already start maintaining it so make index after that load your knowledge now yesterday we had to convert text into JSON today we already have JSON open it as it is and load your JSON in documents after that make embedding embedding on what?"
+        },
+        {
+            "start": 1912.99,
+            "end": 1942.19,
+            "text": "make it on text,now there is a lot of things in knowledge,category is also active but all this is its payload what is the actual vector,what knowledge are you searching in actual you are searching the text of the document so what did you do,you took out the text document text for document in documents what did you do,you read this document and you took out all its text and converted it in an array so this made you text you made text embedding and stored it so you got a vector of every text line in embeddings after that"
+        },
+        {
+            "start": 1942.19,
+            "end": 1972.03,
+            "text": "We have made the point of quadrant. How will we make the point of quadrant? Everyone should read it. And how do we make the point? There is ID, vector and payload. Where will we get the vector? From embedding. Payload means whatever is in the document, everything is its payload. Whatever is in the document means these three things. This whole thing is its payload. And what is the vector? The vector that was made from the text is your vector. Point is uploaded and we have uploaded the point in the quadrant. How? Upsert. Upsert means upload plus insert. Now your collection is ready."
+        },
+        {
+            "start": 1972.03,
+            "end": 1994.64,
+            "text": "Now, we had written this search yesterday. This search was written yesterday. So, it is a normal search that we want top k. Today, we have written a new search in which there is one more parameter whose name is QueryFilter. QueryFilter. If someone does not pass QueryFilter, then it is none. There is no filter. If someone passes QueryFilter, then one more will be added in this. QueryFilter is equal to QueryFilter means"
+        },
+        {
+            "start": 1994.64,
+            "end": 2024.16,
+            "text": "tell the top 3 according to this query filter means if we are saying that we want the vacation one in the category then tell the top 3 from the vacation vectors not from all of them it's a good thing now how do we make a filter in actual so we make it like this first of all look at this what does it mean? understand it line by line first of all filter and this bracket must we told you there are 3 types of things must must not and should now inside must inside must you can write many things many"
+        },
+        {
+            "start": 2024.16,
+            "end": 2049.26,
+            "text": "field condition. So this is one field condition. You can write another field condition by giving a comma in it. You can write another field condition. What does this field condition mean? What is its key? Category means this one. So quadrant will check that listen, your category which you have given in the key, did you make its index? So it will say yes, we made its index. And match is equal to match value"
+        },
+        {
+            "start": 2049.26,
+            "end": 2077.49,
+            "text": "value is equal to reimbursement means whatever points have category reimbursement you have to include those points in this filter if someone has to make one more then what will he write? he will write one more field condition in key give is active and in match value say value is equal to what is the value in is active? true so what will happen in must? listen its category should be reimbursement and its is active should be true"
+        },
+        {
+            "start": 2077.49,
+            "end": 2107.17,
+            "text": "And because you have written must here, both should be true. If you have written must not here, then what will happen is that you have to include the one whose category is not reimbursement. If you have written should here and given two categories, then what does this mean? One of both is also true. Either its category is reimbursement or its is active true. Give us one of both. So what happens here? This is making a filter. We will pass this same filter in this query filter."
+        },
+        {
+            "start": 2107.17,
+            "end": 2135.46,
+            "text": "After this, everything is simple. Write your query. In result, instead of search, use search with filter. Query is given. Reimbursement filter and in top case, team. What will happen with this? You will get top 3 vectors which pass your filter. Once you get this result, after that, you take connector from your grok. One more thing. In Ask LLM, look, model has changed. Model has changed. The one which we used to use, Lama Versatile. Its mail must have come to every person who is doing it."
+        },
+        {
+            "start": 2135.46,
+            "end": 2158.37,
+            "text": "Lama Versatile has been decommissioned which means GROK does not support Lama Versatile anymore. Now GROK has told you that you can use this parameter instead of Lama Versatile. You can use OpenAI GPT OSS 120 billion parameter. So this is what GROK has told you. So you have changed the model. You have sent your context in Ask LLM. From where do you send your context? Whatever your context is."
+        },
+        {
+            "start": 2158.37,
+            "end": 2187.54,
+            "text": "So you have sent your context, taken the answer from it and printed it. So when you run it, you will get the final answer that you used to get 24 vacation days per year. So this is what happens. What is this? Filter. Now someone will say that there is no HNSW in this program. There is no need to do HNSW. It is automatically used in the quadrant. HNSW is just needed to understand. So this is the filter. Now here we have used only one filter. Filter can be complex. There are many things in the filter. Like there are three fields in your knowledge."
+        },
+        {
+            "start": 2187.54,
+            "end": 2206.94,
+            "text": "Text is a category, it is active. There can be 10 fields in your knowledge. You can make complex filters with it. What can happen in it? Another thing can happen in it. Suppose there can be a filter of a company in it. Now suppose this HR base is not of one company. It is of three companies. So there are three companies in it. Google, Akamai and Microsoft."
+        },
+        {
+            "start": 2206.94,
+            "end": 2234.1,
+            "text": "Now if someone is looking for Akamai's HR policy, then he will put in his filter that where the company is Akamai, show that only. If someone is looking for Google, then he will say that where the company is Google, show that only. But for this, he will have to make an index of the company also. How? Just like the category index was made, in the same way, he will have to make an index of the company also in another key. So this is end-to-end quadrant. Quadrant can be used in this way. Implement it, run trial in it, learn."
+        },
+        {
+            "start": 2234.1,
+            "end": 2241.35,
+            "text": "And tomorrow we will tell you how to make project using quadrant and rag. Till then keep doing this and we will meet in next lecture."
+        }
+    ]
+}

@@ -1,0 +1,394 @@
+{
+    "audio_file": "026 - Build Multi-Agent Ai system From Scratch _ Ai Engineer Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2148.613,
+    "segments": [
+        {
+            "start": 0.4,
+            "end": 28.48,
+            "text": "Hello guys, sorry for the delay in uploading the video. My load was a bit increased. Anyway, what we had learnt in the first video, what is a multi-agent system? We had explained a little theory to you. Today we will understand its implementation and there was a lot of doubt in its comment. That too is cleared today. Look, to recap once again, sit quietly and listen again. What is a multi-agent in Hindi first of all? Many people had doubts that LLM, you are saying that there will be another LLM. So what does this mean? This means that there is an LLM of GROK."
+        },
+        {
+            "start": 28.48,
+            "end": 56.02,
+            "text": "A 4GPT LLM, or a different model of Brock, or a different client. What will happen? Nothing will happen. Look, what is multi-agent? For example, my YouTube channel. Now we run this YouTube channel alone. Means, we are making videos, we are teaching. After that, we also edit and upload. So we are all doing it alone. What is this? This is a single agent system. We are the only one. We are all doing it. Teaching, editing, uploading, whatever we understand, we do it."
+        },
+        {
+            "start": 56.02,
+            "end": 85.01,
+            "text": "What will be the multi agent? A manager will come on top. The work is the same. A manager will come on top. The manager gets a task. Suppose the manager gets a task that the multi agent's video has to be uploaded today. Today has to be uploaded. Today has to be uploaded the multi agent's video. This manager got the task. Now under the manager, three tools or three people came. One is the teacher of Padhavit Pratyush. One is the editor of Padhavit Pratyush. And one is the"
+        },
+        {
+            "start": 85.01,
+            "end": 109.81,
+            "text": "Uploader. What is the work of the teacher? To teach. What is the work of the editor? To add the clip and prepare the final video. What is the work of the uploader? To upload it on YouTube. There are three different works. Now what will the manager do? Now the manager will think. Now to upload the video, will the manager call the uploader first? No. There is no video yet, so what will the uploader upload? He will not. Will the manager first tell the editor to edit?"
+        },
+        {
+            "start": 109.81,
+            "end": 123.14,
+            "text": "What will he edit? He will edit only if someone will give the video. Not even the editor. So, the manager will call the teacher first. And what will he say to the teacher? That listen, make a video of multi-agent. So, what will the teacher do? By making a video of multi-agent,"
+        },
+        {
+            "start": 123.14,
+            "end": 143.46,
+            "text": "The manager will give the video. Suppose the video is in raw form. Suppose there are 3 different videos. They need to be added. What will the manager do after this? He will not give all the 3 videos to the uploader. That uploader needs the final video. The manager will call the editor. Here are the 3 videos, edit them. The editor will take all the 3 videos."
+        },
+        {
+            "start": 143.46,
+            "end": 165.87,
+            "text": "He will edit it and give it back to the manager. Now, it is possible that the editor got some mistake in this. That Pratyush brother had told something wrong in this. So, the manager will again tell the teacher to correct what he has taught. The teacher will correct it again. Then the video will go. The manager will again send the editor to do the final edit. When the editor will give the final edit. That means the final video which is ready to go. With thumbnail."
+        },
+        {
+            "start": 165.87,
+            "end": 192.37,
+            "text": "After that, the manager will call the uploader to upload it on YouTube. This is the multi-agent system. When we were alone, everyone was doing it. If there was a mistake in teaching, then we taught it again. If there was a mistake in editing, then we did it again. After editing, we made a thumbnail and uploaded it in the final. Now this work is done by three different people and one manager is handling them. So in total, this is the multi-agent system. Now what does it mean in terms of LLM?"
+        },
+        {
+            "start": 192.37,
+            "end": 207.44,
+            "text": "So, what is the meaning of LLM? If I tell you the example on my face, then it is fine. This is from YouTube. What is LLM? So see, when single agent was made, then what did we do? Remember what we did. We made a simple function of ask LLM. Right? And made tools in Python. What was there in the tools?"
+        },
+        {
+            "start": 207.44,
+            "end": 231.31,
+            "text": "When we were making web search, you only had two tools. One was web search for which Tavily was used and one was your calculator function. Now what used to happen in this? You used to send your final requirement in Ask LLM that what do we want. For example, you are asking that who got eliminated in Bigg Boss, we have to find that out. So now Ask LLM used to take decision from itself that what tool do we want to call. It is possible that it would know that"
+        },
+        {
+            "start": 231.31,
+            "end": 246.59,
+            "text": "Who got eliminated in Bigg Boss today? It will be done by searching on the web. It was given in one result. If you are asking, tell me one thing, what is 400x19? So, this ask LLM is getting to know, thinking in his mind that okay, it will be done by calculator. So, he called the calculator and told you."
+        },
+        {
+            "start": 246.59,
+            "end": 276.14,
+            "text": "If there is a question in which multiple tools are used. For example, we did one thing. Tell me one thing. Tell me the price of gold today. Tell me the price of 100 grams of gold today. And whatever the price is. If I have 1 crore rupees. Then how many grams of gold will we be able to buy? Now both the tools will be used in this. Why both the tools will be used? Because what is the price of gold today? 100 grams. You will have to search the web. For this, you have to google. Because it changes every day. It changes every 6 hours. And suppose you will know. That today's price is 2 lakhs."
+        },
+        {
+            "start": 276.14,
+            "end": 289.68,
+            "text": "Now we are asking that I have 1 crore rupees. If the price of 100 grams is 2 lakh rupees, then tell us how many grams will we be able to buy? Then you will have to do some division in this."
+        },
+        {
+            "start": 289.68,
+            "end": 317.49,
+            "text": "Only then you will know how much gram you can buy. Both tools were used in this. So all this one function used to think on its own. Like when we are making a video, we are thinking on our own. We are studying, if there is a mistake, we are fixing it. We are editing, if there is something wrong in the edit, we will do it again. If there is an issue in the upload, we will do it again. Whatever we have to think and understand, we are understanding it in our mind. Now, what happens when the manager comes? Client will remain the same."
+        },
+        {
+            "start": 317.49,
+            "end": 337.46,
+            "text": "The model will remain the same. Everything will remain the same. You will have different Ask LLMs. Now, what does this mean? You will have one Ask Manager LLM. See, I am explaining it to you in a very simple way. It is not necessary that this happens, but I am explaining it to make you understand. You will have one Manager LLM."
+        },
+        {
+            "start": 337.62,
+            "end": 360.05,
+            "text": "you will automatically send a question to it. Whatever question you have in your mind, you will send it to AskManagerLLM. It is a good thing. Now, there will be a function whose name will be AskSearchLLM. AskSearchLLM. This SearchLLM has access to only web search tools. Who has access to only web search?"
+        },
+        {
+            "start": 360.05,
+            "end": 381.55,
+            "text": "AskSearchLLM does not have access to the calculator. There will be another function named AskCalculator or AskMathLLM. MathLLM has access to the calculator only. If a query goes to MathLLM, it will not be able to search the web. Similarly,"
+        },
+        {
+            "start": 381.55,
+            "end": 405.09,
+            "text": "If any calculation goes to Ask Search LLM, then he will not be able to do it. What tool does Ask Manager LLM have access to? There is no access to any tool. Just like my manager, my YouTube manager, did he know how to teach? No. Did he know how to edit? No. Did he know how to upload a video?"
+        },
+        {
+            "start": 405.09,
+            "end": 434.06,
+            "text": "This person did not know anything. What was the work of this person? To give his work to every person. What does the office manager do? He does not do any work. He is sitting on the chair. You make this, you do that, you do that. What does the contractor do? The contractor does not know the work of ironing, plumbing, nothing. What does the contractor know? You do this. Okay, you do this. Did you make a mistake? You do that. He just knew how to give work. Accordingly, my Ask Manager LLM does not have access to any tool. He does not know anything. He just has one work."
+        },
+        {
+            "start": 434.06,
+            "end": 444.29,
+            "text": "Keep this in mind and keep calling one of these LLMs. For example, if we ask Ask Manager LLM,"
+        },
+        {
+            "start": 444.29,
+            "end": 470.83,
+            "text": "How much is the price of 100 grams of gold today? And if I have 1 crore, how much gold will I get? So now he has to think that first we have to find the price of gold. Which LLM will be able to find the price of gold? Search LLM will be able to find. So this search LLM will give only one task that listen search LLM, think about the price of gold and tell us. Search LLM does not know any other story. Just like"
+        },
+        {
+            "start": 470.83,
+            "end": 491.52,
+            "text": "Just like if the manager wants to make a video of a multi-agent and we are the teacher, then he will just give us one task to make a video on a multi-agent. We don't care how it will be edited, how the thumbnail will be made, and at what time it will be uploaded. I just have one task. I know how to teach. I will teach you and give you the video. After that, you think what to do."
+        },
+        {
+            "start": 491.52,
+            "end": 520.82,
+            "text": "Suppose someone gave him gold price of 2 lakhs. Now manager will maintain a notes diary. In that notes diary, he will write that it is 2 lakhs. Now the next task is that if I have 1 crore rupees, then how much gold will I get? Now this work is for whom? Is this the work of search LLM? No, this is the work of calculator LLM. This calculator will call Ask Math LLM and it will have only one work."
+        },
+        {
+            "start": 520.82,
+            "end": 548.58,
+            "text": "If you have 1 crore rupees and if you are getting it in 2 lakhs, then tell me how much gram you want. You don't have to think too much. Just like once the teacher gives his video, then the editor will get the video. Here, edit the video. What was the video about? Why was the video made? How much money will be earned from the video? When will the video be uploaded? The editor doesn't know all this. Similarly,"
+        },
+        {
+            "start": 548.58,
+            "end": 558.18,
+            "text": "When an uploader gets a final video and says, upload it on YouTube, he doesn't even know what a video is, what a multi-agent system is. What does an uploader have to do with it? It's just a job, right?"
+        },
+        {
+            "start": 558.18,
+            "end": 586.27,
+            "text": "Similarly, this is a multi-agent system. Now, the question was, which LLM client will be in all three? You can use the same, the same client. What is an LLM client? LLM client is the window of ChatGPT. When you open the window of ChatGPT, it becomes an LLM client. Similarly, you can use the same client model in it. It's your choice. If you want, you can use different clients and models in it."
+        },
+        {
+            "start": 586.27,
+            "end": 614.32,
+            "text": "Why do we need to use different models? We can read. For example, there are two tasks in this. Search and Math. These are both simple tasks. But, suppose in two tasks, one task requires high reasoning. One task requires you to research it. For example, you are making a research system. So, one LLM task requires you to do research. What do you do? Do research. And one LLM task requires you to write an email on the result of the research."
+        },
+        {
+            "start": 614.32,
+            "end": 629.09,
+            "text": "Now tell me one thing, is doing research and writing an email the same thing? No. To do research, you need reasoning power. To write an email, you don't need anything. So it can also happen that when we make a multi-agent, then we use its model, Opus 5.5."
+        },
+        {
+            "start": 629.09,
+            "end": 654.46,
+            "text": "And because mailing is a very useless task, so to write mail, we can use the Sonnet model or the free model. So in this way, it is up to you whether you want to change the model or not. If you don't want to change it, there is no problem. Some people may also think that we ask manager LLM because he is a manager. If the manager could not take the right decision, then the whole work will be ruined. If my YouTube manager did not take the right decision, if you assume that without"
+        },
+        {
+            "start": 654.46,
+            "end": 669.66,
+            "text": "So you can also say that we will make its model smart, we will run it on Fable so that it can make good decision making. Do you understand what I am saying? All this is on you."
+        },
+        {
+            "start": 669.66,
+            "end": 696.5,
+            "text": "whether you want to do the same model or a different model or keep two the same or three the same, all depends on you. All depends on the problem statement. For now, let's assume that the same LLM client will run in all three, the same model will run, everything will run the same. All three have different roles. What is the role of the manager? Which one of these two LLMs do you want to call? That is the manager's call. What is the role of Ask Search LLM?"
+        },
+        {
+            "start": 696.5,
+            "end": 725.81,
+            "text": "we have to search what we have got because it doesn't know anything else. What is the role of Ask Math LLM? It has to do the calculation. It doesn't care about what is happening in the world. It will get the calculation. We will do the calculation and give it. Do you understand? This is how it works. And when we write the code, you will understand. And for now, what was the second thing? Why do we have to make this multi-agent? The same LLM was doing this work earlier. Web search and calculator. Why do we have to make it? I had told you."
+        },
+        {
+            "start": 725.81,
+            "end": 744.53,
+            "text": "This depends on evaluation. There is a rule, if single agent is going well, don't make multi-agent. If it is not going well, then make it."
+        },
+        {
+            "start": 744.53,
+            "end": 769.68,
+            "text": "If it runs well, then its accuracy is around 85%, so leave it. Now we will learn how to calculate the accuracy later. For today, assume that you want to make a multi-agent, that's why you are making a multi-agent. But it is not made like this. It does not work according to your mind. If wishes were horses, then beggars would ride. So the system is not made according to the mind. If the system is running well in single,"
+        },
+        {
+            "start": 769.68,
+            "end": 792.46,
+            "text": "Leave it, don't make it. If it is not working properly, or if you think that these three or four things that we want to do are very different things. Like in my case, teaching is a different thing, editing is a different thing, uploading is a different thing, then you can make it. Now what is the danger of making it? Token usage increases. What? Token usage. I told you, token usage increases. Why does it increase?"
+        },
+        {
+            "start": 792.46,
+            "end": 819.39,
+            "text": "because you can see how much information we have to give. When we used to make videos alone, we didn't have to ask anyone. We were not dependent on anyone. We are making videos, editing, uploading. It means we don't need to tell anyone what we are teaching. We know what we are teaching and what we are editing. But now when there is a manager, now the teacher has taught something from his mind. Now the video of the teacher who taught went to the manager."
+        },
+        {
+            "start": 819.39,
+            "end": 848.7,
+            "text": "Where did his video go? To the manager. Now the manager sent this video to the editor. He will write somewhere that this is the video. The editor goes back to the manager. Now the video goes to the uploader. So you can see how much communication has increased. See in this example. What was yours? What is the price of gold today? So if there was only one LLM, then he would not have to write so much that what is the price of gold today. But now it will be necessary. Now he sent 2 lakhs. Now these 2 lakhs will be written somewhere."
+        },
+        {
+            "start": 848.7,
+            "end": 864.59,
+            "text": "This 2 lakhs will go to this math guy. The answer of the math guy will come. Maybe this answer will also be written somewhere. This answer will go somewhere else. That's why he is sitting with a diary of notes. That whatever he is saying, I should write it and tick it. The manager is sitting that make a video."
+        },
+        {
+            "start": 864.59,
+            "end": 893.52,
+            "text": "made a 45-minute video, edited it and the 45-minute video is now 30 minutes long. The uploader is saying that the thumbnail is wrong. Let's see what thumbnail was made. The editor made a thumbnail of 2MB. It is not allowed. So, the hassle is increasing. This hassle will increase whenever you are a multi-agent. That's why it is said that don't make a multi-agent in the beginning. Just watch. It is going on. It is the simplest. If something is working, don't touch it. Okay? So, if something is going on, leave it."
+        },
+        {
+            "start": 893.52,
+            "end": 923.46,
+            "text": "and you think there should be a division, or you think there is a need for a high model for some things, there is a need for a low model for some things, then it increases. And whenever you make a multi-agent, your token usage will definitely increase. If the token usage increases, then what will increase? Your cost will increase. What will increase? The cost will increase. When we write the program, we will print it and show you how the token usage is increasing. Do you understand? Now let's explain the code to you."
+        },
+        {
+            "start": 923.46,
+            "end": 946.43,
+            "text": "If someone asks you, you can tell them in the interview what happens and what doesn't. Let's start writing prompts in IA code. Make a folder of week 5, make a multi-agent, activate your venv. Now, before writing the prompt, let's tell them what to write and we want you to write it yourself. Prompt is English, no one can say that it doesn't exist. First of all, we will tell Claude that we need a single agent system which has one LLM."
+        },
+        {
+            "start": 946.43,
+            "end": 972.26,
+            "text": "two tools, one for web search and one for calculator. Very good. Then we will ask the cloud to give it a task and look at the token consumption of that task, how much token is being used, how much is being donated. Convert it to multi-agent without line graph. Multi-agent means make an orchestrator or manager and make two LLMs and give a search tool to one LLM and give a calculator tool to one LLM. What will be the manager's job? To see which function to call."
+        },
+        {
+            "start": 972.26,
+            "end": 1004.08,
+            "text": "Solve it and see how much is the token usage. Then you will understand how much is the token usage. We will leave the evaluation for now. So, the prompt is written by itself and those who have not written it, then come and print it. I want to make a multi-agent system. First, I want to make a single agent system. It will have one LLM. Let's call it GROK."
+        },
+        {
+            "start": 1004.4,
+            "end": 1035.18,
+            "text": "And which model of GROP you want to use, you will understand. OpenAI GPT OSS, you will understand because you have been using it for a long time. It's a good thing. So there will be one LLM. It will have two tools. One web search using Tavili. You will find all APIs key in ENV file. Another will be a Python calculator. Okay?"
+        },
+        {
+            "start": 1035.82,
+            "end": 1058.53,
+            "text": "Uh, uh, there will be one ask LLM function. Uh, LLM will decide which tools to use and how many times, and there will be a max attempt of five."
+        },
+        {
+            "start": 1058.53,
+            "end": 1088.21,
+            "text": "Sometimes you have to stop if you don't give max attempt. Keep doing tool call and if you give any impossible or infinite work then it will keep running. So sometimes you have to stop that it is not working. Is it a good thing? Okay. Then we will convert this to a multi agent system without langraph. We will not use langraph in this because now let's see how it is made. It can be made with langraph but for simplicity langraph without langraph."
+        },
+        {
+            "start": 1088.21,
+            "end": 1120.42,
+            "text": "In the multi agent there will be three ask LLM functions. First will be of manager LLM. Its only job is to decide which helper LLM to use. Second will be ask search LLM which has access to"
+        },
+        {
+            "start": 1120.42,
+            "end": 1144.24,
+            "text": "only the search tool okay third will be the ask maths llm which will have access to calculator tool okay the role of each ask lm can be given by a system prompt"
+        },
+        {
+            "start": 1144.24,
+            "end": 1174.69,
+            "text": "It's a good thing. System prompt will explain what your role is. Like you have to explain to the manager that you are a manager. What is your role? What do you have to do? Do you have to choose from here or there? Explain all this with system prompt. Manager LLM will also have a notes file where it will keep track of the responses by the helper LLM. Why? You have to understand. My YouTube manager will have to understand that the teacher gave this file."
+        },
+        {
+            "start": 1174.69,
+            "end": 1206.32,
+            "text": "We gave the editor, the editor gave this, the uploader gave that. At some point, it will have to be tracked. This is how the token cost increases. Okay. Finally, we will have token usage in this also. In the end, we will compare both the systems and see which uses more tokens for test. Prepare a little"
+        },
+        {
+            "start": 1206.32,
+            "end": 1237.5,
+            "text": "complex query which involves search and calculator may be more than once. What does more than once mean? Once the search is done, the calculation is done, then you have to search again, then you have to do the calculation again. Complex, a little bit complex, right? May be more than once. Okay? If you have doubts, then ask. Prompt.md is over. Now open your cloud and"
+        },
+        {
+            "start": 1237.5,
+            "end": 1266.05,
+            "text": "Start telling me that read prom.mt and write my code. Read prom.mt and write the code. Your work is done. Now sit comfortably. As long as you work, you also do your work. And see what it does. Now let's see if it asks any questions. According to me, we have told everything. We have told what will happen, what will not happen. Okay, okay, okay, okay. Okay, okay, okay. Now let it run."
+        },
+        {
+            "start": 1266.05,
+            "end": 1293.01,
+            "text": "We are making a video, so we have to sit but you can come after doing some work. Speed up the video, we will not do anything now, what will we tell you until it is written. So speed up the video for a while, go when it is written. So let's see, writing the code, writing everything, writing comparison runner, means it will tell us everything, it will tell us where and what is used."
+        },
+        {
+            "start": 1293.01,
+            "end": 1322.38,
+            "text": "So you will have to do this always because if you work in any office then this should not be your answer that we should make multi-agent because we can make, we can make a lot of things, it is not necessary to make everything. So when you will read the evaluation then you will understand more but for now it is fine, for now make it to learn. It is doing something, it has written singleagent.py, let's see what is written, yes it has written singleagent.py, let's see what is written. It has given max attempt pass, search tool, calculator tool, ok, ok."
+        },
+        {
+            "start": 1324.21,
+            "end": 1353.63,
+            "text": "Okay, and what else did I do? Where did I write Ask LLM? What is he sending in Ask LLM? He is sending the whole tool. This is the only LLM that decides everything. We are doing the entire work of YouTube. We are deciding everything. When to do what, how many times to do it, and with whom to do it. We are doing everything. Everything is going on in my mind. This reduces the complications."
+        },
+        {
+            "start": 1353.63,
+            "end": 1378.06,
+            "text": "It takes less time. We don't have to tell anyone that we did this, now you do this. When a lot of people make a project together, this is what happens. If only one person is making the whole project, then he will make it according to himself that today we make this, tomorrow we make this. He will also remember that yesterday we made this, yesterday we made that. Now if five people are making it together, someone is making backend, frontend, database, payment, post, everything."
+        },
+        {
+            "start": 1378.06,
+            "end": 1402.66,
+            "text": "then everyone will have to coordinate, the back-end will have to tell that we opened this PR, we did that, look at this, sync with this, the front-end will say we made this button, made this button, the payment person will say we used Paytm, Razor Pay is visible in the UI, that means a lot of hassle increases. That's why the multi-agent system generally cannot be blindly preferred. Yes, when the system is very complex, there are two tools here,"
+        },
+        {
+            "start": 1402.66,
+            "end": 1430.38,
+            "text": "multi-agent is never used in two tools. Now if there are 200 tools, 50 tools are of some kind, 70 tools are of some other kind, then obviously you will have to do that. As you will keep working like this, if you feel that according to the complexity, then all that should be your decision. So we say again and again that what we are teaching in AI engineering is a very vague topic. This is not a very deterministic topic that this is what happens. Like in DSM, what we are telling is what happens."
+        },
+        {
+            "start": 1430.38,
+            "end": 1458.77,
+            "text": "There is nothing like that here. No one tells you that this is and that is. In software engineering in general, there is no one way to solve anything. There are many approaches. This is called architecture. Architecture means that all the approaches are written line by line and look at them, judge them and choose an approach according to you. If any approach is working for one problem, it doesn't mean that it will work for every problem. Do you understand or not?"
+        },
+        {
+            "start": 1458.77,
+            "end": 1484.16,
+            "text": "The model keeps trying to call tools even with none passed since the history is... What does this mean? Model keeps with none passed. Okay, so he is saying that what does none mean? What did we say to the manager? How many tools does the manager have access to? No, the manager doesn't have to call the tool himself. But he is saying that the manager ignored him and the manager was calling the tool. Do you understand? Why? Because this model..."
+        },
+        {
+            "start": 1484.16,
+            "end": 1514.77,
+            "text": "The tool choice ignores the none. So the manager is also calling the tool. It should not be allowed. Did you understand? Did you write it? Okay, okay, okay. He is doing a comparison. He will tell you. He will tell you. So he runs it too. One more big problem is coming. As they are developing, they are trying to reduce the intervention of humans. You remember when you used Cloud or Codex a year ago, you had to do something again and again. Press OK."
+        },
+        {
+            "start": 1514.77,
+            "end": 1543.76,
+            "text": "permission, yes, no, yes, no. So you had to stay there. As it is growing, it is doing something that you write something and go to sleep. It will do everything, it will run and tell you. So this is a very dangerous work. We are doing this, we are making a video, so we are doing it to save time. But it is a very dangerous thing that the less your involvement will be in it, the more you will be behind. So the less you will see in it, it will happen that you say something, make this."
+        },
+        {
+            "start": 1543.76,
+            "end": 1574.93,
+            "text": "and he made it now you are not able to understand what has been made and you are not able to see what has been made and you are not able to understand what has been made so this is a very dangerous thing so try that it is not possible to read the whole code but whatever he is doing keep an eye on it that what he is doing don't do that that he gave it and went to sleep and went to play and went out don't do this so take care of this thing"
+        },
+        {
+            "start": 1576.46,
+            "end": 1610.56,
+            "text": "It is running. It will take some time to run. If there is a lot of calls in LLM, it takes time. It doesn't happen immediately. So it is running according to itself. Till then, was this a bug or was there any other bug? This is fine. Let it run. Let's see what happens if it runs. According to me, it should come more in multi-agent. If it didn't come, then let's see why it didn't come. But generally, in multi-agent, the token cost comes more."
+        },
+        {
+            "start": 1610.56,
+            "end": 1651.68,
+            "text": "It can be equal, it should not be less. According to me, as much as we can understand, it should not be less. Equal or more, it may be equal because it is a very small task. Generally, it comes more. Because it is a very natural thing that the more people are involved, the more communication you will have to do. But it is a natural thing that it should come more. Let's see what happens. I have been sitting since morning, I feel very headache sitting in front of the whole screen."
+        },
+        {
+            "start": 1651.68,
+            "end": 1693.47,
+            "text": "It becomes very strange. And what is he doing? Oh, he has written something in multi-agent. Let's see what is written in the multi-agent file. What is written in the multi-agent? See, he has made it. He has also made the search element. And his math prompt is, Math specialist, you only have the calculate tool. Use calculate for every step. Never compute in your head. We had made that video that AI never does math on its own. It always does it with the help of calculator. Okay. He has said,"
+        },
+        {
+            "start": 1693.47,
+            "end": 1726.22,
+            "text": "Ask Math LLM is fine. This is search LLM. What have I done? This is Math's prompt. This is Math's LLM. This is manager's prompt. You are a manager. This is fine in helper tools. I have made JSON. Write note for manager. Ask Manager LLM is fine."
+        },
+        {
+            "start": 1726.7,
+            "end": 1770.61,
+            "text": "number of rounds so manager will have 5 rounds he will do like this he will add the usage of response in his tracker ok it should be done oh man he is saying that it is finished how will it be finished ok limit is of 8000 tokens per minute how did it get this much ok let it be what can we do if limit is finished this is the problem in free tier"
+        },
+        {
+            "start": 1782.16,
+            "end": 1883.31,
+            "text": "429 seconds after running means it was running for 6 minutes. Is it using the model correctly? It didn't work before. It used the wrong model. What? Where is the model written? OpenAI GPT OSS 120 billion. What is it running? Okay, till the time it runs, you'll have to wait. You'll skip it. We'll have to wait. So, let's wait. What is it doing? Let's tell it that if the usage is going out, then let's run it."
+        },
+        {
+            "start": 1883.82,
+            "end": 1947.18,
+            "text": "There is no need to do a big thing. GPT-OSS occasionally invents an invalid browser-style tool call that the GROK rejects. Okay. Okay, this guy made such a test so that the limit ends. Oh, here it is. Sorry. Test query. Okay. Yes, see, this test is written. Let's read what is written in the test. Search the height in meters of the Eiffel Tower and of the Burj Khalifa. So, this is a web search."
+        },
+        {
+            "start": 1947.18,
+            "end": 1978.1,
+            "text": "Then calculate 1. What percentage of the Burj Khalifa's height the Eiffel Tower is? Calculation. And 2. How many Eiffel Towers tagged on top of each other would reach the Burj Khalifa's height? So you understand? 1 for search and 2 for maths. So that's how he made his test. He ran away again. How will GPT make AGI? GPT OSS keeps trying to call calculate even after flattening."
+        },
+        {
+            "start": 1978.58,
+            "end": 2015.79,
+            "text": "Find the facts you are asked for. Reply with the search each fact once and take the first reasonable number. Do not re-verify. Reply with only 2. So what was happening to verify again and again is that the attempt will be over. What he was doing was that he searched, then re-verified it, then he will see it again. So in this, 3-4 attempts will be over. The max attempt is 5 that we can do it 5 times. Let's see what he will do."
+        },
+        {
+            "start": 2017.58,
+            "end": 2036.11,
+            "text": "This is exactly what we were talking about. Your intervention is being reduced as much as possible. You can see that the bug itself is looking at it and solving it. It is not asking you. Earlier, it used to ask you what to do when a bug comes. You used to think that what to do when a bug comes. It is not asking you. You can see what it is doing."
+        },
+        {
+            "start": 2036.11,
+            "end": 2062.13,
+            "text": "If there is a bug, then it is done. If not, then it is done. You get the final result. You don't understand what happened and what process went on. It is like you are watching a tutorial and you are seeing that it was installed from the beginning and in the end, you don't understand anything. It is being coded and in the end, the website is created. You saw the website and you thought that we saw the tutorial. No, you didn't see the tutorial. You saw the video of that person while learning that person."
+        },
+        {
+            "start": 2062.13,
+            "end": 2099.92,
+            "text": "So, in the middle, you don't understand what bug he got, what he thought, what he said. So, a person is sitting quietly and the website is done. Okay. Okay. What is this? The agent. Yes, look. The result is here. Look. The result is here. Okay. Let's see here too. Okay. The single agent used fewer tokens. And it is natural that the single agent will always use fewer tokens. And this is only for two tools. It is a very simple program. Even then, at least,"
+        },
+        {
+            "start": 2099.92,
+            "end": 2123.79,
+            "text": "There is a difference of 1,500 tokens in both. Why? Because of communication. There is constant communication between 2 and 4. Okay? Multi-agent uses almost 20% more tokens because it made almost twice as many LLM calls. Do you understand? So this is a multi-agent system. Do you understand? That's why multi-agent is not made first because it costs more."
+        },
+        {
+            "start": 2123.79,
+            "end": 2148.61,
+            "text": "20%, 30%, 40% more token cost will come, then your cost will be doubled. So always remember that the cost will come in multi-token. Make it, try it, experiment with it. See you in the next video where we will study agent evaluation. We will teach you how to evaluate something. Just like the evaluation of RAG, the evaluation of agent is the same. See you in the next video."
+        }
+    ]
+}

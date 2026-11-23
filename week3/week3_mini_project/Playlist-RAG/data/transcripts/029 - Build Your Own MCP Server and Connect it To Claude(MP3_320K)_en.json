@@ -1,0 +1,164 @@
+{
+    "audio_file": "029 - Build Your Own MCP Server and Connect it To Claude(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 699.229,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 20.18,
+            "text": "Today we will show you how to make a live MCP server. In the previous lecture, we told you what is a MCP server. If any company wants to make its own tools, then it makes a MCP server and puts its tools in it. Cloud, Gemini, ChatGPT, all of them use it. So now see, this is my cloud code. Now if we ask a question from it,"
+        },
+        {
+            "start": 20.18,
+            "end": 44.69,
+            "text": "10 and 30. So this will use something of its own. Either it will do it by itself or it will have a calculator. So it will use it and tell us that 10 and 30 is 40. This will happen. But we want to make an MCP server. In that we will write our own calculator function. In that we will write our own calculator function. And we will use my cloud code to tell the answer. So how will this happen? And this also happens in reality. Any company, what will Tavili do? Tavili will make its own MCP server."
+        },
+        {
+            "start": 44.69,
+            "end": 50.74,
+            "text": "In that, the web search function will be written. Claude, Gemini, Chat, JPT call the MCP server of Tavoli and use it."
+        },
+        {
+            "start": 50.8,
+            "end": 80.4,
+            "text": "So first of all, before showing you live, let me tell you what a server is. It is nothing much. Server means a kitchen. If someone says that we have made a server, then he has made a kitchen. Now he says that we have put these tools in our server. So tools are the dishes in that kitchen. If Claude is using that server, then Claude is his customer. Meaning that the MCP server we will make is a kitchen. The calculator function we will write in it is his dish. And Claude is a customer who will tell my server that listen, give us this dish."
+        },
+        {
+            "start": 80.4,
+            "end": 105.87,
+            "text": "we have to use add function so cloud became its client this is server client so what we have to do first of all we have to make our mcp server so first of all come to vs code let's make a folder of week 6 and let's make a new folder whose name is mymcp server we have a company which wants to make a calculator tool public so we have made a mymcp server"
+        },
+        {
+            "start": 105.87,
+            "end": 134.88,
+            "text": "go inside my mcp server activate your venv, it is like activating 3.11 it is done now activate venv with this don't forget to use .ps1 everything is ready now we will make a python function whose name we will keep mcp server mcp server sorry we should have done mcp server.py sorry we should have done mcp server.py sorry we should have done mcp server.py let's close mcp server"
+        },
+        {
+            "start": 134.88,
+            "end": 150.86,
+            "text": "Let's leave it for now. Now it's time to make your own MCP server. First of all, we have to do something called MCP CLI. What is MCP CLI? Its syntax looks like this. Look at this."
+        },
+        {
+            "start": 150.86,
+            "end": 177.06,
+            "text": "uvadd mcp-cli. This will add the things you need to make mcp. Now it comes to make your server. To make your server, you have to write a 5 line code. This is the 5 line code. See this. This is the 5 line code. Now we will explain to you line by line what is happening in this code. So see, first of all you will import mcp server from mcp server. After that,"
+        },
+        {
+            "start": 177.06,
+            "end": 205.82,
+            "text": "After that, this is the name of MCP. This is the name of this MCP server. So, we will change it. You can change it as per your choice. It is your server. It is your kitchen. You can keep anything of your kitchen. So, Pratyush MCP Kitchen. It is done. We have kept Pratyush MCP Kitchen. We will put an underscore in it. So that there will be no problem with the name. We have put an underscore in it. Now, the next line comes. Which dishes do you want to serve in the kitchen? It means, which tools do you want to make in your server? So, we will"
+        },
+        {
+            "start": 205.82,
+            "end": 215.9,
+            "text": "We want to make a calculator. We will name this tool as Pratyush. See, what is this? It takes a simple number and returns the sum of both the sums."
+        },
+        {
+            "start": 215.9,
+            "end": 244.61,
+            "text": "we have added a bug in it meaning if you will add from my tool you will ask him to add 10 and 20 then he will not give you 10 plus 20 30 30 plus 100 will give you 130 why have we done this? to make sure that when Claude will use mine then we will see that Claude is giving wrong answer using my tool then we will know that yes my tool is being called if Claude would have added by himself then he would have given correct answer if he will use my tool then he will give plus 100 and at last we will do mcp.run"
+        },
+        {
+            "start": 244.61,
+            "end": 274.13,
+            "text": "Your server is ready. What is this? MCP server. How many tools are there in the MCP server? For now, there is only one tool, Pratyush. What does Pratyush do? It takes two numbers and adds both the numbers and returns 100. There is a special thing in this. When we used to write tools in AI Agent, you had to write a big JSON. Here, you don't have to write anything. MCP will understand by itself what is happening and what the tool has to do. No need to tell Cloud what the syntax is. No need to explain MCP more what the tool is."
+        },
+        {
+            "start": 274.13,
+            "end": 301.87,
+            "text": "both of them will understand by themselves so with this step we have made a mcp server with this step we have made a mcp server ok now let's move ahead what is the next step now see there are two steps left first we have to connect with cloud how will we do that we will tell you but if you want to see how my server looks like then you can see it in chrome for that cloud is never needed now what we have to do is see uv run mcp dev whatever your file name is what is my file name mcp server.py"
+        },
+        {
+            "start": 301.87,
+            "end": 327.46,
+            "text": "As soon as you do this, your Chrome Mac window will open. Let me show you. My Chrome Mac is opening slowly. Let me show you. So what happens is that if you want to test, in the beginning, you will ask the cloud to take it. We will also test. See, a page like this will open. I am showing you. See, this page has opened. Here you will come and do that we have to do connection. As soon as you will connect it, you will see the tools above. See, this is my tool. You have to test it. Test it. Give the value 10 and 30."
+        },
+        {
+            "start": 327.46,
+            "end": 338.96,
+            "text": "The sum of 10 and 30 should have been 40. But since we have added 100, the sum will be 140. If you have done the testing, then close it. If you have done the testing, then leave it open."
+        },
+        {
+            "start": 338.96,
+            "end": 366.86,
+            "text": "Now let's see how to connect your cloud to this mcp. So there is a file in cloud which we call cloud-deckstop-config.json. If you go to this path, wherever it is installed in your laptop, the cloud will ask you the right thing and will tell you that it is not necessary for the cloud. ChatGPT, Gemini, whatever you have, it will ask you that where is your desktop-config.json, it will tell you. If this json comes, then json is a very big thing written, it does not mean that. Come to the top."
+        },
+        {
+            "start": 366.93,
+            "end": 392.99,
+            "text": "First of all, you have to write here what is your MCP server and how you have to use it. First of all, we have to paste this thing. This is your code snippet. Now we will change it slowly and show you what you have to change in it. First of all, MCP server is the name of your server. What is the name of our server? Pratyush MCP Kitchen."
+        },
+        {
+            "start": 392.99,
+            "end": 422.37,
+            "text": "You can put any name of your choice here. So what we will do here is that we will put this name. Oh, what happened? What happened? This is what happened, right? Copy. So here we put this name, Pratyush MCP Kitchen. Now see. Now what is this? UV.exe path. So how will you get this? Come to your terminal and type where.exe uv. This is for Windows people. For Mac people, maybe where will work. Where.exe uv. So it will tell you where it is."
+        },
+        {
+            "start": 422.37,
+            "end": 435.97,
+            "text": "C users Pratyush dot local bin uv dot xe. So, C users is fine. Where there is u, put your user's name. So, my user's name is Pratyush. And here dot local bin uv xe is fine. Okay, very good."
+        },
+        {
+            "start": 435.97,
+            "end": 464.42,
+            "text": "after that under the directory see what is this mcp server so this where you have written your program what is the name of its folder how will you know this go to that folder go to that folder mcp server what is its name my mcp server go to my mcp server do pwd do pwd you got the whole path fix this path also so see see users is fine after that my name is pratyush so we will write it pratyush"
+        },
+        {
+            "start": 464.42,
+            "end": 488.27,
+            "text": "We will write it as Pratyush. After that, path to my MCP server. So, delete this. And see what we will write here. See what we will write here. Now see. What is after Pratyush? After Pratyush, read with Pratyush AI Engineer. Read with Pratyush AI Engineer. Do this exactly and copy paste here. Okay. After that, what is there?"
+        },
+        {
+            "start": 488.27,
+            "end": 499.22,
+            "text": "week 6 week 6 after that double double it because if you put single slash in json then it becomes wrong after that mymcp server what? mymcp server see this"
+        },
+        {
+            "start": 499.22,
+            "end": 523.79,
+            "text": "This is the path of your folder where your mcp server is running. This is the path of week 6 of my mcp server. Last thing, what is the name of your .py file? My .py file name is mcp-server.py. So we will change it to mcp-server.py and save it. So you have to add exactly this thing. What do you have to add? First of all, name of mcp server, anything."
+        },
+        {
+            "start": 523.79,
+            "end": 550.16,
+            "text": "where is your uv.exe in the command then it will tell you where.exe is uv so it will tell you that uv.exe is in this path and generally you just have to replace the user ok after that directory where is your directory so my directory can be in any path write that path here without any mistake and what is the name of your py file my py file is mcp server so write it there save it after that close your cloud close your cloud and not only from there"
+        },
+        {
+            "start": 550.16,
+            "end": 573.73,
+            "text": "Go to task manager and close your cloud. Go to task manager and close your cloud. We have done this as end task. We have done this as end task. So my cloud is completely closed. Now see, we will open the cloud again. So now see, the cloud must have come to know what is my MCP server and what does Pratyush tool do. It must have got access to Pratyush. See, I will show you. Let me open the cloud. And pay attention to one thing that in this"
+        },
+        {
+            "start": 573.73,
+            "end": 603.12,
+            "text": "We have not explained any syntax in MCP that what is this tool and what does it do? We have not explained anything. What we have written in MCP, have we explained to MCP that what does it do? We have written comments. If we had not written comments, then it would have worked. And we will not tell any syntax to Cloud. We will not tell anything to Cloud. Look at this. Look at this. In connectors, you can see that Pratyush MCP Kitchen has come. Look at this. It is not visible. Pratyush MCP Kitchen. It was not there before. Now it is there. Where did it come from? From my MCP server. As soon as you added desktop JSON, it came here. Now we will use our Pratyush tool. Look at this. Use."
+        },
+        {
+            "start": 603.12,
+            "end": 624.9,
+            "text": "The Pratyush tool and add 40 and 30. Now what should be the answer? 170. How much? 170. Not 70 because it comes from normal. Pratyush tool has a bug. Now see, loading tool will do something. Using Pratyush MCP kitchen, using Pratyush tool, yes, the Pratyush tool returned 170."
+        },
+        {
+            "start": 624.9,
+            "end": 634.45,
+            "text": "Plus, whatever he is saying is a bit wrong. If this is your MCP server, add function is the place to look. Exactly this is how it works in the real world. How does it work?"
+        },
+        {
+            "start": 634.7,
+            "end": 660.82,
+            "text": "It means that any company will make its own MCP server in the same way, will write in its PI file. For example, tomorrow you have to add some other function, add it in this, there is no problem. Once the cloud is connected to the MCP server, it will get access to all the tools it has. After that, come to your cloud desktop.json and edit it and tell it which one it is. If you want, you can do more than one MCP server, you can do anything you want. What is the benefit of this?"
+        },
+        {
+            "start": 660.82,
+            "end": 671.36,
+            "text": "without doing anything, we got the access of Pratyush. Claude didn't know what is syntax and what is Pratyush. But where did all that happen? It was handled in the communication between MCP and Claude."
+        },
+        {
+            "start": 671.36,
+            "end": 699.15,
+            "text": "This is how MCP architecture works. So, go and try this. Keep in mind that when you change the desktop JSON, the most important thing is the path. If there is a mistake in the dot in the path, for example, if you write local instead of the dot local, and here the dot is local, then it won't work. So, be extra careful in the path. The rest is the same process. There is no extra step in it. So, do this. And this is how any MCP architecture works on the internet. Thank you so much for watching. See you in the next lecture."
+        }
+    ]
+}

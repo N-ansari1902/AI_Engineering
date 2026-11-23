@@ -1,0 +1,264 @@
+{
+    "audio_file": "023 - Week 4 Mini Project langgraph _ Design Your Restaurant AI Agent(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1141.429,
+    "segments": [
+        {
+            "start": 0.4,
+            "end": 11.63,
+            "text": "Hello students, welcome to the next video. In today's video, we will explain the idea and requirements of week 4 mini project. You will have to make this project by yourself. We will make it in the next lecture."
+        },
+        {
+            "start": 11.63,
+            "end": 36.19,
+            "text": "So this mini project is an AI agent of a restaurant using LangGraph, not without LangGraph. Using LangGraph, you have to make an AI agent for a restaurant, which will have some kind of functions and it will perform them from start to end. Now before explaining the project, let me explain one thing that we were getting a lot of comments, it is very important to talk. The comment was coming that people"
+        },
+        {
+            "start": 36.19,
+            "end": 62.75,
+            "text": "we were worried that the code is written by AI so our job will not work but today we are watching a video and it was explained very well that when AI was not there 5 years ago there was no AI people used to write the code themselves at that time also writing the code actually writing the code was never the core part of the job which job? software engineering job"
+        },
+        {
+            "start": 62.75,
+            "end": 84.38,
+            "text": "The most important part of the software engineering job was never to write code. Why is this said? Because suppose a software engineer 1, whose job used to take 5 years, whose job is fresher, his main job used to be to write code."
+        },
+        {
+            "start": 84.38,
+            "end": 105.9,
+            "text": "Either you have to solve a bug, or you have to write a code, or you have to make a feature, you have to do all sorts of things. But your main job was to write code. What was the salary of this SD1 company? Let's say 10 lakhs per annum. In the same company, a senior engineer, who is called a principal engineer,"
+        },
+        {
+            "start": 105.9,
+            "end": 126.16,
+            "text": "this person's work was not to be written in code. If you have worked in any company, you must have heard, then you will know that the senior people who live in any company, the senior developers, the principal engineer or the staff engineer who are called, their work was never to be written in code. These people never wrote code and their salary was 50 LPA."
+        },
+        {
+            "start": 126.16,
+            "end": 151.12,
+            "text": "How much was their salary? 50 LPA. So if writing code was the job, if writing code means being a software engineer, then this SDE1 would get 50 LPA. And this person who is not writing code would get 10 LPA. But it didn't happen. It didn't happen, right? In any company, as you were promoted, the amount of code you wrote would decrease. If writing code..."
+        },
+        {
+            "start": 151.12,
+            "end": 178.18,
+            "text": "the main goal of the job. This is not the case. This is the opposite thing. If writing code is the main job, then as your promotion goes on, you are expected to write more code. If you were writing 100 lines of code in SD1, then you would have written 1 lakh lines of code in principal engineer. This is the expectation. But it was not like that. This was because writing code was never the main goal of software engineering. Writing code was a job. Writing code was a"
+        },
+        {
+            "start": 178.18,
+            "end": 194.86,
+            "text": "The slowest part of software development was code writing. Slowest part means it takes a week to discuss a feature."
+        },
+        {
+            "start": 194.86,
+            "end": 220.34,
+            "text": "It took 1 week to gather the requirements. It took 2 weeks to design it. After that, it took 6 months to code it. Because you had to remember the syntax. You had to see the stack overflow. You had to see how to write the function. You had to see a lot of things. So this 6 months was the slowest part and the most boring part of the job."
+        },
+        {
+            "start": 220.34,
+            "end": 250.46,
+            "text": "It was a boring part. And in this work, in this six-month work, it took the least amount of brain. It took the least amount of brain. That's why writing code, who was given code writing? The person who has the least experience and the least brain in the team. A fresher. A fresher was told to write this code in six months. The actual thinking work, in which the actual brain is involved, in which? In understanding the requirement,"
+        },
+        {
+            "start": 250.46,
+            "end": 275.17,
+            "text": "in designing it, in making its decisions, in its architecture, in its high-level and low-level designing, who were given all these tasks? The senior people of the team who had the most brains. So understand this. You think that code is written by AI, it does nothing. Writing code is the..."
+        },
+        {
+            "start": 275.17,
+            "end": 296.75,
+            "text": "Last work, writing code was the last work that when everything is decided, you think about it. What does it mean to write code? Whatever you have thought, whatever a human has thought, he will have to tell the computer what you have thought and what you want to make. The step of telling this is called writing code."
+        },
+        {
+            "start": 296.75,
+            "end": 323.79,
+            "text": "You think that we will do this and that in Hindi. Now Hindi is not understood by the computer. The computer understands a coding language. You have to write that in the code that whatever we think, let the computer do it. This is called coding. This is getting automated slowly. This step is getting automated. This work of thinking is not getting automated. People still need it. You put your main focus on this step."
+        },
+        {
+            "start": 323.79,
+            "end": 349.23,
+            "text": "Don't take this step that how fast we can write code. You won't be able to write fast code from chat, GPT or cloud. You know how fast typing is. You won't be able to write fast code from chat, GPT or cloud. This is a limitation of us. But your focus should be on this work. The work to think, how will the thing be made? What will be made by using? What should be used in any DSA problem?"
+        },
+        {
+            "start": 349.23,
+            "end": 368.06,
+            "text": "Why should we use heap? Why should we use binary search? Why should we use array in any problem? Why should we use linked list? When you are making a huge system, then which database should we use? Why should we use? Should we use database or not? For all these things, job opening will open."
+        },
+        {
+            "start": 368.06,
+            "end": 388.69,
+            "text": "The work of writing code will really end slowly. In today's date, if you think that we will just write code, someone will tell us what to do and we can write its code. This will not benefit. And this is what we have been saying from the beginning in this course that never take load on syntax."
+        },
+        {
+            "start": 388.69,
+            "end": 405.55,
+            "text": "We read the lang graph and forgot the syntax of how to add nodes in the lang graph. No problem. No one remembers the syntax. We had to add edge in the lang graph and we forgot the function to add edge. We made a mistake. No problem. We had to add tools."
+        },
+        {
+            "start": 405.55,
+            "end": 428.37,
+            "text": "but we don't know how to write JSON to add tools. There is no problem. We had to call LLM, but we forgot the client.chat.completion of LLM. We made a spelling mistake. There is no problem. Understand things, how things work. If you understand all these things, just that you make Claude understand that we have to do so much."
+        },
+        {
+            "start": 428.37,
+            "end": 455.39,
+            "text": "That's more than enough. That's what the interview is about. In the interview, no one will tell you to write the syntax and see how much syntax you get. No one will ask that. Okay? So that's why, focus more on this thing. It will benefit you more. We are saying this for your own good. If you want, you can do it yourself. Keep remembering the syntax. Remember the syntax a lot. Nothing will happen because of that. Okay? Honestly, we are saying that you won't get much out of it. Okay? So let's move on to the question. So look, what is the question?"
+        },
+        {
+            "start": 455.39,
+            "end": 485.26,
+            "text": "Question hai, aapko ek restaurant management system type se banana hai. Kya banana hai? Restaurant AI agent management system type se banana hai. Acha. Ab isme kya rahega? AI agent ka matlab kya hota hai? LLM plus tools. LLM plus tools. Achi baat hai. Maan lijiye ki is project me aapke paas 3 taregiye ki function hai. Pehla function jo aapke paas hai na, wo hai take order. Take order. Acha. Hoga kya? Iska design kaise hoga? Ek aadmi LLM ko"
+        },
+        {
+            "start": 485.26,
+            "end": 512.03,
+            "text": "will tell us what we want to eat. For example, a person is telling LLM that we want to eat chicken masala. So the first stage is that what query will be sent to human LLM that we want a plate of chicken masala. This is your query. First thing, no other query has to be handled other than eating and drinking. For example, when you make this project, if a person asks LLM that what is the secret of India?"
+        },
+        {
+            "start": 512.03,
+            "end": 522.11,
+            "text": "You don't have to handle this type of query. What response do you have to give in this? Cannot be handled or anything. You don't have to tell them what the Indian Constitution is. You are understanding, right?"
+        },
+        {
+            "start": 522.11,
+            "end": 542.24,
+            "text": "If you are talking to Zomato AI bot and you are asking Zomato AI bot to write a program for 2SUM, it will not write because it is not working. It is not a general purpose AI. Your LLM is not a general purpose LLM that anyone is using it for anything."
+        },
+        {
+            "start": 542.24,
+            "end": 567.02,
+            "text": "You have made a restaurant system and it is sending you a message saying to generate a photo of 1980. You don't have to do all this. So the first step is that you just have to take the order. You just have to take the order that we want to eat this thing. Once the order reaches the LLM, you have to call a tool whose name is take order. What is the name? Take order. What is the work of take order?"
+        },
+        {
+            "start": 567.02,
+            "end": 587.98,
+            "text": "You will have a menu in this program. What will be written in the menu? Its dish, its price and available quantity. For example, in your menu it can be written that I have paneer butter masala."
+        },
+        {
+            "start": 587.98,
+            "end": 613.73,
+            "text": "What is its price? Its price is Rs. 300. And how many plates are I left with? Let's assume that I have 10 plates left. According to that, I have a burger. How much is it worth? Rs. 450. How many burgers are left? Let's assume that 20 burgers are left. Is it a good thing? So, what is the work of take order? Whatever order your LLM gets, your LLM will pass the dish in take order."
+        },
+        {
+            "start": 613.73,
+            "end": 634.74,
+            "text": "and will pass its quantity. For example, if someone is saying that we want Paneer Butter Masala, 20 plates. So what will LLM pass in the take order? Paneer Butter Masala as a dish and quantity 20 plates. Your take order will look at the menu and if that item is not in the menu, means if that item is not in the menu or"
+        },
+        {
+            "start": 634.74,
+            "end": 655.47,
+            "text": "that item is there and its quantity is less. For example, if someone is asking for 10 plates of paneer butter masala and in your menu you have only 5 plates available, then take order will fail. Take order will fail and you will give a response to your LLM that take order has failed. Take order has failed."
+        },
+        {
+            "start": 655.92,
+            "end": 673.65,
+            "text": "Now according to the failure of the take order, there can be two failures in the take order. Either that dish is not available, someone is saying that we want an elephant sandwich, it is not available. What is the second failure? The dish you are asking for, I don't have that much plate. LLM will have to understand this failure and"
+        },
+        {
+            "start": 673.65,
+            "end": 698.56,
+            "text": "LLM will have to give this response to your human. If the option comes from there that the dish is not available, then what should be the response of LLM? Please select another dish. If he wants, he can print the menu. If you want any dish from the menu, then you can select it. If there is a quantity problem, you are asking for 10 plates, I have 6 plates, then LLM should say that I have 6 plates at this time."
+        },
+        {
+            "start": 698.56,
+            "end": 708.74,
+            "text": "Please confirm. So either you take 6 plates and type yes or you select any other dish from the menu. So these two types of responses should go to the human."
+        },
+        {
+            "start": 708.74,
+            "end": 735.15,
+            "text": "As soon as it goes to the human, the human might send something again. Either the human says, no, we don't want anything, cancel it. Either he says, okay, give us another dish. Either he says, okay, there is paneer butter masala, six plates are fine for me. Anything can come. Again, where will this thing go? The response will come. Again, where will this thing go? It will go in take order. Suppose someone was asking for an elephant sandwich earlier. Now he said, it is not available. Now he said, give us a horse sandwich. Again, we will have to see if it is there or not."
+        },
+        {
+            "start": 735.15,
+            "end": 754.02,
+            "text": "How many times should this be done? 3 times. How many times? 3 times. If even after doing this 2 and fro 3 times, he doesn't give a good order, then this will be cancelled. We don't have yours. We are sorry. We cannot serve you. Meaning, someone asked for an elephant sandwich. No. 1 retry was done. A horse sandwich. No. 2 retry was done."
+        },
+        {
+            "start": 754.02,
+            "end": 775.71,
+            "text": "It's not a buffalo sandwich. It's 3 retries. If you fail 3 retries and you didn't order properly in 3 retries, then it's over. Is it right? Now, if you get a yes response from the take order. Someone is saying that we want a chicken burger. We want one piece. You have a chicken burger and you have a quantity too. Very good. What should be the next tool call?"
+        },
+        {
+            "start": 775.71,
+            "end": 803.87,
+            "text": "next tool should be called cook now in cook also you have to introduce failure mode what you have to introduce? suppose there is a problem in cooking suppose there is a problem in cooking anything can happen like oil is finished, spices, anything anything that thing was on the menu there is an unexpected problem in cooking like oil is finished, kitchen is burnt, anything can happen so in cooking it can happen that not possible that there is a strange problem it can happen"
+        },
+        {
+            "start": 803.87,
+            "end": 813.23,
+            "text": "Or there can be a success message in cooking that yes, cooking is done. If there is a problem message in cooking with LLM, then what should happen?"
+        },
+        {
+            "start": 813.23,
+            "end": 842.54,
+            "text": "it has to go back to the user and report the problem that we have taken your order but there is some problem in it so you can select something again. The same thing that came in the failure of take order. So the human will send the order again, the order will go back to the take order and it will go back to the cook. If the message of yes comes from the cook, if the message of yes comes from the cook that it is done, after that LLM will call another tool whose name will be serve, whose name will be serve, means this food will be taken from the kitchen."
+        },
+        {
+            "start": 842.54,
+            "end": 871.68,
+            "text": "Now, you can get two options from serve. You can get two options from serve. You can get two options from serve. You can get two options from serve. You can get two options from serve."
+        },
+        {
+            "start": 871.68,
+            "end": 891.44,
+            "text": "You can either generate a bill or you can end the process by saying that the entire process is complete. So this is the way you have to make a system. With the help of which? By using a lang graph. Now why are we saying to use a lang graph? Because this is a bit of a complex system. This is a bit of a complex system. Why a complex system? Let me explain it to you."
+        },
+        {
+            "start": 891.54,
+            "end": 914.7,
+            "text": "First of all, there is a human. When we run the program, we will write the query. Where is the query coming from? It is coming from a person. The query of the human is going to LLM."
+        },
+        {
+            "start": 914.7,
+            "end": 936.18,
+            "text": "Now, what is LLM doing? What should we eat or what dish should we eat in the query? If this query is useless, if someone is asking to give the implementation of twosome, then what should be your program directly? End should be done. What should be done? End. Means if this query is a useless query, then it should be ended directly. Is it clear? Good. The first tool that should be your call, what should it be?"
+        },
+        {
+            "start": 936.18,
+            "end": 956.5,
+            "text": "Take order. What is the first tool? Take order means whether this order can be confirmed or not. If a good response comes from take order, then where should it go? It should go to cook. If a good response comes from cook, then where should it go? It should go to serve. And after serve, now."
+        },
+        {
+            "start": 956.5,
+            "end": 982.06,
+            "text": "If you get a good response from the serve, then your program should end. This is a good path. This is called a happy path in software engineering. What does happy path mean? That everyone is happy. Whatever you wanted is happening. This is the best case scenario. But, but, but, if you get a wrong response from the cook, sorry, if you get a wrong response from the serve that the plate has fallen, then if you get a no from the serve, then you will have to do the cooking again. Is it correct?"
+        },
+        {
+            "start": 982.06,
+            "end": 1011.63,
+            "text": "If the wrong response is coming from the cook, that this thing cannot be cooked due to any problem, then you will have to go back to the LLM, which will go back to the human. If the wrong response is coming from the take order, then also you will have to go back to the LLM and you will have to go back to the human. So, you are seeing that there is a lot of if-else type path in this. This happened, here on yes, here on no, here on no again. So, if you do this without a lang graph, that if you write a loop or you are writing a lot of if-else,"
+        },
+        {
+            "start": 1011.63,
+            "end": 1034.42,
+            "text": "or you are writing a lot of switch case then your program will be very laggy and this is a very small example in which you have only three types of functions and yes and no answer is coming in all three if you have not three functions in restaurant but 1000 functions in restaurant then you will keep writing FLC all your life so what you have to use in this? you have to use land graph"
+        },
+        {
+            "start": 1034.42,
+            "end": 1043.6,
+            "text": "First of all, you have to think about what you have to write in the state. You can write an order in the state."
+        },
+        {
+            "start": 1043.6,
+            "end": 1072.94,
+            "text": "You can write dish, quantity, whatever you want to read. Means, when you will write these things, then everyone will read it. They will also read take order, cooking, serving. So, what will you write on state? Secondly, it tells that these are all your nodes. What are all these? Nodes. How will you enter edges between nodes? One edge yes, one edge no. Where should we go on yes? On which node should we go on no?"
+        },
+        {
+            "start": 1072.94,
+            "end": 1092.34,
+            "text": "that whatever is made in this flow chart, you have to make it from which? You have to make it from Lang graph. That's why in this type of problem, Lang graph is useful. In this exact type of problem, Lang graph is useful. If you make it without Lang graph, you can make it. You can make it if you want."
+        },
+        {
+            "start": 1092.34,
+            "end": 1118.61,
+            "text": "The more complex it becomes, the more difficult it will be to make it without a line graph. So pay attention to all these things in this project. Think about all these things. Once you think about the whole architecture, that whole architecture as a prompt, either codex or Gemini or whatever you use, give it. And see what code is being written there, run it. Once you run it,"
+        },
+        {
+            "start": 1118.61,
+            "end": 1141.43,
+            "text": "you can comment on it or whatever you want to show us. We will see as much as possible and in the next lecture we will solve it and show you how to solve it part by part. We will show you how to solve it chunk by chunk. We hope you have understood this question. Go and make it. Take some time and learn about it. See you in the next video."
+        }
+    ]
+}

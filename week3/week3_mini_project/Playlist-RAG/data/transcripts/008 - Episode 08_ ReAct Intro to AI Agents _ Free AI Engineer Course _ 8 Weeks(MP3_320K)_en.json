@@ -1,0 +1,484 @@
+{
+    "audio_file": "008 - Episode 08_ ReAct Intro to AI Agents _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2266.069,
+    "segments": [
+        {
+            "start": 0.05,
+            "end": 29.54,
+            "text": "Hi guys, welcome to the episode 8 of the AI series. Today's topic is React. React doesn't mean JavaScript React. Some people might think that I am teaching JavaScript. No, React means, what happens in LLM? Reasoning plus action. This is one of the most important topics for any interview or any general AI development. Because what happens with React is that you are still reading LLM. You are still reading LLM, right? You give a prompt to LLM and the answer comes from there. Now after reading React, slowly slowly we will"
+        },
+        {
+            "start": 29.54,
+            "end": 41.07,
+            "text": "you are crossing the line between LLM and AI agent slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly slowly"
+        },
+        {
+            "start": 41.07,
+            "end": 65.12,
+            "text": "What is an AI agent? AI agent is a full-fledged service. You can call it anything. It can book a ticket, it can see a flight, it can do anything. So slowly, you are moving towards AI agent from LLM. And the most important step to go in it is react. Which means reasoning plus action. And this keeps going in a loop. So today we will cover react in a very simple way. We will explain to you that"
+        },
+        {
+            "start": 65.12,
+            "end": 86.69,
+            "text": "What is React? Why is React? And how is React implemented in any AI-related code? So let's get started quickly. Now, first of all, what is React and why? If anything is made, it must be made for some reason. We have been saying this from the beginning that nothing is made. So see, first of all, you have to understand what React is and why it is made. So see, when 4GPT was made, 4GPT came in the beginning, right?"
+        },
+        {
+            "start": 86.69,
+            "end": 114.42,
+            "text": "So you all know how ChatGPT works in general. ChatGPT is trained on a very big training data. You all know this. We have already told you that ChatGPT has been trained on a very big training data. What is that training data? It is the data of the entire internet. Let's assume that the model of ChatGPT is going to be released 5.0 by today. When is it going to be released? Today is 21st July. So what did ChatGPT do? On 20th July,"
+        },
+        {
+            "start": 114.42,
+            "end": 143.63,
+            "text": "till 20th July 2026 all the data on the internet was given to ChatGPT and told them to learn from it. This is a very good thing. In a way, all the data of the internet was known to ChatGPT. Very good model. Okay. But this is a very good thing. If you ask anything from ChatGPT about how a website is made, it will tell you that yes, a website is made like this. How is cricket played? Cricket is played like this. Because all this will already be available on the internet. But where did the problem start?"
+        },
+        {
+            "start": 143.63,
+            "end": 168.48,
+            "text": "when people started asking the present question from ChatGPT, which means, because they asked from ChatGPT, that tell me one thing, the temperature in Bangalore today, tell me, tell me today, today, this question, suppose someone asked on 25th July, 25th July 2026, that brother, ChatGPT, what is the temperature in Bangalore today, people ask, what is the temperature in Bangalore today, tell me, now a problem occurred, that in Bangalore,"
+        },
+        {
+            "start": 168.48,
+            "end": 197.9,
+            "text": "the temperature on 25th July is not available in your training data because do you understand the sense? what is the temperature on 25th July 2026? how can we know on 20th July? this is the present data someone will have to go and check that today's temperature is 25 degrees so tell him that it is 25 degrees and suppose someone asks you to work in Dubai today check the hotel prices in Dubai quickly check the hotel prices in Dubai and tell us quickly"
+        },
+        {
+            "start": 197.9,
+            "end": 227.42,
+            "text": "Again, same problem. Now, what is the hotel price in Dubai today? Suppose, what is the hotel price on 25th July? How could ChatGPT know this from 20th July? So, these two, I mean not these two, this type of question which is a present question, means today's question, you should have today's knowledge to decide this. ChatGPT cannot know these things with respect to training data. You cannot tell by doing training data. You can tell by doing training data that there are still 10 Prime Ministers in India. It is a good thing."
+        },
+        {
+            "start": 227.42,
+            "end": 237.68,
+            "text": "Once the training is done. Now suppose the Prime Minister has changed today. Now you ask who is the new PM? Now who is the new PM? Training data will not work for this. That is historical data. It is the data of the past."
+        },
+        {
+            "start": 237.68,
+            "end": 262.46,
+            "text": "so then the question came that how to solve this kind of question? this is also asked by people very common question you must have asked that look at today's flight ticket chart GPT tells you what is the temperature today? tells you everything but how does he tell you? his training is not done this is a present question so what happened to use this? that people will say okay okay don't worry do one thing make some tools make some tools in which?"
+        },
+        {
+            "start": 262.46,
+            "end": 290.19,
+            "text": "Let's make ChatGPT. The code of ChatGPT is not kept only on historical data. ChatGPT has some tools. Tools can be any tool. For example, to check the temperature. To check the temperature, there must be some API of some company or weather department. So, he said, let's do one thing. Let's give this tool to ChatGPT. Very good. We have to check the hotel prices in Dubai. We have to check the hotel prices in Dubai. So, he said, let's do one thing."
+        },
+        {
+            "start": 290.19,
+            "end": 317.47,
+            "text": "let's say there is an API of some hotel or travel agency let's say make my trip says that you are my API what is API? make my trip says that you will ask me and I will tell you this is the work of API there is no need to go into that what is API generally? make my trip says that if you want the hotel price then you ask me and I will tell you this is the work of API so someone said that make my trip's API is also given to chat GPT so it will tell hotel prices only"
+        },
+        {
+            "start": 317.47,
+            "end": 346.61,
+            "text": "while doing this, suppose someone said that they will give 100 types of tools to chartGPT what is the news today? it will be an API of a newspaper company, they will give its access to chartGPT so what happened with this? that chartGPT gives you an answer using two information means one is its historical data means the data on which it has been trained for that data, there is no need of awareness of the present situation means how many players play cricket? I know 11 players play, you don't have to do it with anyone"
+        },
+        {
+            "start": 346.61,
+            "end": 376.03,
+            "text": "Very good. After that, what happens is that the information that they don't have access to, they don't have the information in their historical data. You are asking who won the India-England match today? This is not in the historical data. So what will he do? He will go to Google and search and give you the answer through search. So historical plus these tools. So these people say that it is a very good thing. Very good. Now Chad JPT can do everything. Yes, he can do everything. But because of this, the next concept came which is called React."
+        },
+        {
+            "start": 376.03,
+            "end": 404.66,
+            "text": "Now we will explain why a problem was created and how the problem was solved. Let's move ahead. Now the problem in this is that there is no one tool. 4GPT does not have only one tool. 4GPT has 20,000 tools. Which tool should be used when? This is the biggest problem. You must be thinking that what is the problem in this? Which tool should be used? That means we will use what is needed. Yes, exactly. How will we know what is needed? We will explain this with a very small example. Leave 4GPT. 4GPT is a very big LLM."
+        },
+        {
+            "start": 404.98,
+            "end": 427.6,
+            "text": "Companies started adding tools to their LLMs and calling them AI agents. Let's assume that for some time, Amazon made its own AI agent. The customer support of Amazon was given to AI. What did AI have? It had an LLM and various tools. What were those tools?"
+        },
+        {
+            "start": 427.6,
+            "end": 449.44,
+            "text": "These are the tools that you can use on Amazon. Like, show me the order details, cancel it, refund it. All these tools are available on Amazon. So, this can also work. Okay? Now, it has 20 types of tools. For example, it has an order status. You can see the order status of someone. One is the check delivery status, which means where it is."
+        },
+        {
+            "start": 449.44,
+            "end": 472.58,
+            "text": "whether it has been shipped or not, whether it has been dispatched or not, one can be track delivery, this also happens on Amazon, means whatever you can do on Amazon, one will be of return item, one will be of refund item, and what happens on Amazon, it will be of search product, someone will ask whether you have a comb or not, then he will say that yes, we will tell you by searching, by searching,"
+        },
+        {
+            "start": 472.58,
+            "end": 502.05,
+            "text": "And there can be a lot of updates. There can also be an address. If a customer says, brother, my address means that if you contact this AI agent on Amazon, then he has the ability to do all this. So they made all these tools available to him. Now tell me one thing. Now, according to the user's question, how will it be decided which tool to use? Because every tool does not have a requirement every time. Suppose a user asked a simple question. Where is my order? Where is my..."
+        },
+        {
+            "start": 502.05,
+            "end": 530.78,
+            "text": "Think about the order from the list and tell me which tool is required for where is my order. For this, one can see the order status whether it has an order or not from its order id. After that, it can have a track delivery that if it is dispatched, then do the track delivery and answer whatever answer is given. Two functions. For where is my order, refund and return are not required for these tools. But if someone says refund my order, what does he say?"
+        },
+        {
+            "start": 530.78,
+            "end": 557.41,
+            "text": "refund my order for this again you need to see the order status once after that again it may be that you need to do track delivery if you assume that the order has been delivered in his house and he is not eligible for refund then he should not be refunded this is also a check if it is not delivered then assume that he refunds it using his refund tool so you are seeing that how many tools are written here 1 2 3 4 5 6 7"
+        },
+        {
+            "start": 557.41,
+            "end": 586.29,
+            "text": "In these 7 tools, according to the requirement of the user, there are thousands of permutations and combinations that are possible to use. This means that you cannot write a program of IF-ELSE. Say one thing, if the user says this, then use these 3 tools. No, because in what language is the user speaking? In general English, the user is speaking in LLM, right? The user is not sending you a code that we need these three. No, the user is speaking to you in general English that where is my order?"
+        },
+        {
+            "start": 586.29,
+            "end": 615.47,
+            "text": "It is the responsibility of your LLM which tool to use for where is my order and how to use it. So, as the number of tools increases, this process will become complex. If you are thinking that this is very easy, we will write simple if else, that if there is an order, we will do this, if there is a refund, we will do this. No. You see, think a little in your mind that in just 7-8 orders, you may have to use more than 1000 permutation combinations."
+        },
+        {
+            "start": 615.47,
+            "end": 643.81,
+            "text": "you can ask something else like someone can ask that we had asked for Kangi on our address but it has not come on my address yet in this it can happen that you have to see the order status also you have to see the delivery also you have to check the address also after that you have to tell him that your address is wrong so he says ok then change my address then you have to change his address also so depending on the user requirement and how complex his query is coming you have to decide the LLM that what we have to use and"
+        },
+        {
+            "start": 643.81,
+            "end": 670.96,
+            "text": "how much to use and from where to use it. It is also possible that the output of one tool becomes the input of another tool. For example, you take out someone's order id. You got the output of order id. You will paste that order id in where is my order that tell me about this order id. Suppose its order status will be something like this. We will paste it somewhere else. So this is one."
+        },
+        {
+            "start": 670.96,
+            "end": 692.18,
+            "text": "If it becomes a chain, then no one can pre-determine it that if this happens, then this has to be done. No. It is almost impossible to pre-determine this. And this is a very small agent. Think of ChatGPT. ChatGPT has all the tools available in the world. Email sending tool, document tool, flight check tool, hotel check tool, food check. It has everything."
+        },
+        {
+            "start": 692.18,
+            "end": 718.38,
+            "text": "so think about how complex chat GPT is when you ask a question and you have to decide which tool to use according to this question means you can ask any complex question to chat GPT means you can ask chat GPT that we have this and that medical condition we have this and that medical condition we should go to Bangalore or not it is a very vague question it is possible that what chat GPT will do"
+        },
+        {
+            "start": 718.54,
+            "end": 730.38,
+            "text": "so it is possible that chat GPT will check your medical condition and after that it will have to see the air and water of Bangalore, what is the temperature there, what is the crowd there, what is this and that, it will have to see everything."
+        },
+        {
+            "start": 730.38,
+            "end": 758.86,
+            "text": "So, according to that, the chart GPT will have to take the decision of its tool. So, this problem is very complex. To write code for a person, then you will keep writing if-else all your life. The code will never end. So, to solve this problem, what problem to solve? Which tool will LLM use and when and how much will it use? For this, we came to react. What did we tell you about react? Reasoning and act. What happens in this?"
+        },
+        {
+            "start": 758.86,
+            "end": 788.46,
+            "text": "Understand it simply. LLM sees your prompt. For example, your prompt is a general one. I want to buy an iPhone. iPhone 17. Is it correct? I have 5000 rupees. Okay. If I buy it, how much money? How much?"
+        },
+        {
+            "start": 788.46,
+            "end": 815.84,
+            "text": "money will I be left with. See this is a prompt. What does this prompt say? That we have to buy an iPhone 17. I have 5000 rupees. If we buy it, how much money will I have left? It looks very simple. It looks very simple. But there are 2-3 types of layers in this. First of all, what will ChatGPT have to do? It will have to"
+        },
+        {
+            "start": 815.84,
+            "end": 845.81,
+            "text": "you have to see the price. The price of iPhone 17 changes every day, right? It's not historical. No one would have said in 2020 that the price of iPhone 17 is this much. How much is it going on today? They may have increased it. Apple people also increase it. How much is the price going on today? Let's assume that he got to know using this tool, using this tool that the price of iPhone 17 is this much. Let's assume that it is 2000 rupees. Let's assume that it is 2000 rupees. He got to know. Now he got the answer to this part. He got the answer to the first part. Brother, iPhone 17 costs 2000 rupees. Okay."
+        },
+        {
+            "start": 845.81,
+            "end": 874.94,
+            "text": "After that it will say that I have 5000 rupees. So it will store somewhere that the user has 5000 rupees. The next line is that if I buy it, how much money will I be left with? So ChatGPT will think that it has 5000 rupees. It wants to buy iPhone 17. Where did we get the price of iPhone 17? From a tool. What is the price? 2000 rupees. Now how will ChatGPT find out that it has 5000 and 2000? It will also have a calculator. ChatGPT does not even have a calculation store data."
+        },
+        {
+            "start": 874.94,
+            "end": 893.9,
+            "text": "2 plus 2, the answer for 2 plus 2 is 4. This is a little bit of historical data. This is an infinite thing. So, what will ChatGPT do? It will also have a calculator tool. Using a simple calculator tool, it will do 5000 minus 2000 and will tell you the final answer in one word that you will have 3000 rupees left."
+        },
+        {
+            "start": 893.9,
+            "end": 921.89,
+            "text": "This whole thing that ChatGPT thinks which tool to use. When the answer of one tool comes, what was this? This was the answer of tool 1. This was the answer of the price tool of iPhone 17. You used it and called another tool. Which one? The calculation tool. After that, you were told the final answer. So, this whole process that what will ChatGPT do? It read the prompt, did reasoning. After that, it saw that okay, let's do reasoning."
+        },
+        {
+            "start": 921.89,
+            "end": 934.9,
+            "text": "What can we use from the tools available to us? So he came to know that he thought in his mind that we have to use tool number 3 for this. Tool number 3 was used. From tool number 3 came an answer."
+        },
+        {
+            "start": 934.9,
+            "end": 954.88,
+            "text": "he again thought that his answer has come now what do we have to do to solve the next part so to solve the next part we have to use tool no.10 and send the answer of tool no.3 so this whole process that he is doing reason he is really thinking and he is acting on it"
+        },
+        {
+            "start": 954.88,
+            "end": 969.14,
+            "text": "and by running its loop, until it gets the final answer of the entire prompt, it will continue to work. This is called the React Loop. What is it called? React Loop is called in simple words that"
+        },
+        {
+            "start": 969.14,
+            "end": 998.67,
+            "text": "After reading the prompt, LLM itself is taking a decision on which tool to use. You are not telling it. You are just giving it a list. You are just giving it a list that we have given you 50 types of tools. We have given you the calculator, the weather app, the food app, the make my trip app. Now you understand what to do. Suppose you say that we have given you the flight app, the access hotel app. Whatever you want to do, solve it for the user. A user messaged him that we have to go to Dubai. We have to go to Dubai."
+        },
+        {
+            "start": 998.74,
+            "end": 1014.06,
+            "text": "If you want to go to Dubai, will you stay in a hotel? Will you stay in a hotel? Will you stay in a three star hotel? And you are thinking of going by flight. Will you go from Delhi? And will you go by non-stop flight? How much will it cost? There are steps in this. What are the steps? First of all, you will say that you want to go to Dubai."
+        },
+        {
+            "start": 1014.06,
+            "end": 1032.77,
+            "text": "If you want to stay in a 3-star hotel, then first of all, get the price of the 3-star hotel and store it somewhere. Now, if you want to go non-stop from Delhi, then do one thing, get the price of the flight from Delhi to Dubai and store it somewhere."
+        },
+        {
+            "start": 1032.77,
+            "end": 1058.35,
+            "text": "Now he is asking how much will be the total expense? Add price 1 plus price 2 and give it to him. So what is happening here? You just gave him a tool. If you want to get the price of the hotel, use this. And if you want to get the price of the flight, use this. You didn't tell him anything. That when such a prompt comes, do this. Because a prompt will do whatever a person wants. A person will write whatever he wants. So now chat GPT is thinking that okay, the prompt has come. What do we have to do according to the prompt?"
+        },
+        {
+            "start": 1058.35,
+            "end": 1069.55,
+            "text": "Reasoning action. Reasoning action. Put the action from there in your machine again. So this continuous work of thinking is called a react loop. And..."
+        },
+        {
+            "start": 1069.55,
+            "end": 1098.56,
+            "text": "In today's day and age, in any modern AI agent, it is extensively used because in today's day and age, you can't make any modern tool by just using LLM. If you say that you only have LLM and it doesn't have any tool, then your answer will be wrong because people will ask what is the temperature today, then your LLM will not know. So in today's day and age, the extra tools at its disposal or the APIs have become a necessity. And as your product will become complex, as your tool"
+        },
+        {
+            "start": 1098.56,
+            "end": 1112.37,
+            "text": "you will have to do these React Loop Interviews. But what does it mean to introduce? We will show you in the code. It does not have any package to introduce. To introduce, you just have to tell it."
+        },
+        {
+            "start": 1112.37,
+            "end": 1141.28,
+            "text": "in react look what you have to do is first of all you have to give it tools tools means we will write simple python function that will be my tool so first of all you have to give it tools that you have only 5 tools only 5 you don't have to use other than that after that you have to write a system prompt write a system prompt and tell that do one thing you will get a prompt so what you have to do in system prompt is that you have to"
+        },
+        {
+            "start": 1141.28,
+            "end": 1166.24,
+            "text": "You have to decide what your work is. And which tool will be right for this? Which available tool will be right? After that you execute the tool."
+        },
+        {
+            "start": 1166.24,
+            "end": 1191.07,
+            "text": "whatever observation comes from that, observation means whatever answer comes from that tool, whatever answer comes from that tool, reuse it, reuse it. And how long do you have to do this? Until you get the final answer. Until you get the final answer. Until you get the final answer. What is there in simple words? See, you will get a problem."
+        },
+        {
+            "start": 1191.07,
+            "end": 1220.9,
+            "text": "You have to break it. What do we have to do first? We are telling all this to LLM. We are not coding by ourselves. We are telling LLM that you have to think like this. First of all, you have to decide what do we have to solve first. Okay. To solve that problem, to solve that small problem, which tool do you have to use from the available tools? Very good. If you get any result from the tool, you have to note it as an observation. This thing, that observation, if it is the final answer, then return it. If not, then run this cycle again. See again if there is an observation."
+        },
+        {
+            "start": 1220.9,
+            "end": 1250.74,
+            "text": "Now what is the next step? Is this observation to be used in it? While doing this, while moving around, LLM gives you a final result. If you see this code, you will understand more. I am just telling you in Hindi what happens. So this is the whole story of React. What is the need of React? What is React? And why do we use React? Now let us explain you in code what happens. Let's go. Come, in code we will show you how to use React."
+        },
+        {
+            "start": 1250.74,
+            "end": 1275.02,
+            "text": "It is not a complex syntax like we have used in roll and roll in the previous lesson. Everything is the same till here. We have copied everything till here. You can make a folder of day 7. I will not teach you that. It is the same till here. Now what we do is we make our tool here. What does it mean to make tools? In the original world, tool means to make API. To call API. We do not read API in API. We write general function that you have two tools."
+        },
+        {
+            "start": 1275.02,
+            "end": 1298.02,
+            "text": "We have written one tool that if you want the price of any product, then you can use the get product price. We have kept two products in this that if you want the price of iPhone 17, then the price of iPhone 17 is 1000 rupees and the price of iPhone 15 is 500 rupees. If there is no price, then it is 0 rupees. This is a very simple tool."
+        },
+        {
+            "start": 1298.02,
+            "end": 1319.6,
+            "text": "After that, we have made a calculator. In Python, you can make a calculator in such a way that it gets an expression. What does expression mean? 2 plus 2. 2 plus 2 is an expression. So if you pass 2 plus 2 in it, then what happens is that you will get the answer of 4. So this is a simple calculator function that you can write in Python. You don't have to do any engineering in it. So you can write any expression in it."
+        },
+        {
+            "start": 1319.6,
+            "end": 1329.42,
+            "text": "as long as any valid expression passes that 3x4 will give you 12. So, we have given it two tools, one is get product price and one is calculator."
+        },
+        {
+            "start": 1329.42,
+            "end": 1356.18,
+            "text": "we have stored it in the dictionary of tools that you have two tools for get product price you have this function and for calculator you have this function now let's talk about system prompt this is the most important part here you have to be very careful we have to tell it that who are you? you are a shopping assistant it understood that we are a shopping assistant after that you have to tell it that you have these tools you have these tools what tools do you have?"
+        },
+        {
+            "start": 1356.18,
+            "end": 1384.61,
+            "text": "first you have get product price in which you have to pass product name and second tool is calculator in which you have to pass expression after this we explained 2-3 more things that it is important that call tools exactly like these examples now see what your python function expects in get product price one single product and your get product price does not expect any number so it will be wrong we taught it that"
+        },
+        {
+            "start": 1384.61,
+            "end": 1409.5,
+            "text": "how to use the function because this model is very stupid this model is free so it is a little stupid if you will start using cloud then you will not need all this but because this model is stupid you will have to explain it to it it is stupid you become a little smart for it you have to tell it that brother look exactly like these examples if action action means what action are you taking in react what happens in action so get product price iphone 17"
+        },
+        {
+            "start": 1409.5,
+            "end": 1420.38,
+            "text": "if you want to use a calculator then you have to give an expression 5000-1000 never write get product price product is equal to iphone 17 no this syntax will be wrong"
+        },
+        {
+            "start": 1420.38,
+            "end": 1444.88,
+            "text": "we told him how to use both the functions exactly what you have to pass so now he must have understood that there are two functions and you have to use both the functions like this after that we told him to follow this rule here we tell him that you have to use react react does not mean that you just write that use react no he did not understand what is react react is a concept for us you have to tell him that see the step we told you"
+        },
+        {
+            "start": 1444.88,
+            "end": 1473.02,
+            "text": "The first step is to decide what you do next. This is a very big prompt. What work do you have to do right now? This is a very big prompt that we have to go to Dubai, leave all that. What do you want right now? What do you want right now? Suppose you have decided that for now we have to pay the hotel price of Dubai. Okay, it's decided. This LLM will decide it himself. Call only one tool at a time. Which tool do you have to use for that work? If for one work you feel that we have to use three tools, then one of them will have to be used first."
+        },
+        {
+            "start": 1473.02,
+            "end": 1495.74,
+            "text": "after writing an action stop immediately means after writing an action call that tool"
+        },
+        {
+            "start": 1495.74,
+            "end": 1523.22,
+            "text": "After that, stop. After that, stop. Let's say you called and asked what is the price of iPhone 17. Now, wait for a while. Let the answer come from there. From there, the answer came 1000. Never guess or invent a tool result. Means, you have to use the answer of the tool. You don't have to think from your mind. Let's say you ask what is the price of iPhone 17. Now, the person will think that leave it, what will the tool call? The price of iPhone 17 is 2 lakhs. No. You have to answer according to my tool. You have to answer according to my code. Don't use your brain. Okay?"
+        },
+        {
+            "start": 1523.44,
+            "end": 1548.78,
+            "text": "Wait until you receive an observation. What is an observation? The result of that tool. Asking the price of iPhone 17 is an action. Getting an answer from there that it is ₹1000 is an observation. Then decide your next action. Now once you have the price of iPhone 17. Now what is your next action? Now let's say he will ask how much money I have left. Now decide your next action. According to the next action."
+        },
+        {
+            "start": 1548.78,
+            "end": 1570.03,
+            "text": "repeat from 1 to 5 and from 1 to 6 repeat and when the task is complete give the final answer when you solve the entire task and get the final answer of the entire prompt bring that to us and tell us ok format format means"
+        },
+        {
+            "start": 1570.03,
+            "end": 1594.03,
+            "text": "How? What was in the last lecture? Output format. That is the format. What answer do we have to give? First of all, we will ask him to tell us his thought. Because it is possible that he is thinking wrong. So, we will have to see what he is telling. If his thought is wrong, then we will change something in the prompt. So, he will say, okay, we are thinking this. We are thinking that this is the first action. This is the first tool and this is the first problem. Very good. Print that."
+        },
+        {
+            "start": 1594.03,
+            "end": 1617.47,
+            "text": "Action means which tool are you using for this. It is possible that you are using a wrong tool. It is possible that you are asking the price and the calculator is calling. It is important to debug that too. That is why we will tell it to give us two types of answers. Thought, what are you thinking now? And action, what action are you using for this? In action, you will tell us the tool name and you will also tell us which argument you are passing in that tool name. We will see that too."
+        },
+        {
+            "start": 1617.47,
+            "end": 1625.04,
+            "text": "Okay, now did you understand it? And when finished means when you feel that the work is done then tell us your final answer."
+        },
+        {
+            "start": 1625.04,
+            "end": 1654.38,
+            "text": "you can understand why you have to write system prompt in detail because if you write system prompt in detail then it will not understand what to do because you have to explain it like we have explained react in this video very well similarly you have to explain chat GPT also how we have to explain you if we say that this is the whole form of react then you can't understand because you don't know react that's why we have to explain react in simple way you also have to explain it in simple way always system prompt"
+        },
+        {
+            "start": 1654.38,
+            "end": 1680.02,
+            "text": "The more detail you can put in your words and the more simple things you can put in your words, the better your LLM will work. So you have to assume that he is a very stupid person. We have to explain this a little lower. Now we write an agent, run agent. Let's see this later. First, let's see our prompt. What is my prompt? What is my prompt? Brother, I have 5000 rupees. What is the price of an iPhone 17?"
+        },
+        {
+            "start": 1680.02,
+            "end": 1703.71,
+            "text": "And how much money will I have left? So what does this prompt mean? That I have 5000 rupees. What is the price of iPhone 17? And if we buy it, how much money will I have left? We will give this prompt to our run agent. What does run agent do? Listen very carefully. What does run agent do? In run agent, you get a question. Question means the prompt you passed here."
+        },
+        {
+            "start": 1703.71,
+            "end": 1731.47,
+            "text": "It will go to the run agent. Now we will make a messages array. In the messages array, we will give the system prompt and the user prompt. We will give your question in the user role. Now, what is this line? First step in range 5. For this code, we are assuming that the prompt you will write will be completed in 5 steps. That means it will have to use the tool 5 times and it will be completed."
+        },
+        {
+            "start": 1731.47,
+            "end": 1746.5,
+            "text": "Suppose you are making a complex product and you think that you have to use only one tool at a time. So here we are saying that whatever tool you are using, if there are only two tools, then it will be done obviously. But if you are making a complex product, you think that no."
+        },
+        {
+            "start": 1746.5,
+            "end": 1773.58,
+            "text": "It can be such a complex prompt that we will need to use 20 tools. So you will write 20 by removing 5. Do you understand this or not? You will understand. So this is on you. What do you think? How complex is your product? Will it work in 5 times? Then write 5. Do you think it will work in 2 times? Then write 2. Do you think you will have to do it 100 times? Then write 100. So this is your design question. How much complexity is involved in the product you are making? How many tools are involved? So this is on you. Okay."
+        },
+        {
+            "start": 1773.71,
+            "end": 1796.51,
+            "text": "After that, first of all, it prints the step, which means which iteration it is doing. We will also show its output. After that, what do we do? We make a response. We make a response. What do we pass in response? Model, messages and temperature. If we don't pass temperature zero, then it will work. After that, we get its answer and we print its answer. This answer will be"
+        },
+        {
+            "start": 1796.51,
+            "end": 1821.18,
+            "text": "Which format will it be in? The format you have told here. Your answer will have a thought and an action. Okay. We will print this. Now, if agent has finished, how will you know this? Because you have made it in system prompt that when it finishes, print the final answer and your answer. So, when the model finishes, it will give you the answer. Final answer, colon, something."
+        },
+        {
+            "start": 1821.18,
+            "end": 1839.49,
+            "text": "Any answer is its final. So, let's check one thing. If this final answer is written in your answer. It means that your model is finished. Break it and there is no need to go further. But if it is not like this. It means that it is going on. And it will go on. And it wants to go on. No problem. Let it go on. Now what is this?"
+        },
+        {
+            "start": 1839.49,
+            "end": 1868.96,
+            "text": "Find the action. Find the action. Now what is this? This is a regular expression. What is this? This is a regular expression. We match it and make an action out of it. When you see the output, this is the general format of a regular expression. If you don't know a regular expression, it's okay. We will explain it in a different video. What does a regular expression mean? It doesn't match exactly. A regular expression means you can find general things from it. Suppose someone told you that we like mango a lot."
+        },
+        {
+            "start": 1868.96,
+            "end": 1891.6,
+            "text": "Now you don't have to match the exact meaning of it. You can pick up the mango and understand that the person is talking about the mango. Suppose you don't know the language fully. Suppose you don't know English completely. Many people don't know. Then you understand a little bit of English. How do you understand? You understand by holding the general words. Suppose you met someone in the crowd. He asked, where is the toilet?"
+        },
+        {
+            "start": 1891.6,
+            "end": 1912.93,
+            "text": "so suppose you don't know English completely but you know the meaning of toilet so as soon as you hear the word toilet you will guess that it is a toilet so you will be asking where is the toilet you will not understand that he wants to do toilet in my mouth so this is generally called as regular expression now if match if any match comes after this what he does tool name"
+        },
+        {
+            "start": 1912.93,
+            "end": 1942.66,
+            "text": "and tool input. What tool input? Tool name and tool input. Because in your answer, we have told you what your answer should be. Tool name and its argument. So, what does this say? Which tool do you want to use and what will be its input? Now, if tool name in tools. Suppose, this tool's name is said to solve this particular problem, we need to get product price. If it is not in your tool, you have not given it the get product price, it will not do anything. It will tell you, observation, tool not found."
+        },
+        {
+            "start": 1942.66,
+            "end": 1970.94,
+            "text": "If this is the case, then it will take out the observation. How? In your tool, in your function, this tool will pass the input and take out the observation, meaning the answer of the tool. After that, it will also print that this time, in this step, the observation was that its answer was this. Now, a very important thing. Add LLM response to memory. When we talked about role, the first or second day, we told you that there are three types of roles. User role, we are seeing system role. One more was assistant role."
+        },
+        {
+            "start": 1970.94,
+            "end": 1987.46,
+            "text": "The answer given by ChatGPT is called the answer of the assistant role. So what we will do is we will append this. What was the answer of the first step to ChatGPT? How will it be remembered till the second step? You will tell it only then. Suppose the first problem was what is the price of iPhone 17?"
+        },
+        {
+            "start": 1987.46,
+            "end": 2010.53,
+            "text": "The answer is ₹1,000. In the next step, we should remember that ₹1,000 came. So what we will do is give tool result back to LLM. We will append this observation in messages so that when it goes next time, because this whole work has to be done 5 times maximum. When the next step goes, then chat GPT will have a history that first of all the user asked this prompt."
+        },
+        {
+            "start": 2010.53,
+            "end": 2039.63,
+            "text": "After that, we did some work. My assistant prompt's answer was 1000 rupees. This was my observation. He will use it next time. And between two LLM calls, you need 5 seconds of sleep. Why? The rate will be limited. Suppose if you run it 100 times, then the LLM call is being made here. The rate limit will be reached. By doing this, you will get the final answer of something like this. See. We will give you this. Let's run it again."
+        },
+        {
+            "start": 2039.95,
+            "end": 2065.71,
+            "text": "Look at this. Step 1 has started. Let it come. I will explain to you one by one what is the meaning of this output. Step 2 has started. Something has come. After that, step 3 will come. In step 3, I will tell you the final answer. Look. First of all, step 1 has started. In step 1, your original prompt was given. Look at its thought. First, I need to find the price of an iPhone 17 to determine how much it will cost. So, this is its thought. It is thinking. Is it thinking right?"
+        },
+        {
+            "start": 2065.71,
+            "end": 2088.16,
+            "text": "Yes, he is right. The first problem is right. Action. What did we say in action? According to that, which tool do you want to use? So he said, get product price. And what do you have to do in that? Product's name. We didn't tell him anything. How did he understand? According to him, he put his mind and understood that this is the name of the tool and the person who wants to buy the product wants to buy iPhone 17."
+        },
+        {
+            "start": 2088.16,
+            "end": 2107.1,
+            "text": "Very good. He passed this in the action. His observation means the answer of that function. How much will it be? 1000 rupees because we have written it in our tool. Here step 1 is over. He will go to the next prompt. And in the next prompt, this observation will go as an assistant in the message. Come to step 2."
+        },
+        {
+            "start": 2107.1,
+            "end": 2136.64,
+            "text": "Step 1 is done. Look at the thought of step 2. Now that I know the price of an iPhone 17 is 1000 rupees. How did he know? He got to know from the assistant we gave him. He got to know. He wrote it down somewhere. I need to calculate how much money will be left after buying it. Now what does he do? He solves the next problem. How much money will this man have left? He remembered that this man has 5000 rupees. So he said how much money will be left? It seems like a calculation. So we will use calculator. What will we pass in calculator?"
+        },
+        {
+            "start": 2136.64,
+            "end": 2143.42,
+            "text": "5,000 minus 1,000, which was the iPhone price last time, now its observation is 4,000. Okay."
+        },
+        {
+            "start": 2143.42,
+            "end": 2169.92,
+            "text": "Step 2 is over. There is no final answer yet. Look at his thought in step 3. I have calculated that 4000 rupees will be left after buying an iPhone 17. I already know the price is 1000 rupees. The task is now complete. Now he thinks that his task is complete which is actually done. What does he say to you? He gives you the final answer. What does he give you? The price of an iPhone 17 is 1000 rupees and you will be left 4000 rupees left."
+        },
+        {
+            "start": 2169.92,
+            "end": 2199.42,
+            "text": "Is this the perfect answer to your question? Is this the perfect answer to your question? Yes, brother, this is the perfect answer to this question. So when you ask something from ChatGPT, in which real-time tools are involved, then all this work is going on in the backend. ChatGPT generally doesn't print all this. If you call it Gemini or something, then it is printed. Generally, if you don't do show thinking, then all this doesn't work. And here,"
+        },
+        {
+            "start": 2199.42,
+            "end": 2228.75,
+            "text": "good models and bad models differ a little. Good models will think better, will focus more on the tool, will do more reasoning. Bad models will not be able to think much. So this is a very stark difference between good and bad models. So whenever you are asked something and such a react loop is introduced in it, then all this work is done inside. Now this is a very simple program. You can make it as complex as you want. It is up to you. At the end of this week 2, we have a project"
+        },
+        {
+            "start": 2228.75,
+            "end": 2252.98,
+            "text": "In which we are thinking that we will make a portfolio for you. We will make an AI assistant for you. You will tell him a lot of things. You will give him your resume as a tool. You will give him your background, education. You will tell him everything. And you will host him on your portfolio. So that when someone asks you on your portfolio. Tell me about this. What is the skill about this? So that he can give the answer accordingly. So we will make that for you. It will be very complex. But anyway."
+        },
+        {
+            "start": 2252.98,
+            "end": 2265.58,
+            "text": "This is a very simple example. Let's hope that you are understanding the concept of what to do. So, look at this. If possible, make it more complex. Do as you wish. And let's meet in the next lecture. Thank you very much for coming."
+        }
+    ]
+}

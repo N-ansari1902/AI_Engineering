@@ -1,0 +1,549 @@
+{
+    "audio_file": "019 - RAG Evaluation _ The Most Imp AI Interview Question(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2592.325,
+    "segments": [
+        {
+            "start": 0.37,
+            "end": 21.81,
+            "text": "Hello guys, what we are going to talk about today is very important from the perspective of the interview because you have read the rag in the interview but in the interview, you will not be asked about the rag, you will not be asked to make the rag. You are asked about the things inside the rag that what is the rag, what are the things in the rag, that is asked by digging. No one says that write the rag code. No, but"
+        },
+        {
+            "start": 21.97,
+            "end": 43.74,
+            "text": "Evaluation of rag is a very important topic and it is not as simple as it sounds. It is not as simple as it sounds. It is not as simple as it sounds. It is not as simple as it sounds."
+        },
+        {
+            "start": 43.74,
+            "end": 66.54,
+            "text": "Now see, we have made a video on how to make a rag. We have done a lot of things in the rag. We have done this and that. We have done quadrants. We have done everything. But your rag, is it working properly or not? Is your rag working properly or not? To find the answer to this question, evaluation is called. What is called evaluation?"
+        },
+        {
+            "start": 66.54,
+            "end": 93.39,
+            "text": "For example, when we solve DSA on Leetcode, you write a DSA program for any problem. How is that program checked? With a test case. Leetcode gives you a test case. If you pass the entire test case of Leetcode, then Leetcode says that the problem is submitted. If you don't pass the entire test case, then Leetcode says that no, incorrect answer or time limit exceeded."
+        },
+        {
+            "start": 93.39,
+            "end": 122.24,
+            "text": "What is that? It is an evaluation whether what you have made is correct or not. So in the same way, when you make a rag in a company or in a project, then how will you know whether your rag is working properly or not? What will you do in this? What is the work of a rag? The work of a rag is to answer the question you ask or the query you ask. Now who will tell whether this answer is correct or wrong? This will be known by evaluation. So now there are 2-3 types of things in this."
+        },
+        {
+            "start": 122.24,
+            "end": 151.95,
+            "text": "For example, what is your job? To write the answer to the question. So, suppose you are a student. You fail in the exam. You fail in the exam. So, the meaning of fail is that people start assuming that the child did not have the brain. This child did not have the brain. It is possible that the child did not have the brain. But, it is also possible that the teacher who taught him did not have the brain. This is also possible. These people do not think. A child failed in the exam. There is a possibility that the child did not have the brain. The child failed. Okay, very good."
+        },
+        {
+            "start": 151.95,
+            "end": 175.49,
+            "text": "But it is also possible that the child was very fast, but the teacher who taught him was dumb. The teacher got him to write the wrong notes. This is also possible. That is why it is not so simple that you will say that the answer is coming wrong and the answer is not coming right. Why is the answer coming wrong? Why did the child fail? By whose mistake did the child fail? This whole process is called evaluation. So see."
+        },
+        {
+            "start": 175.49,
+            "end": 185.82,
+            "text": "What does a rag do in simple? First of all, in a rag, you have a knowledge base. First of all, you have a knowledge base. That's a good thing. That knowledge base, we..."
+        },
+        {
+            "start": 185.82,
+            "end": 206.34,
+            "text": "we convert it into a vector which is called embedding. We say all these things again and again so that it sits deep in your mind. That's why in every lecture we tell you again and again what is a rag. We convert knowledge into a vector. What do we use? We use embedding. Where does this vector reach? This vector reaches some vector db, like it reaches a quadrant."
+        },
+        {
+            "start": 206.34,
+            "end": 224.83,
+            "text": "Now, whenever you ask a query, then that query is also converted into a vector. How? By embedding. The relevant chunks in this query vector and in this vector db, whose high match and cosine similarity is very high, what are those vectors made of?"
+        },
+        {
+            "start": 224.83,
+            "end": 245.92,
+            "text": "those vectors become your context. For example, if you ask a query, which vectors are similar to that query? Suppose these are three vectors, then that becomes your context. Where does this context go? It goes to your LLM. What does your LLM give you after reading this context? Final answer. So what is this? This is your basic rag. Now,"
+        },
+        {
+            "start": 245.92,
+            "end": 266.74,
+            "text": "Let's say someone knows that my answer is wrong. Someone reads your answer and knows that the answer is wrong. Let's say someone asks how many days of leave do you get in Akamai? Your answer is that you get 15 days of leave in Akamai. But the HR who is reading this knows that you get 12 days of leave in Akamai. 15 days is wrong."
+        },
+        {
+            "start": 266.8,
+            "end": 290.24,
+            "text": "Now this answer is wrong. Now we know that the answer is wrong. But in this whole system, who is at fault? There are many failure cases. First of all, it is possible that your knowledge is wrong. It is written in your knowledge that you get a leave of 15 days in a month. But this should not happen. The right things should be written in the knowledge. It is possible that the knowledge is wrong. So if the knowledge is wrong, obviously the answer is wrong."
+        },
+        {
+            "start": 290.24,
+            "end": 319.41,
+            "text": "The syllabus of the exam is wrong. You are reading the wrong book for the exam. No matter how well you read that book, you are going to fail in the exam. Because the exam was of physics. You are reading a book of math. Obviously, you will fail. So, one thing is that knowledge can be wrong. Knowledge can be wrong. Okay. What else can happen? The second thing can happen is that your vector, your knowledge is becoming a vector and your similarity is coming out of the vector. Your similarity is coming out of the vector. Is there any issue in that?"
+        },
+        {
+            "start": 319.41,
+            "end": 347.79,
+            "text": "Now what will happen because of this is that your context will be wrong. For example, your question was that how many days of vacation do you get in Akamai? Your context is that you get a salary of 50,000 every month in Akamai. What kind of context is this? This is not a context. Context is a leave. The question is about leave and the context is about salary. So it is possible that this context is wrong. So this can be the second point of failure."
+        },
+        {
+            "start": 347.79,
+            "end": 373.82,
+            "text": "Third, if everything is correct, LLM is getting the correct context, then it is possible that it is LLM's mistake to read and understand the context. If it is LLM's mistake, then the third failure mode is here. How many failure modes? There will be three failure modes. First of all, your knowledge is completely wrong. Your knowledge is useless. The book is upside down. The book is wrong. Okay. After that, your context is coming out of the query."
+        },
+        {
+            "start": 373.82,
+            "end": 388.19,
+            "text": "That can be wrong. If the context is wrong, then what will LLM do? If we, as a teacher, teach you something wrong and if you read it properly, then what will be the benefit? You will fail in the interview. Right? We taught you wrong. We told you that rag doesn't exist. Rag is something else."
+        },
+        {
+            "start": 388.19,
+            "end": 416.42,
+            "text": "Even if you read it, no matter how well you read it, think about it. LLM is a kid who is giving an exam, who is writing the actual answer in the exam paper. What is the context? The context is that the notes that your teacher has given you to read, that you should read this PDF, this will be the question. And what is the knowledge base? That whole subject. Being wrong in knowledge base means that the whole subject is round. So whether the teacher is good, the kid is good, the subject is wrong. Brother, the teacher is very good at maths, the kid is very good at reading, he got an exam for social studies, he failed, okay?"
+        },
+        {
+            "start": 416.42,
+            "end": 440.75,
+            "text": "So, there are three points of failure. So, how will these three points of failure be known? Is it wrong or right? And if it is wrong, then whose fault is it? Whose fault is it among these three? Evaluation of this whole process. So, you are seeing that it is a little complex process. It is not that simple. When you do lead code, it is simple. Test case pass or fail. But it is not that simple here. If the answer is correct, then it is a very good thing. If the answer is wrong,"
+        },
+        {
+            "start": 440.75,
+            "end": 466.93,
+            "text": "Who is at fault? Who will be improved? It is also possible that your context is broken and you are focusing on strengthening your LLM. No, do one thing, buy a paid model of LLM, make it better. No, nothing will happen to LLM. LLM is answering by reading the context. If the context is useless, then no matter how good the LLM is, it will not be able to do anything. If your teacher is useless, then no matter how fast you are, you are going to fail in the exam. Does everyone understand or not?"
+        },
+        {
+            "start": 467.06,
+            "end": 486.46,
+            "text": "Now for this, we will see its evaluation process. It is a very interesting process. First of all, we make our own rag. First of all, any person makes his own rag. To make a rag, everything works. It vectors knowledge, it goes to vector, it goes to vector db, it writes its entire function, it does everything. Okay, very good. Now,"
+        },
+        {
+            "start": 486.46,
+            "end": 515.41,
+            "text": "For evaluation, we make a golden data set. What do we do? Golden data set. Golden data set. You can understand golden data set like test cases in leetcode. What is written in test cases? For this input, this output should come. What? For this input, this output should come. This is what happens in leetcode test. Suppose there is an array. For this array, the answer should be 4. This is the test case. For input, output."
+        },
+        {
+            "start": 515.41,
+            "end": 537.6,
+            "text": "This is also the golden data set. What is the golden data set? You write two things in it. You write in it. First, you write a question. You make this question from your side. You read the knowledge base. You think that we select these five questions. So one is the question. What question should be asked? And its ground truth. Its ground truth. Means."
+        },
+        {
+            "start": 537.6,
+            "end": 555.73,
+            "text": "As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question? As a human, what should be the answer for that question?"
+        },
+        {
+            "start": 555.73,
+            "end": 583.06,
+            "text": "But the main thing is, what is the ground truth for this question? If someone is asking how much is the paid leave, then the answer should be that there is a 12-day paid leave in Akamai. This is the answer. This is the truth. This is the truth. Ground truth should be this. How many days of paid leave is there in Akamai? The answer should be 12 days. What is this called?"
+        },
+        {
+            "start": 583.06,
+            "end": 608.46,
+            "text": "Golden data set is called. First of all, this is made. How many questions can be in this? According to your merging. 5 questions, 10 questions, 15 questions, 20 questions. Like we made our YouTube video. In that, it seems that there were 30 questions in total. Now according to you. Now if your knowledge base is very big. Then you will have to make more questions. If your knowledge base is of 5 lines. Then you can make one question. Then it is also in your lead code. How many test cases?"
+        },
+        {
+            "start": 608.46,
+            "end": 631.5,
+            "text": "For easy programs, there are less test cases, 20 test cases. For big dynamic programming, there are 142 test cases, 200 test cases. So, it happens that how much we should cover, we should cover all the cases. That is according to you. Okay. Now, once the golden data set is made, then its work is not that it does as the lead code does. In the lead code, the output comes for the input or not? Not now, we don't have to do this now. That this is the answer for this question or not? No."
+        },
+        {
+            "start": 631.5,
+            "end": 654.69,
+            "text": "Now we will start layer by layer checking. The first checking is of context. Context checking means that context is being retrieved for your query. Suppose you write a query and for that quadrant gives you the top 3 vectors."
+        },
+        {
+            "start": 654.69,
+            "end": 683.23,
+            "text": "for the query you write, the quadrant gives you the top three vectors. This is the context. So the first check is done on the context that according to my question, is the correct context coming or not? So the first thing that is checked in this is called precision. What is precision? Okay, what does precision mean? Precision means accuracy. Precision means accuracy. Okay, then what does it mean? Now assume,"
+        },
+        {
+            "start": 683.23,
+            "end": 711.98,
+            "text": "Your query was like a paid leave. From your quadrant, a total of 3 vectors or 3 lines of information came. What was your first information? That you get 12 days of paid leave. Okay. What was the second line of information? That you can get additional 3 days in some cases. And the third line of information was that you get a salary of Rs 50,000 every month."
+        },
+        {
+            "start": 711.98,
+            "end": 741.9,
+            "text": "Let's say your question was how many paid leaves do you get? This was your question. For this, the quadrant gave you 3 lines by taking out the vector that these 3 match well. What was the first one? 12 days of paid leave. Good. Second, you can get additional 3 days. Very good. And what did the third line give? You get Rs. 50,000 salary. Now, what is precision? How many total did you get? How many total vectors did you get from the quadrant?"
+        },
+        {
+            "start": 741.9,
+            "end": 769.98,
+            "text": "3. How many total vectors did you get? 3. Okay. Out of that, how many are relevant? How many are relevant to your question? 2. Why? This one is relevant. You get 12 days of paid leave. This one is also somewhat relevant. You get an additional 3 days. Okay. But, why did we get this 50,000 salary line? We didn't ask for this. We wanted to ask for paid leaves. We didn't ask for 50,000 salary or 35,000 salary. So,"
+        },
+        {
+            "start": 769.98,
+            "end": 795.02,
+            "text": "How relevant are you from these 3 lines? 2. How relevant are you? 2. How much will be your precision? Your precision will be 66% precision. Why? Because how many context lines did you get in total? 3 context lines. How relevant were you from that question? Only 2. How much was the precision? 2 by 3. 66% precision. So precision means"
+        },
+        {
+            "start": 795.12,
+            "end": 824.35,
+            "text": "that how much is the total and how much is the relevant out of that. That's it. It's simple math. How much is the relevant? How much is the total? Did you understand the precision? Accuracy. What is the accuracy of your quadrant db? It is 66% accuracy. Okay. Now once the precision is out, what is the second one? Recall. What is the second one? Recall. Recall is just the opposite. Recall and precision are very small but there is a minute difference. What does precision say? How much is the relevant out of the amount of context?"
+        },
+        {
+            "start": 824.35,
+            "end": 851.09,
+            "text": "Assume that you had 2 lines in your knowledge. 12 days of paid leave and 3 additional days of leave. These are both relevant. And your question was how many total leaves."
+        },
+        {
+            "start": 851.12,
+            "end": 877.7,
+            "text": "How many total leaves? Don't add it. Make it 3 sick days. 3 days of sick leave. 3 days of sick leave. 3 sick leave. Okay. Means, what was written in your knowledge base that a person gets normal leave for 12 days and sick leave for 3 days. So, how much total leave did you get? Total leave was 15 days. Okay. Your question was also the same. How many total leaves does an employee get? Now, tell me one thing. For this question,"
+        },
+        {
+            "start": 877.7,
+            "end": 898.61,
+            "text": "How many lines are relevant? How many actual lines are relevant? Two lines. There are two actual relevant lines. Both are relevant. But by mistake, the context generated by you, only one line came in it. The context you had, only one line came in it, that 12 days of leave. 12 days of leave. The quadrant D that was given to you,"
+        },
+        {
+            "start": 898.61,
+            "end": 925.73,
+            "text": "only one line was given that 12 days of leave. If QuadrantDB wanted, it could have given both. But due to some error, due to some reason, QuadrantDB gave you only one line of context. This line of sick leave, QuadrantDB did not give you when you asked for context from it. Now in this case, the precision is 100%. What is precision? How much is the total? This is what precision means. How much is the total? And how much was relevant in it?"
+        },
+        {
+            "start": 925.73,
+            "end": 955.36,
+            "text": "So how many lines did QuadrantDB give you? One line. And how relevant was it? Is this 12 days of leave relevant to your query? Absolutely relevant. So one by one, your precision is 100%. But your answer won't be correct. What was your answer? 15 days total. You wanted the context of sick leave. But you didn't get it. So the precision is 100%. Does this mean that there is no mistake in the context? There is a mistake in the context. QuadrantDB is not giving you all the relevant lines. Now,"
+        },
+        {
+            "start": 955.36,
+            "end": 982.32,
+            "text": "Recall measures this. What does recall say? How many relevant lines are there for me in actual? I had two lines in actual. How much did the quadrant give you? How much was retrieved? One was retrieved. What was your recall? 50%. 50% recall. Recall means remember. Recall means remember. People say, I can't recall that answer. It means we are not remembering it."
+        },
+        {
+            "start": 982.32,
+            "end": 1002.22,
+            "text": "So if your recall is 50%, it means that you have all the information in your knowledge base. But due to some mistake, the quadrant is not fully retrieving. The quadrant should have retrieved both the answers. Only then will LLM tell you the final answer that 12 plus 3 is 15."
+        },
+        {
+            "start": 1002.22,
+            "end": 1026.78,
+            "text": "If you are only retrieving one, then LLM will obviously tell you that you will get 12 days leave. But this is not true. You will get 12 plus 3 sick days. 15 days leave. And that was also your question. That how many total leaves do you get? You did not ask that how many normal leaves do you get and how many sick days do you get? You asked total how many? Total 15 days. So whose fault is this? It is the fault of quadrant. Quadrant should have given you both the lines. So that is why two things are used for context."
+        },
+        {
+            "start": 1026.78,
+            "end": 1047.25,
+            "text": "Precision and recall. So, in some cases, you may have 100% precision, like in this case, but your recall is 50%. What does this mean? Whose fault is it? It is the fault of the quadrant, brother. It can also happen that you have 50% precision and 100% recall. What can be its example?"
+        },
+        {
+            "start": 1047.25,
+            "end": 1071.54,
+            "text": "Assume that there is only one actual relevant line and that is your quadrant. But your quadrant gave you an additional non-useful line. Your quadrant gave you two lines that take 12 days of leave and one line that you get a salary of ₹50,000. Assume that this is the only line that was relevant. How much will your recall be? Total how many lines were actually relevant? One."
+        },
+        {
+            "start": 1071.54,
+            "end": 1101.01,
+            "text": "And how many relevant lines came from the quadrant? One relevant line. So 1 by 1 means recall is 100%. But what is precision? How much did the quadrant send in total? Two lines. How many were relevant from that? Only one was relevant. This 50,000 one was not needed. How much was the precision? 50%. So precision 50%, recall 100%. So you can see that both measure two things. Precision measures how many relevant lines came from the total. This is precision. How much accuracy? What is recall?"
+        },
+        {
+            "start": 1101.01,
+            "end": 1123.36,
+            "text": "All the actual relevant lines, have they all come or not? Or has someone left the quadrant out of it? Is he remembering the quadrant or not? So recall. So you got to know from two methods. Precision and recall. You must have heard that the precision of this model is this much and the recall of this model is this much. It means this in simple language. So for whom are these two checks used? Your context retrieval. What is the R of R? Retrieval."
+        },
+        {
+            "start": 1123.36,
+            "end": 1152.48,
+            "text": "whether your retrieval is working properly or not. If your precision is low, or your recall is low, or your both are low, it means that your retrieval, which you are asking from QuadrantDB to give us the top results, is not working properly. You go and see it. Go and debug it. If your precision is also high, recall is also high, and still the answer is wrong, then it is possible that the problem is in LLM. That is the next stage. Come, let's go to it quickly."
+        },
+        {
+            "start": 1152.48,
+            "end": 1182.94,
+            "text": "I will explain it to you. Now the next stage is that if your context is correct, your precision is good, your recall is good, then also the answer is wrong. Then who can have a problem? Your LLM can have a problem. How do you recognize the problem of LLM? There are three types of tests in this. The first is faithfulness. I will explain everything, I will tell you. The first is faithfulness. The second is relevancy. What? Relevancy. And the third is correctness. What is correctness?"
+        },
+        {
+            "start": 1182.94,
+            "end": 1211.7,
+            "text": "It is simple to understand relevancy, but there is a minute difference in precision and recall as to what they were measuring. In the same way, faithfulness and correctness measure different things. It will sound the same to you, but faithfulness and correctness measure different things. What is faithfulness? Assume your LLM got some context of one line. You got LLM in some context that employees get"
+        },
+        {
+            "start": 1211.7,
+            "end": 1222.75,
+            "text": "12 days of paid leave. Employees get 12 days of paid leave. What is this? This is your context which has come from QuadrantDB. LLM theoretically has to read this context and give the answer."
+        },
+        {
+            "start": 1222.75,
+            "end": 1252.08,
+            "text": "LLM doesn't have to answer by itself. If it had to answer by itself, then why would we make a rag? A rag is always made when you need customized knowledge in your knowledge base. If you want a general answer which is on the internet, then you can ask ChatGPT, why would you make your own rag? So, the whole purpose of a rag is that you need customized knowledge. We want the answer of Akamai's HR policy. We don't want a general answer of what happens in a general company. No, we are Akamai's HR. We want the answer according to Akamai's policy."
+        },
+        {
+            "start": 1252.08,
+            "end": 1276.96,
+            "text": "the knowledge that we have given you. Don't give us a general answer that what happens in Google. What happens in Google, we don't have any benefit from this. So what is faithfulness? Suppose you got this context that 12 days of paid leave is there. What was your question? It was simple. How many days of leave do you get? Suppose your LLM tells you in the answer that 10 days of paid leave is there. What do you get? 10 days of paid leave is there. Now is this answer correct?"
+        },
+        {
+            "start": 1276.96,
+            "end": 1303.92,
+            "text": "No, it's not true. HR knows that you don't get it for 10 days, you get it for 12 days. It's written in the knowledge. What is this issue? Your LLM is not faithful. Your LLM was taught a context that you get 12 days of paid leave. HR knows that this context is correct. This is the answer. This should have been the answer. But what did your LLM do? He went mad in the middle and said that you get 10 days of paid leave. What does this show? That your LLM is hallucinating. Your LLM is hallucinating."
+        },
+        {
+            "start": 1303.92,
+            "end": 1315.84,
+            "text": "He is not answering by reading the context. Whose fault is this? This is your LLM's fault that your LLM is not faithful in the context. He is not answering according to the context."
+        },
+        {
+            "start": 1315.84,
+            "end": 1341.1,
+            "text": "Now teacher taught you anything, any concept that Newton has three laws. You wrote in the exam that Newton has four laws. Whose fault is it? It is your fault. Why are you not studying that Newton has three laws? From where is the fourth law? Thinking from your mind, you are writing the fourth law. It means you are not faithful. It means you do not give the answer that is taught to you. You are a little unfaithful. You are giving the answer by hallucinating. So what is this? Faithful."
+        },
+        {
+            "start": 1341.17,
+            "end": 1370.54,
+            "text": "LLM is not giving the answer according to its context. The information in its context is not giving the right answer according to it. This is called faithfulness. Be faithful to your context. Say whatever is taught to you. Now, what is the second one? Correctness. What is correctness? Assume your same example. Your context tells you that you get 12 days of paid leave."
+        },
+        {
+            "start": 1370.54,
+            "end": 1394.16,
+            "text": "And your LLM's answer is 12 days. Whose answer is it? How many days of leave do you get? 12 days. Now look here. Is your LLM faithful to the context? Absolutely faithful. And according to your context, is your LLM giving the right answer? Absolutely giving the right answer. So what is this? Your LLM is correct. But, but, maybe,"
+        },
+        {
+            "start": 1394.16,
+            "end": 1419.36,
+            "text": "You made a mistake in the context retrieval. You made a mistake in the context that the employee gets a 10-day paid leave. And your LLM read the context and told you that you get a 10-day paid leave. But HR knows the final correct answer. Assume that the ground truth that HR knows that this happens in my company. The answer is 12 days. The answer is 12 days. But..."
+        },
+        {
+            "start": 1419.36,
+            "end": 1442.35,
+            "text": "Now see what happened. Your LLM got a wrong context. Your LLM got a wrong context. After reading that wrong context, your LLM is giving you the wrong answer that you get 10 days. In this case, see, is this answer correct for the ground truth? No. This is a not correct or incorrect answer. But,"
+        },
+        {
+            "start": 1442.35,
+            "end": 1469.63,
+            "text": "Is your LLM faithful to your context? Yes, it is. The one who explained the context to him, he gave you the LLM answer. Suppose your teacher taught you that Newton has 4 laws. You wrote in the paper that Newton has 4 laws. Is this answer correct? No, this answer is not correct. But are you as a student faithful to your teacher? Yes, we are absolutely faithful. This is the distinction between faithfulness and correctness."
+        },
+        {
+            "start": 1469.63,
+            "end": 1499.23,
+            "text": "What does correctness say? Does your final answer match the ground truth or not? Correctness means your copy is being checked. Everyone knows that Newton has three laws. You have written in your copy that Newton has four laws. You are obviously incorrect. You will not get the number. But what does faithfulness say? The context that has been taught to you, are you faithful to that? This is faithfulness. So it may happen that an LLM,"
+        },
+        {
+            "start": 1499.23,
+            "end": 1529.31,
+            "text": "faithful ho ek LLM faithful ho but incorrect ho jaye incorrect ho jaye kab jab context wrong hai aisa bhi ho sakta hai ek LLM unfaithful ho unfaithful ho lekin uska answer correct ho matlab ki aapko padhaya gaya aapka teacher aapko bataya ki Newton ka 4 law hota hai lekin aap apne se sochke apni buddhi ka use karke exam me lik diye ki Newton ka 3 law hi hota hai kya 3 law correct hai?"
+        },
+        {
+            "start": 1529.31,
+            "end": 1554.98,
+            "text": "is absolutely correct. But according to you, is it faithful to write three laws? No. Because what were you taught? You were taught four laws. You had to write four laws. So, you are seeing what the distinction is. If your LLM is unfaithful, if your LLM is unfaithful but its answer is correct, it means that your LLM is hallucinating. Your LLM is hallucinating. It is not answering by reading the context. It is also using its brain. Stop it."
+        },
+        {
+            "start": 1554.98,
+            "end": 1570.38,
+            "text": "If your LLM is very good and faithful, but the answer is incorrect, then where is the problem? Then there is a problem in the context itself, there is a problem in what is being taught. LLM is doing the right thing, it is giving the right answer to the context that is being taught. But if the answer is wrong, then"
+        },
+        {
+            "start": 1570.38,
+            "end": 1587.5,
+            "text": "So who has a problem? If you have a problem with the context, give it the correct context. It may be that there is a problem in your knowledge base. It may be that there is a problem in your knowledge base. It may be that your knowledge base has been misprinted and thus written. LLM is reading it and giving the answer. Do you understand what it means to be faithful and correct?"
+        },
+        {
+            "start": 1587.5,
+            "end": 1612.83,
+            "text": "We are giving so much emphasis on this because it will definitely be asked. If someone asks you what it is, then it will be asked very deeply. Tell me, what is the difference between faithful and correct and for what both are used? By looking at both, what do you understand that where is the mistake in my rag? So being faithful means that the answer should come according to the context. It is possible that the context is wrong. Correct means that the answer should be correct no matter what. Okay?"
+        },
+        {
+            "start": 1612.83,
+            "end": 1642.27,
+            "text": "Relevancy. The third one is relevancy. This is very simple. What does relevancy mean? Suppose you ask when will I get promoted? When does promotion happen? The correct answer was that promotion happens in November. Yeah, that was the correct answer. When does promotion happen? This was your question. Good. Your LLM didn't tell you this. Your LLM didn't tell you this. He went mad. Your LLM gave you the definition of promotion. Promotion refers to something something. Your LLM"
+        },
+        {
+            "start": 1642.27,
+            "end": 1672.0,
+            "text": "The dictionary gave the definition of promotion. Okay. Was this your question? Were you asking the definition of promotion? No. Were we interested in knowing what promotion is? We know what promotion is. What did we want to know from you? When is promotion done? When is promotion done? When is promotion done in Akamai? In November. What is your LLM telling you? That promotion refers to something, something, something. This answer may be correct according to the definition. But do you care? Do you care for this answer? No."
+        },
+        {
+            "start": 1672.0,
+            "end": 1695.25,
+            "text": "Is this answer relevant to your question? No, this is irrelevant to my question. We are asking when is the promotion? You are telling us what is the promotion? Whose fault is this? LLM's fault. LLM is either not understanding the question or LLM is not understanding the context. One of the two can happen. Either he is not knowing the meaning of question or context."
+        },
+        {
+            "start": 1695.25,
+            "end": 1722.85,
+            "text": "Only then it will give a relevant answer. So what are the three ways of LLM? To judge whether LLM is working or not. Faithfulness. Give an answer according to the context. Even if the context is wrong. Correctness. Give the right answer. On the ground truth. And give a relevant answer. Give the answer to what is being asked. So these are the three ways. So how many ways are there in total? Five ways. If we give you a summary. So how many ways are there in total? Five ways. First. Precision. First. Precision. Precision means."
+        },
+        {
+            "start": 1722.85,
+            "end": 1744.4,
+            "text": "How much context did you have in total? And how much context was relevant from that? If your precision is low, what does this mean? That total context was 10. And how much context was relevant from that? Assume 2. How much was your precision? 20%. What will you do for this? You may reduce the top k. For example,"
+        },
+        {
+            "start": 1744.4,
+            "end": 1767.9,
+            "text": "you are asking him how much is paid leave and you are asking him to give us top 10 results so if he will give top 10 results then it is obvious, if in your context it is written about 2 line leave then he will give the remaining 8 lines which have very less similarity score so there is a way to reduce your top 10 or put a threshold that give us the same vector"
+        },
+        {
+            "start": 1767.9,
+            "end": 1790.99,
+            "text": "whose similarity score is greater than 0.5. There can be two things. If it is written in your knowledge that only two lines are written about leave and the rest about different things. You are asking him to give us the top ten lines. Obviously, he will give two lines about leave and the rest eight lines about salary. So, your precision is at 20%. There are two ways of this."
+        },
+        {
+            "start": 1790.99,
+            "end": 1817.34,
+            "text": "reduce the top k or add a threshold. The vector that is more than 0.4, give that. No matter what the top k says. So, this is done. What happened next? Recall. What does recall mean? The total relevant context, is it all coming or not? Assume that total two lines were relevant. Your quadrant gave you one line. How much recall did you get? 50%. How will you increase this? Increase your top k a little bit."
+        },
+        {
+            "start": 1817.34,
+            "end": 1840.7,
+            "text": "now suppose your top k is 1 and you are asking for the first line suppose it has 2 lines and you say top k is 1 then obviously it will give you 1 line just do the opposite just increase the top k a little increase the top k to 3 or reduce your threshold a little now you are asking for the same answer whose similarity is greater than 0.9"
+        },
+        {
+            "start": 1840.7,
+            "end": 1868.08,
+            "text": "It is possible that a relevant context may be left out from this. So there are two ways. Increase the top K a little or reduce the threshold a little. See, it is completely upside down. If the precision is less, then what to do? Reduce the top K and reduce the threshold a little. What is in this? Increase the top K and reduce the threshold. These are the two things. After that, if your LLM is not faithful, if your LLM is not faithful, focus on your system prompt. Focus on your system prompt."
+        },
+        {
+            "start": 1868.08,
+            "end": 1885.17,
+            "text": "tell him that do not hallucinate. Faithful means that he is not reading the context and giving the answer. He is giving the answer according to himself. So what does this mean? He is hallucinating. In your system prompt, tell him do not hallucinate. If your answer is not correct, if your answer is not correct, it means"
+        },
+        {
+            "start": 1885.17,
+            "end": 1906.94,
+            "text": "You are getting the answer according to the context, but the context is wrong. So work on your context, work on your context, check your knowledge base. It is possible that the knowledge base is at fault, the source is at fault. Focus on improving your precision and recall. Okay. If your answer is not relevant, if your answer is not relevant, your system prompt"
+        },
+        {
+            "start": 1906.94,
+            "end": 1932.88,
+            "text": "Do you understand the question? Answer to the point, brother. Answer to the point. We are not asking you useless things and we are not interested in knowing. You are just giving useless answers. So, look at this. There are five methods and all five work separately. And according to all five, you can take different measures to fix your rag. Did you understand? This was the total. What do you call this whole process? Rag."
+        },
+        {
+            "start": 1932.88,
+            "end": 1954.27,
+            "text": "evaluation, RAC evaluation. Now, if you are asked any question in RAC evaluation, you have the answer and the answer is very deep and very good. So, did you understand or not? This was a very important topic and it is very important to learn. Now, let's see the code. There is a code of 1000 lines, so some people will be shocked to see how much is written."
+        },
+        {
+            "start": 1954.27,
+            "end": 1981.82,
+            "text": "Let's get out of the thought process. See, in today's date, we are telling you again and again that writing code is the last and easiest work. Actually, the code that has to be written, in this ajar line, we have not written a single line with us. Everything is written in cloud. But what to write and whether it is running properly or not, that is the real skill. So never pay attention to it that hey, then let's write a line of 1000 with AI and we say no, we don't have to do that. We don't know the syntax. Let me explain to you one by one that see what is happening."
+        },
+        {
+            "start": 1981.82,
+            "end": 2001.2,
+            "text": "First of all, if a system is created, then what is created? Knowledge json. See this is my knowledge json. What is there in it? Category. Remember, we have studied in quadrant. There is a category of knowledge. And there is a text. You get this and that. And plant leaves are like this and like that. So and so. See it like this. Text is written in knowledge json. Now what happens in evaluation?"
+        },
+        {
+            "start": 2001.3,
+            "end": 2025.42,
+            "text": "Now we will add an evaluation. Now the first step is to create a golden dataset."
+        },
+        {
+            "start": 2025.55,
+            "end": 2035.02,
+            "text": "golden dataset looks like this first question how many vacations? this is your test case"
+        },
+        {
+            "start": 2035.02,
+            "end": 2064.34,
+            "text": "If your question is, how many vacation days do I get? What is its ground truth? What is its real answer? Forget what is the context and what did the AI think? According to you, you have to think about this golden data set. What is the correct answer? The correct answer is, employees in India receive 24 days of paid leave per year. Where did this ground truth come from? It came from knowledge.json. It must be written somewhere here. See this. 24 days of paid leave per year. So it is written here. This is your ground truth. It has come from your knowledge. And"
+        },
+        {
+            "start": 2064.5,
+            "end": 2089.54,
+            "text": "Expected information. In expected, you write what should be there. In expected information, it should be that employees receive 24 days of paid leave per year. So when the ground truth was already there, then why did you need to write expected information? For relevancy. It is possible that your LLM will tell you that 24 days of paid leave. And after that, write the history of Akamai. That Akamai was found 20 years ago and this and that. He was being asked that."
+        },
+        {
+            "start": 2089.54,
+            "end": 2115.73,
+            "text": "So what is this for? For relevancy. We expect these things in the information that you are giving. We are not asking you the name of Akamai's CEO or wife. So don't tell us that. This is for relevancy. Now what do we do? This is a test case in the golden data set. We run every test case on our real rag. Every test case means we send every question to our real rag and see its answer."
+        },
+        {
+            "start": 2115.73,
+            "end": 2135.12,
+            "text": "We don't just look at the answer. For that, what is the context of the quadrant and its answer. After that, we do the evaluation. How do we do the evaluation? With these 5 parameters. How much is the precision of the response? How much is the recall? How much is the faithfulness? How much is the relevancy? And what do we call it? How much is the correctness? So see."
+        },
+        {
+            "start": 2135.12,
+            "end": 2159.28,
+            "text": "First of all, it is called precision. Precision means whatever chunk or line came in your context, how relevant was it from that? So what do we use for precision? We use LLM. See what is precision? Precision is retrieved documents. Suppose you ask a question, how much leave do we get? For that, those three documents, that means for that three lines, QuadrantDB sent to you. From that,"
+        },
+        {
+            "start": 2159.28,
+            "end": 2166.4,
+            "text": "How relevant was it? So we used LLM in this too. We told it that you are evaluating the retrieval quality of a rack system. And"
+        },
+        {
+            "start": 2166.4,
+            "end": 2194.54,
+            "text": "You tell me, is this chunk relevant to answering the question? So suppose the question was, how much money do you get in the gym membership? And your quadrant is sending you that you get a salary of Rs. 50,000. It is a little bit relevant, not much relevant. The question was, how much money do you get for the gym membership? Your quadrant is sending you that you get a paid leave of 24 days. This is not relevant at all. So LLM will read both the statements and will tell you whether it is relevant or not. So what will you get to know from this? The total amount that came,"
+        },
+        {
+            "start": 2194.54,
+            "end": 2213.49,
+            "text": "So what will we do from the total? Relevant chunks by length of retrieved blocks. How much did the total quadrant send? Sent an answer of 3 lines. How many lines were relevant from that? 2 lines were relevant. How much did it get? 2 by 3 is 66%. So what do we call this? We call it precision. Now recall. Recall means?"
+        },
+        {
+            "start": 2213.52,
+            "end": 2243.17,
+            "text": "for example if you are asking how much is a leaf for a leaf there were two lines of information written in your knowledge so for a leaf there is a line of information written and for a plant there is a line of information written and so on and so forth so it is not like there were two lines of information written in your knowledge and your quadrant sent you only one line so what will be reduced by that? recall will be reduced so by doing this what does it say? recall will tell you your answer faithfulness"
+        },
+        {
+            "start": 2243.17,
+            "end": 2264.62,
+            "text": "Whatever the context was, did your LLM read the context or did it come from your mind? Meaning, the information that was written in the context and the answer that you got, does it match? Is it not that the answer in the context was 15 days leave and the answer in the answer was 24 days leave? If this is the case, then where is this answer coming from? Is there hallucination in LLM?"
+        },
+        {
+            "start": 2264.62,
+            "end": 2284.34,
+            "text": "After that, Relevancy. Relevancy means whether the answer is correct according to the question or not. Does it match the expected information in your golden dataset or is it telling something else that we didn't ask? What do we call it? Relevancy. After that, Answer Correctness."
+        },
+        {
+            "start": 2284.34,
+            "end": 2308.69,
+            "text": "Does the final answer match exactly with the GND truth of the GND dataset? If it is written in GND truth that you get ₹3000 for GIMP and in your answer it is written that you get ₹2500, then it is not matching. Your answer is not correct. Look at your LLM and work on it. So these are the five things. And when you run it, then see how it will run."
+        },
+        {
+            "start": 2308.69,
+            "end": 2334.94,
+            "text": "When you run it, it will send all the questions of the golden data set to your RAG. And for every question, it will take out these 5 things and submit the report that the precision was good, the recall was good, the faithfulness was good, the correctness was good. You can take your decision according to this. Let me show you a question after reading it. The first question was how many vacation days do I get? For this,"
+        },
+        {
+            "start": 2334.94,
+            "end": 2364.27,
+            "text": "They retrieved 3 lines. First, they retrieved that they get a 24-day leave. It's a good line. It's a relevant line. Second, they said that promotion cycles happen twice. What is this? They didn't ask for promotion. This is an irrelevant chunk. Third, Akamai follows a hybrid work model. They didn't ask how many work days and how many office days are there. No, no, no. How much was the precision? 0.33. Because the 3 lines that were retrieved, which line is relevant? Relevant is only this line. The other two were irrelevant lines."
+        },
+        {
+            "start": 2364.27,
+            "end": 2371.5,
+            "text": "How much is the decision? 1 by 3, 33% which is very very low. What should you do? You should reduce the top K a little bit."
+        },
+        {
+            "start": 2371.5,
+            "end": 2400.29,
+            "text": "increase the threshold of the score see the relevant score is 0.49 so if we increase the threshold to 0.4 whatever the score is 0.4 or more then only retrieve it then both these retrieving will stop how much precision will you lose? 100% but you don't have to take decision now you have to read the rest recall recall says 100% so see recall means did you have any other line related to leaves in your knowledge base? see what is related to leaves in knowledge base"
+        },
+        {
+            "start": 2400.29,
+            "end": 2426.06,
+            "text": "There was a line in the knowledge base, 24 days. This came. Planned leave should be applied only through workday. We didn't ask this. We asked how many days of leave is available. This is irrelevant. Hybrid work model is irrelevant. Rs. 2000 per month is irrelevant. Rs. 3000 per month is irrelevant. Promotion is irrelevant. Learning development benefit is irrelevant. All employees month complete mandatory security is irrelevant. That means in my knowledge, how many lines were relevant to the question? Only one line. And did your Quadrant DB return that one line?"
+        },
+        {
+            "start": 2426.06,
+            "end": 2454.56,
+            "text": "So how much will your recall be? 1 by 100 percent. How relevant was the total and how much did you get from it? 1 by 100 percent. So there is no problem in recall. Faithfulness. The answer you got, did you read your context? So see what was your answer? Your answer must be written somewhere below. Where did you write the answer? Did you not answer? Answer. Yes, there is a generated answer. See. What was your answer? You received 24 days of paid vacation leave. In addition, you also get public..."
+        },
+        {
+            "start": 2454.56,
+            "end": 2477.36,
+            "text": "12 public holidays? From where did he ask this? 12 public holidays. Look at this. This is a hallucination. 12 public holidays is not written anywhere. We don't think 12 public holidays is written anywhere. Okay, it's written. Emporize also received 12 public holidays. Okay. The answer is a perfect answer. And the answer is given by reading your context. So, faithfulness is 100%."
+        },
+        {
+            "start": 2477.36,
+            "end": 2503.57,
+            "text": "Relevancy. According to your question, is this a relevant answer? Yes, it is a relevant answer. Does it tell you which holidays are available in Ganesh Chaturthi, Eid and Muharram? No, it doesn't. It is a relevant answer. Correctness. Does it match your ground truth? Does it match your ground truth? Yes, it matches your ground truth. So, everything is correct. What is wrong? Your precision is wrong. What is your precision? 33%. And it tells you that retrieval is returning."
+        },
+        {
+            "start": 2503.57,
+            "end": 2530.51,
+            "text": "irrelevant chunks, the chunks that were not needed, he is returning them to you. This is how evaluation works and this is how people make decisions. In this way, what decisions will you make? What to change? Increase it, decrease it, increase it, decrease it. And you will keep doing this until your system becomes stable according to you. It is not necessary that everything happens 100%. There is no such perfect system. That 100% in precision and 100% in recoil, everything is not like that. But it should come in a stable state."
+        },
+        {
+            "start": 2530.51,
+            "end": 2542.64,
+            "text": "in a satisfactory state. What is this work called? Evaluating a rag. How to evaluate a rag?"
+        },
+        {
+            "start": 2542.64,
+            "end": 2566.48,
+            "text": "So when you are asked in an interview, from where will you start? From the golden data set to the Pacho method, slowly slowly slowly you will have to talk about everything, you will have to explain everything and what action is taken after everything, you will have to explain that too. So let's hope that now there is no doubt in your mind that what is a rag evaluation. Now if someone asks you in your sleep what is an evaluation, then you will be able to tell. Do you understand?"
+        },
+        {
+            "start": 2566.48,
+            "end": 2592.33,
+            "text": "Let's do this. We don't remember the code. Nobody remembers the syntax. The code will be written by Claude only. When you go to the company, the code will be written by Claude only. What do you want to write? Is Claude writing from his mind? No. You are telling what to write. You are making the decision. That is software engineering. Writing code is not software engineering. If you want to write code, keep writing it. Do all this. See you in the next lecture. Thank you so much for watching."
+        }
+    ]
+}

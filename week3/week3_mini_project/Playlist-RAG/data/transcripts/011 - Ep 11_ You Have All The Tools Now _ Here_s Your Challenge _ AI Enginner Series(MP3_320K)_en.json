@@ -1,0 +1,134 @@
+{
+    "audio_file": "011 - Ep 11_ You Have All The Tools Now _ Here_s Your Challenge _ AI Enginner Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 606.661,
+    "segments": [
+        {
+            "start": 0.78,
+            "end": 23.71,
+            "text": "Hello guys, two weeks are over. Today we will talk about a mini project which we will make in this series. But we will not complete this project today. We want you to try it first. Because it is important for you to learn. We will make it. We will make it if we know it. You will see it and copy and paste it. Nothing more will happen than that. So look at the project. We will make it using what we have learned till now. Plus"
+        },
+        {
+            "start": 23.71,
+            "end": 44.98,
+            "text": "There are one or two additional things in which chat GPT or cloud will help you. They are technology things, not concept things. You know all the concepts. Now see, what do we want from you? Nowadays, when a child asks for a referral, how does he ask for it? When you ask HR to refer you here or take you in this job, what do you do? You send your resume in pdf word."
+        },
+        {
+            "start": 44.98,
+            "end": 74.85,
+            "text": "Most of the people don't even open a resume. So what some kids do is send their portfolio. Portfolio is a website. If someone clicks on it, then the portfolio opens. There is a project of the child, there is a CGP, that is, there is a huge website. So portfolio works better than resume. If someone sends us a portfolio or a link, then whether we want to do it or not, no matter how the child is, he will open it and see in curiosity what the website is. And if the website is good, then he may even do it."
+        },
+        {
+            "start": 74.85,
+            "end": 88.61,
+            "text": "Now take it one step forward. We want you to create your own AI. Like there is a website chatgpt.com, you create your own portfolio AI for yourself. What will happen in that?"
+        },
+        {
+            "start": 88.61,
+            "end": 118.16,
+            "text": "Whenever you tell someone that we are interested in this job, please do something for us. You will not send your resume, you will not send your portfolio. You will send the link of this AI chat bot to that person. What will happen to him? As soon as that person clicks on it, then a page like ChatGPT will open. It will be written there that that AI must know everything about you. About you means not your father's name. About your technical, about your professional life, he should know everything. And whoever has gone to that website, he is looking for something."
+        },
+        {
+            "start": 118.16,
+            "end": 136.88,
+            "text": "He can simply ask the AI what his project is and what his CGPA is. He can upload a job description in a file and ask if it matches the job role. And the AI has to give all the answers honestly."
+        },
+        {
+            "start": 136.88,
+            "end": 166.14,
+            "text": "We have never heard that a child has done something like this. But if you do this, then think about how unique the project is and how unique it is. If you are sending an HR that sir, talk to my AI, then he has to do the effort, whether he has to do it or not, whether the job opening has been closed. He will definitely go and see. He will think that this child has done something or the other, whether your project is great or not. But the very fact that you have taken this effort means it will be very beneficial."
+        },
+        {
+            "start": 166.14,
+            "end": 174.96,
+            "text": "So what do we want from you? First of all, you have to create your candidate profile. Upload your resume. We have already learned resume parsing."
+        },
+        {
+            "start": 174.96,
+            "end": 204.3,
+            "text": "What do you want to tell your AI apart from your resume? Tell it all in detail. Either tell it in a text file, in a PDF file, in a word file. Tell it as you want. I mean, what are your skills, achievements, college journey, this journey, professional experience. I mean, tell AI as much detail as possible. Because the more detail you tell, the better it will be able to answer. After that, it's up to you whether you make a JSON of it or tell AI to remember it. It's all up to you."
+        },
+        {
+            "start": 204.3,
+            "end": 232.85,
+            "text": "So, if you want to try then we will show you how much percent you can do. This is the first thing. After that, the second step is to choose LLM. So, keep using the LLM you are using for Grog. Because this will not be a very heavy usage. It will not happen that your website will have 1000 HRs in a day. It will not happen like this. It means that 1 HR will come in every day with difficulty and 1 HR in 2 days and 1 HR in a week. So, use the free one of Grog which we are using. There is no problem in that. Ok."
+        },
+        {
+            "start": 232.85,
+            "end": 254.21,
+            "text": "Third step, you have to write a system prompt and you have to tell the AI exactly what your work is. As detailed as the system prompt can be and as many good things you can write in it. We had read one thing in prompt engineering that you have to tell properly what your role is, what is your output format, what are your constraints, what are your failbacks."
+        },
+        {
+            "start": 254.21,
+            "end": 274.64,
+            "text": "Write the system prompt in as much detail as possible. Tell them that you should never lie. AI should not be like that. If someone is asking if this kid has worked in IoT, then AI will say yes, he has worked. No, it should not be like that. So you will have to tell him in a lot of detail what to do and what not to do. You have to be honest. The most important thing is to be honest."
+        },
+        {
+            "start": 274.64,
+            "end": 304.11,
+            "text": "After that, you have to make a back-end API for all this. For this, we are doing it in Python, so do it in Python only. Fast API is one thing, in which you add this whole thing, which we are coding in VS code, like we write hello llm.py, so understand it as a back-end in a way that it will run on your computer. So fast API is this thing. Once you write this script, that you have given your profile, you have given the prompt, and then you can ask any question. If you get to know, that means once your .py file is ready,"
+        },
+        {
+            "start": 304.11,
+            "end": 322.8,
+            "text": "So, ChatGPT will help you to make a backend in FastAPI in which the response will be streamed. This is very easy. ChatGPT will help you in this. No doubt, you can help in this. This is not a new concept. You will learn once you do it. After that, you have to make a frontend. What you can do in frontend is..."
+        },
+        {
+            "start": 322.8,
+            "end": 351.09,
+            "text": "You can make front-end from JavaScript. Simply again go to ChatGPT and tell it that this is my work. We need a front-end like ChatGPT which is connected to my backend. Meaning, as soon as ChatGPT.com opens, it should be there. What should be there? Like whatever is there in ChatGPT, there should be a chat window, an input box, a send button, and there should be an auto-scroll and there should be a conversation history. Meaning, like ChatGPT. Basic website. There is no need to make a very beautiful website now. Tell it to make a basic website and it will make it. Okay?"
+        },
+        {
+            "start": 351.09,
+            "end": 380.56,
+            "text": "After that, you have to connect frontend and backend. How to connect? When you made a fast API, it is called fetch API or streaming. What is streaming? Chat GPT works in the same way. When you type something on the website, the question goes to a backend server. There, actually, the hellollm.py we used to write, there chat GPT.py must be running. The answer comes from there and that answer comes back to your frontend. What is this called? This is called streaming. This is general communication. So frontend is a person and backend is a person."
+        },
+        {
+            "start": 380.56,
+            "end": 410.42,
+            "text": "What happens is that you ask a question from the front-end and the front-end sends a letter to the back-end. The back-end gets the answer in a letter and that letter shows you the front-end. So, who will do this? Fetch API or Streaming. ChatGPT will help you in connecting. And after that, you enhance it on your prompt. For example, add memory. We had heard that there are three types of prompts. There is user, system, and assistant prompt. So, it is very important that you assume that an HR is doing a big conversation. HR asked the first question, explain me his three questions."
+        },
+        {
+            "start": 410.42,
+            "end": 428.9,
+            "text": "Now HR asks, which of these was the most complex? So until you add the assistant memory, what is the answer to which of these was the most complex? Nothing. So until he doesn't remember the whole conversation, he won't be able to talk. So you have to keep in mind that if a conversation is going on, then"
+        },
+        {
+            "start": 428.9,
+            "end": 457.33,
+            "text": "Every message of HR and every message of your assistant should go again and again. We had explained this to you when we were doing prompt chaining. It used to happen that the message that used to come would be feed back to it so that it would be remembered. Do you understand? Okay. After that, job description matching. So you should have a feature that a person can upload a PDF or a word file. And as we have made in resume parsing that the job description used to match. The same work should also be done here. So what will be the work of HR? Upload one file."
+        },
+        {
+            "start": 457.33,
+            "end": 476.85,
+            "text": "As soon as the file is uploaded, whatever your backend is, it will work. And as we said that 80% match, these things match, these things don't. The same thing should come here. The last step will be to deploy it. How to deploy? There are two ways to deploy. First of all, your backend should be deployed somewhere. For this, you..."
+        },
+        {
+            "start": 477.01,
+            "end": 505.31,
+            "text": "For this, you can use Render or Railway. Ask 4GBD, he will tell you. It is free. As far as we know, it is free. Render or Railway. And to deploy front-end, there is Vercel. Vercel is a free platform. You know Vercel, right? If you want to deploy a front-end website, many people have deployed a portfolio. So, it is free by making it in Vercel.app. It is free until you are not going for heavy usage. Now, it does not mean that you will buy a domain name and become a company. But, it is enough for daily usage. After that, everything."
+        },
+        {
+            "start": 505.31,
+            "end": 518.66,
+            "text": "Push some of them on GitHub. If you do this project, then you can enhance it. You won't have that much time. But anyway, if you do it after that, you can do dark mode, mobile, and loading."
+        },
+        {
+            "start": 518.66,
+            "end": 548.03,
+            "text": "Variety of design changes can be done accordingly. So, please use your brain to make this project. Write down all the requirements in a copy. If you don't understand, ask Claude or ChatGPT. They will help you. And try to make it yourself as much as possible. Even if you don't understand what backend and frontend are, at least try to make the script yourself. The back-end script, which means the .py file, try to make it yourself. Put your profile in it. It will come."
+        },
+        {
+            "start": 548.03,
+            "end": 577.7,
+            "text": "You can also write a resume and make a JSON profile. You can also write a system prompt. You can also write a conversation history assistant. You will get 70% of all these things. You may not know how to deploy and how to connect back and forth. Don't worry about that. If you are not able to do that, no problem. We will teach you that tomorrow. Until we make this project, please try it. If you are able to do it, then post it on LinkedIn. Tag us and we will repost it and rate it."
+        },
+        {
+            "start": 577.7,
+            "end": 606.66,
+            "text": "And if you can do it and you don't want to post it on LinkedIn, if you can make a front-end, then put a front-end in the comment or message us. We will definitely open that front-end and look at it and try to find bugs in it. So make this. This will be a very solid project of your week 2 which will look very good in the resume and it also has a practical usage. If it is done, then you will not send a resume from now on. From now on, send this link to someone and it will look very good. So let's meet in the next video. Maybe tomorrow. Tomorrow we will make this complete and show you."
+        }
+    ]
+}

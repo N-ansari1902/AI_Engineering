@@ -1,0 +1,259 @@
+{
+    "audio_file": "025 - Intro To Multi-Agent Systems _ AI Engineer in 8 Weeks Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1246.909,
+    "segments": [
+        {
+            "start": 0.37,
+            "end": 25.38,
+            "text": "Hello kids, so what have we studied till now? Till now we have studied about LLM, we had called LLM, then we had studied RAG, then we had studied that if you give some tools to LLM, then it has become an AI agent, then we had studied that how the program of AI agent is written, then we had studied that how the lang graph is used in AI agent, then we had made a project, this much has been done."
+        },
+        {
+            "start": 25.38,
+            "end": 53.47,
+            "text": "This is going to be the 5th week. Our topic for today is Multi-agent system. What is multi-agent? You must have heard somewhere that we have made a system in which multiple AI agents were doing this. So today we will tell you an introductory lecture about this. What is it? What is it? Why is it? How is it? How much is it? We will tell you everything. So see, what is the direct meaning of multi-agent system? It is not that complex. What we were understanding just now is that any AI agent"
+        },
+        {
+            "start": 53.47,
+            "end": 78.91,
+            "text": "What is an AI agent? You can use any LLM of your choice in which we use GROK. Plus, you can give it tools. Tools means Python function, calculator, web search. As soon as you combine these two things, these two things become an AI agent. This is what an AI agent is. Very good. Now let's talk about what is a multi-agent system? What is a multi-agent system?"
+        },
+        {
+            "start": 78.91,
+            "end": 103.95,
+            "text": "Multi-agent system is nothing. What is multi-agent system? Suppose you have three types of tools. Suppose you have to do a task. I will give you an example of a task. Your company has given you a task. What do you have to do every day? What do you have to do every day? NVIDIA. NVIDIA company makes chips. Its share keeps going up and down. What is your daily work?"
+        },
+        {
+            "start": 103.95,
+            "end": 133.81,
+            "text": "You have to see the share price of NVIDIA. From where? From Google. From Google or from the stock market or from the internet. It means that you have to search for the share price of NVIDIA. First. After that, you have to plot it. You have to plot it as a graph. As what? As a graph. Suppose you have to plot that in the last 30 days, this was its graph. It means that you have to do something like this and make a graph of it. You have to plot it. It's a good thing."
+        },
+        {
+            "start": 133.81,
+            "end": 159.1,
+            "text": "And the next thing you have to do is to send an email. You have to send an email. You can send it to your boss or to any stakeholder, company director, anyone. So in total, you have to do three types of work. First of all, you have to look at the share price of Nvidia by searching. Obviously, how will you look at the share price? If you ask the share price from ChatGBD, it will not be able to tell you what is today's price. You will have to search what is today's price."
+        },
+        {
+            "start": 159.1,
+            "end": 187.86,
+            "text": "After that, you have to make a graph of the last 30 days, last 7 days, etc. After that, you have to send an email to your boss. So, these are the three tasks. If you want, you can do all three tasks on the same AI agent. How? What will we do? We will keep one LLM. We will keep one LLM. LLM will have access to three tools. What will be tool 1? What will be tool 1? That is the web search work of our TAVLE."
+        },
+        {
+            "start": 187.86,
+            "end": 212.24,
+            "text": "First of all, look at the tool 1 of NVIDIA. What can be tool 2? It can be a Python function. You must have heard of Mathplotlib. Whose? You must have heard of Mathplotlib. This is a Python function that will give your data in the form of a graph. For example, it will give you a jpg image or any other graph. And what can be the third? What can be the third? Tool 3."
+        },
+        {
+            "start": 212.56,
+            "end": 241.49,
+            "text": "This can be an email writing function which is connected to your Gmail. So by adding Kotal, if we keep one LLM of Grok and give it access to three types of tools. The first tool is the web search of Tavalli. The second tool is the mathplot library of Python which makes graphs. And the third tool is email writing which is connected to Gmail. So one LLM will do all your work."
+        },
+        {
+            "start": 241.49,
+            "end": 269.01,
+            "text": "What will happen for ROS? First of all, it will search. The search result will come back. After that, it will call Python. It will get a graph from Python. It will send the graph to the email. By writing something in the email, it will send whatever it understands from the graph to its email. So, with one LLM and three tools, your work will be done. What will we call this? Single agent system. What will we call this? Single agent system. Single agent system. Because?"
+        },
+        {
+            "start": 269.01,
+            "end": 293.14,
+            "text": "What is here? There is one LLM, one LLM client. He has access to three tools. He is using the tool he wants to use and is giving you the result. So this is a single agent system. Now the question arises, what is a multi-agent system? What is a multi-agent system? Now instead of one LLM, you have three LLMs. Three LLMs does not mean that there are three separate LLMs."
+        },
+        {
+            "start": 293.14,
+            "end": 319.41,
+            "text": "Think of it as 3 types of LLM. How will the multi-agent system solve this? One will be LLM 1. The work of this LLM will be to search only. It will have access to only the web search tool. Who will have access to this? This person will have access to only web search. The second LLM will be LLM 2."
+        },
+        {
+            "start": 319.41,
+            "end": 341.62,
+            "text": "it will have access to only the graph function and the third LLM will be LLM3 it will have access to only the gmail one this is called multi agent system now what was above? one LLM had access to three tools it could use any tool it wanted"
+        },
+        {
+            "start": 341.62,
+            "end": 369.38,
+            "text": "Here, you have three LLMs and each LLM has only one tool access. If you send this LLM to make a graph for me, it will not be able to make it. Why? Because according to this LLM, it has only web search access. If you ask this LLM to send an email for me, it will not be able to send it. Why? Because this LLM has only the access of this graph function."
+        },
+        {
+            "start": 369.38,
+            "end": 397.97,
+            "text": "If you ask this LLM to tell you who is Pratyush Narayan, he will not be able to tell you because this LLM does not have the access of search and graph, it only has the access of Gmail. Now, on top of this, there will be one more person who is called Director LLM. What is he called? Director LLM. Call him director, call him manager, call him orchestrator, call him coordinator, call him whatever you want to call him. But what is his job?"
+        },
+        {
+            "start": 397.97,
+            "end": 424.77,
+            "text": "Director LLM. What is this person's job? This person's job is to call those LLMs according to the task. What will he do? We will tell you. What will he do from top to bottom? First of all, he will call LLM1 and tell him, listen LLM1, return us the share price of NVIDIA. What does LLM1 know? Search comes. LLM1 will return the share price of NVIDIA with the help of its tool."
+        },
+        {
+            "start": 424.77,
+            "end": 451.22,
+            "text": "LLM1, whatever data is given, suppose LLM1 data is given that share price is so and so, this person will now call LLM2 with data that listen LLM2, here is the data, here is the data, what can be the meaning of data? Suppose you got to know that on 18th September there was a share of 100 rupees, on 19th September there was a share of 120 rupees, on 20th September there was a share of so and so, now what will he do?"
+        },
+        {
+            "start": 451.22,
+            "end": 478.59,
+            "text": "will send this data to LLM2 and will say, listen LLM2, return the graph to us. LLM2 will see this data and LLM2 will not see anything. LLM2 will use its tool and return a graph to it. For example, someone returns a graph. What will the director do? He will send this graph to LLM3 and will say, listen LLM3, here is the graph. Assume there is this graph, here is the date, here is the price. According to this graph,"
+        },
+        {
+            "start": 478.59,
+            "end": 508.02,
+            "text": "Write an email and send it to everyone. This is how it will work. What do we call this system? Multi-agent system. What do we call it? Multi-agent system. Why multi-agent system? The work is the same. Nothing is different. But here, instead of having one LLM which has access to all the tools, you have partitions. You have different LLM clients who have access to different tools."
+        },
+        {
+            "start": 508.02,
+            "end": 533.58,
+            "text": "And there is one principal LLM who manages all of them. He doesn't do any work himself. Director LLM doesn't have access to any tool. He doesn't do web search himself. If he wants to do web search, then he calls LLM 1. If he wants to make a graph, then he calls LLM 2. If he wants to send an email, then he calls LLM 3. What is this type of system called?"
+        },
+        {
+            "start": 533.58,
+            "end": 561.97,
+            "text": "Multi-agent system. Why multi-agent? Multi-agent means that instead of one LLM, you have a variety of LLMs and each LLM has a certain set of tools. One LLM does not have access to all tools. This is called multi-agent system. Is it right? Do you understand the difference between single agent and multi-agent? It is not that there is some different work in multi-agent. It is the same work. You have to see shares, make graphs, and send emails."
+        },
+        {
+            "start": 561.97,
+            "end": 591.02,
+            "text": "There was BI at the top and BI at the bottom. There was 1 LLM at the top and here 3 LLM plus 1 Director LLM. But, but, but. This is fine. If someone asks you in an interview, you will tell them that this happens. The most important. Why? Why? Why? What was the need? What was the need when the work is going on at the top? So what is the need of multi-agent at the bottom? Exactly. Exactly. The most important question to read multi-agent is why?"
+        },
+        {
+            "start": 591.02,
+            "end": 619.38,
+            "text": "It would have been possible. You have made 3 LLMs, you make 6 LLMs. What does it mean to say? You have made a director LLM, you make a sub-director here, do anything under it. Why are you doing it? Why are you doing it when the work was going on above? And in the multi-agent system, you have to ask the same question before making any multi-agent system. Why? What is the need to do it? So, there is no need in simple words."
+        },
+        {
+            "start": 619.38,
+            "end": 635.63,
+            "text": "It doesn't happen. Why doesn't it happen? Let me tell you. Now see, there is an advantage of making a multi-agent system and there is a disadvantage of making a multi-agent system. What is the advantage? Why would anyone make a multi-agent system? The advantage is that when you have..."
+        },
+        {
+            "start": 635.63,
+            "end": 662.53,
+            "text": "If your LLM has to do a completely different job, then a multi-agent system is made. What does a completely different job mean? How many types of jobs did you have? There were three types of jobs. The first job was to search. The second job was to make a graph. And the third job was to do email writing. These three jobs"
+        },
+        {
+            "start": 662.53,
+            "end": 691.6,
+            "text": "are very different. They are very independent. One has web search, one has Python function, one has email writing. So these three are very different from each other. Right? They are very different. They are not related. In this case, making a multi-agent system is beneficial. Why is it beneficial? Why am I saying this? Because if you get all the work done with one LLM, then there is a context window of LLM."
+        },
+        {
+            "start": 691.6,
+            "end": 710.34,
+            "text": "It is a context window. What does context window mean? I will explain it to you as an example. Suppose there is a person working in your office. You have given him 3-4 types of work. You have given him 3-4 types of work. First of all, you have told him that listen, you will come in the morning and as a watchman,"
+        },
+        {
+            "start": 710.34,
+            "end": 735.71,
+            "text": "As a watchman, you have an employee in your office. You are the owner of the company. You have given him a lot of work. First of all, you have to tell him that first of all, you will come at 5 in the morning and as a watchman, you will open the gate. As a watchman, you will open the gate of the company's office. He said, okay, I will come at 5. After that, you will make tea for everyone at 7. You will make tea for everyone. Okay. After that, at 7.30,"
+        },
+        {
+            "start": 735.71,
+            "end": 761.78,
+            "text": "You will sweep the whole office. After that, at 9 o'clock, you will sit as a developer. As a developer, you will sit to do coding. Okay, what else do you have to do? What else will you do? At 2 o'clock, at 2 pm, you will make lunch for everyone. Okay. At 5 o'clock, you will make a PPT of the code you have coded and present it to us."
+        },
+        {
+            "start": 761.78,
+            "end": 785.42,
+            "text": "After that, at 6 o'clock, you will make tea again for everyone. At 8 o'clock, you will close the gate again and go home. Imagine, you have given so much work to one person that you will do all this work from start to finish. What will be the problem with this? This person will get tired at some point. This person will get tired at some point."
+        },
+        {
+            "start": 785.42,
+            "end": 809.76,
+            "text": "means you are telling him that you will make tea at 7 o'clock, you will brush at 7.30, you will sit to do coding from 9 o'clock. At some point or the other, the task of the person will overlap. He was doing coding, suddenly he will start making food, then he will start making PPT. This is called context overflow in the language of LLM. What is called? It is called context overflow."
+        },
+        {
+            "start": 809.76,
+            "end": 818.72,
+            "text": "If you start doing a lot of work with the same LLM, then its context gets filled and it starts forgetting the old things. You must have noticed it."
+        },
+        {
+            "start": 818.72,
+            "end": 847.01,
+            "text": "Whenever you chat with chat GPT, it gives a very good answer in the beginning. When you start the chat, it feels very good. As you increase the chat, the chat becomes old. You will notice that the old one is forgotten. For example, it's been an hour, you are chatting with it, continuously asking questions, continuously getting answers. It will start forgetting the above. What happens in this? Its context window is filled. Its context window means the capacity of its brain."
+        },
+        {
+            "start": 847.01,
+            "end": 870.3,
+            "text": "Every person has some capacity. You are continuously asking a person. At some point of time, he will start forgetting the old things and will start ignoring them. This is the example. You are doing all kinds of work with the same person. From opening the gate in the morning, to making tea, to closing the gate. At some point, this person's window will be filled and he will get frustrated. That's why."
+        },
+        {
+            "start": 870.3,
+            "end": 899.04,
+            "text": "In this type of job, you can do one thing, which is one type of work, which is one type of work. For example, the person who was doing the work can also be categorized. For example, the work of cooking is to make tea and then to make food and then to make tea in the evening. This is one type of work. To give a broom, right? To give a broom and to open the gate. This is one type of work. To do coding and to make PPT. This is one type of work."
+        },
+        {
+            "start": 899.04,
+            "end": 918.5,
+            "text": "You give them to different people. You keep one person for this. Keep a person for this work. Keep a person for this work. So what happened? Where did we come from the single agent system to the multi agent system? One LLM is doing all the work in one way. One LLM is not doing that by giving a broom, then coding, then making tea, then washing. No, no, no, no."
+        },
+        {
+            "start": 918.5,
+            "end": 938.19,
+            "text": "There is one way to do it. Cooking, making lunch, making tea is one way to do it. Coating, PPT is one way to do it. So everyone will do it. What do we call this? Single agent to multi agent. Whenever you have such work which is different from each other, then you can make multi agent."
+        },
+        {
+            "start": 938.19,
+            "end": 965.68,
+            "text": "So what will be the benefit of this? Context window will not increase. Because every LLM is doing a certain set of limited work. So it will not happen that his mind will be finished and he will start forgetting things. Context window is limited. But what is its disadvantage? It has a very big disadvantage. Disadvantage. It is not that it is just an advantage. Then we start making this in every house. Disadvantage. LLM costs more than calls. LLM costs more than calls. And money costs more."
+        },
+        {
+            "start": 965.68,
+            "end": 994.37,
+            "text": "Paisa zyada lagta hai. Paisa zyada, kyun lagta hai? Kyun lagta hai paisa zyada? Badate hain. Single agent system mein kya hota? Ek LLM tha. Ek LLM tha. Usko aap bole ki, chalo kaam shuru karo. Sabse pehle, ye tool 1 ko call karta. Ki Nvidia ka search karo. Jo bhi search result aaya, usko ye tool 2 me feed kar deta. Seedha, jo bhi search result aaya usko tool 2 me feed kar deta. Yaha se jo bhi graph aaya, usko,"
+        },
+        {
+            "start": 994.37,
+            "end": 1016.3,
+            "text": "I would have fed it in tool 3. I would have fed it in email. The work would have been done. Now what is happening? First of all, the call is going to the manager. Okay. Manager is calling LLM1 to search. Now LLM1 has to give a full report to the manager that what is my search result. I have to give a full search result. This search result."
+        },
+        {
+            "start": 1016.3,
+            "end": 1033.65,
+            "text": "will be given to LLM2. LLM2 will again have to return the whole graph to the manager. The manager will give the whole graph to LLM3. Then LLM3 will give the email. What happens with this? The number of LLM calls increases and every LLM"
+        },
+        {
+            "start": 1033.65,
+            "end": 1058.32,
+            "text": "LLM1 and LLM2 do not have any relation that they will talk to each other. They have to explain to each other. When one LLM was doing all the work, then there was no need to explain to anyone. For example, you are making a website. Suppose you are making a full website. You are also making a backend. And you are also making a frontend."
+        },
+        {
+            "start": 1058.32,
+            "end": 1080.13,
+            "text": "and you are also making a database. Now in this case, you don't need to explain to anyone that this is in backend and this is in frontend. You know what you have done. It will work very smoothly. But now suppose there are three people. Suppose there are three people. This person is making backend, this is making frontend, this is making database. Now they will have to explain to each other. They will have to write a handover file."
+        },
+        {
+            "start": 1080.13,
+            "end": 1102.74,
+            "text": "Whenever the backend person changes, he has to tell in detail that the backend works this way. The frontend person has to tell in detail that there is a button in the frontend. The database person has to tell in detail that there is this table in the database. So the communication has increased between the two. You have to communicate with each other. When only one person was making it, there was no need for communication. Because you are making it, you remember."
+        },
+        {
+            "start": 1102.74,
+            "end": 1131.06,
+            "text": "That's why whenever you make a multi-agent system, LLM calls and money, LLM's output tokens, what does money mean? LLM's output tokens. Why do you need more tokens? Because you have to communicate with each other. Either you have to tell the manager or you have to communicate with each other. If you don't communicate with each other properly, then the system won't work properly. So what is the disadvantage of multi-agent? Cost of LLM, i.e. number of LLM calls and"
+        },
+        {
+            "start": 1131.06,
+            "end": 1147.47,
+            "text": "Output tokens are more. What is the advantage? Your context window is good and if there is a logical separation in your work, logically different work, then you can make it multi-agent. Now it comes to whether it should be made or not. What is the industry rule?"
+        },
+        {
+            "start": 1147.47,
+            "end": 1173.73,
+            "text": "First of all, make any task in single agent. First of all, make it in single agent. Multi-agent is not the first step anywhere. Whatever work you have to do in the world, you will make it in single agent first. Meaning, one LLM plus all tools. Plus all tools. If its performance is more than 85%, it is doing a very good job. There is no need to tease it."
+        },
+        {
+            "start": 1173.73,
+            "end": 1200.06,
+            "text": "If his performance is not coming, that means the context is over. The example of that man whom you were working from morning till night, if that man is doing all the work properly, from opening the gate in the morning to making tea in the night and closing the gate in the night, if he is doing it very smoothly, don't tease that man. If that man is having a problem, if his context is getting filled, if he is making a mistake in between, then you"
+        },
+        {
+            "start": 1200.06,
+            "end": 1224.78,
+            "text": "In what? In multi-agent system. What does multi-agent system mean? Look at your work, make a logical separation of work and make different LLMs for them. What does this mean? Single to multi-agent. But never make a multi-agent first. First, make an agent and see its performance. If it's going well, don't tease it. The rule of computer science is"
+        },
+        {
+            "start": 1224.78,
+            "end": 1246.91,
+            "text": "If the thing works, don't touch it. If something is working, don't touch it. It will get spoiled. There is a rule of software engineering. If something is working, don't touch it. So what happened? Single versus multi-agent. If someone asks you in an interview, then keep all these things in mind. In the next video, we will show you how to make a multi-agent system. Till then, thank you very much."
+        }
+    ]
+}

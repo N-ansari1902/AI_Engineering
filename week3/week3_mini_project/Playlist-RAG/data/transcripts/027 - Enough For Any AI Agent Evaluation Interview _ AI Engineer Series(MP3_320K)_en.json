@@ -1,0 +1,304 @@
+{
+    "audio_file": "027 - Enough For Any AI Agent Evaluation Interview _ AI Engineer Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1482.661,
+    "segments": [
+        {
+            "start": 0.5,
+            "end": 27.34,
+            "text": "AI Agent Evaluation. These are the topics of this video. These 5 questions are asked in the interview. Other than these 5 questions, no other question will be asked from you in any interview. Now you will understand the answer of these 5 questions till the end of this video. You will understand it very clearly. Remember that no one asks above these 5. So in AI Agent Evaluation, no one says that there is an AI agent, let's evaluate him and show him. He wants to see whether you have heard or not, whether you know the concept or not. So we will tell you the answer of these 5 in this video."
+        },
+        {
+            "start": 27.34,
+            "end": 56.51,
+            "text": "First of all, let's start with why is evaluating agents hard? Why is it hard? Software is not made in a year. Software is made in 20-30 years. Software used to be tested. When software is tested, then it will also be tested. So what's so special about it that it needs to be studied? I will say that software testing is a role. It is a tester. So why won't it test the AI agent? That's why it won't do it. Because look, what is an AI agent? What is an AI agent at its core? LLM."
+        },
+        {
+            "start": 56.51,
+            "end": 85.1,
+            "text": "And LLM has access to some tools. What does LLM have? It has access to some tools. We call it AI agent. Okay. Now, general software. Suppose you have made a general software website. Suppose you have made a website of Amazon. It is easy to test this. Why is it easy to test this? Because it is completely deterministic. What is the meaning of deterministic? That you know that this is right. You know the meaning of the right answer. For example, a user came, saw an item,"
+        },
+        {
+            "start": 85.1,
+            "end": 114.99,
+            "text": "Payment of that item And that item is delivered to that user In the case of Amazon So this is a deterministic path This is the right path And if something else happens then it is wrong Suppose you give an item And you pay for it And it is not delivered to you So this is a wrong behavior So what used to happen in general software That we used to know that This is right This will be right If anything else happens then it is wrong Phone pay is being tested In phone pay we are Sending money to Rajesh for 100 rupees If Rajesh gets the money for 100 rupees"
+        },
+        {
+            "start": 114.99,
+            "end": 131.23,
+            "text": "went to his account and deducted 100 rupees from my account then that is right behavior if anything is happening then that is wrong behavior for example deducted from my account but didn't reach him that is wrong behavior didn't deduct from my account but still reached him that is wrong behavior nothing happened that is also wrong behavior"
+        },
+        {
+            "start": 131.23,
+            "end": 157.9,
+            "text": "so general software used to be very deterministic its testing used to be very easy easy means there was a system for it that you will first do unit test unit test means that you write a function and test that function after that you will test its integration etc etc things used to happen but now the output of an AI agent is not always deterministic it is not always deterministic same as"
+        },
+        {
+            "start": 157.9,
+            "end": 182.93,
+            "text": "that the output of LLM is different every time. You open ChatGPT, ask a question from ChatGPT, you will get some answer for it. Now immediately open the second tab and ask the same question, you will get a slightly different answer for it. It will not happen that both the answers will be the same line by line. For example, you are asking who is Pratyush Narayan, then in the first tab, something will be written that Pratyush Narayan is such and such."
+        },
+        {
+            "start": 182.96,
+            "end": 191.12,
+            "text": "In the second tab, you are asking who is Pratyush Narayan. So these two outputs will be slightly different. It is possible that both the outputs are correct."
+        },
+        {
+            "start": 191.12,
+            "end": 217.02,
+            "text": "Pratyush Narayan is a software engineer in Akamai. He is also a YouTuber. Pratyush Narayan is an Instagram creator with 250k followers. Both are correct. But they are not the same. They are not deterministic. You can't think from the beginning that if this is exact, then it will be correct. If anything else is wrong, then it will be wrong. No. It is possible that there are two answers, five answers. All five can be correct."
+        },
+        {
+            "start": 217.02,
+            "end": 245.1,
+            "text": "3 can be right in 5, 5 can be wrong. So, without this determinism, the standard ways of testing do not work on AI agents. So, did you understand why it is hard and why you have to study separately? You have to study because there is no determinism. You cannot say that this is right. No, it is possible that something else is also right. Something else is also right. You cannot even say that these 3 things will be right. So, do you understand? So, what is the answer to the first question?"
+        },
+        {
+            "start": 245.1,
+            "end": 271.34,
+            "text": "There is no determinism in AI agent that's why its evaluation is hard. The next question is that how will you evaluate and what will be the levels of evaluation? Now what is this level? Let me explain to you. How will you evaluate? Think about what you will evaluate. First of all, there are three levels of AI agent. The first one is level 1. In level 1, we only check the final output. What do we do?"
+        },
+        {
+            "start": 271.34,
+            "end": 300.7,
+            "text": "Let's check the final output. What does it mean? Let me tell you. Give an AI agent a task. An AI agent will always be there. Whenever tools and LLM will be there, he will be given some complex task. For example, you give him a task that book a three-star hotel in a city which has a beach."
+        },
+        {
+            "start": 300.7,
+            "end": 325.34,
+            "text": "beach, this can be more useful. Now, an agent has two tools. One, he has Paytm's flight tool. Sorry. One, he has Paytm's hotel booking tool. Okay. And one more, he has a tool, let's say Google Maps, anything, to find out which city has a beach. He has two tools. One tool is that he can go to Paytm and book a hotel."
+        },
+        {
+            "start": 325.34,
+            "end": 352.53,
+            "text": "and one tool will be like google maps that it will know which cities have beach, anything can happen now what was your task? book 3 star hotel where? in one city, in any city where there is beach, in the city where there is no beach, it should not be there now see now its final output will come what should be its correct output? that your"
+        },
+        {
+            "start": 352.53,
+            "end": 381.95,
+            "text": "3-star hotel booking should be done. First thing. And in a city where there is a beach, if both these things are correct, then your output, final output means the final result you get, if both these things are correct, then it is correct. If not even one of these things is correct, for example, a 3-star hotel is booked for you, but it is booked in Patna. Now the beach is not in Patna, so the output is wrong. Similarly,"
+        },
+        {
+            "start": 381.95,
+            "end": 410.98,
+            "text": "Your 3-star hotel was booked in Chennai, but your 5-star hotel was booked in Chennai. This is also wrong because there is a beach in Chennai. You didn't have to book a 5-star hotel in Chennai, you had to book a 3-star hotel in Chennai. So the first level is that you check its final output or final result or final outcome. That the task we have given to it, is that task happening or not? How is it happening? Who is doing it? We don't know. Is it happening or not?"
+        },
+        {
+            "start": 410.98,
+            "end": 438.06,
+            "text": "This means that whether your agent is working or not means that you are not seeing anything. You are just seeing whether the work was done or not in the last. Suppose the hotel was not able to be booked, the agent is not working, he did not find any city with a beach, it is not possible. So to say that level 0 is very simple. Brother listen, the work we have said, whether it has been done or not, what is called level 0? To check the final outcome."
+        },
+        {
+            "start": 438.06,
+            "end": 464.1,
+            "text": "Now level 0, some people will think that testing is done. No. After this comes level 1. This is a very important level. What is level 1? Trajectory. What does trajectory mean? Path. If your final outcome didn't come, then level 0 is wrong. Go and fix it. See what happened. If the final outcome has come, the outcome that has come, that outcome"
+        },
+        {
+            "start": 464.1,
+            "end": 482.21,
+            "text": "How did the outcome come? Which tools have been called? What is the argument passed in that tool? It is not that one tool has been called again and again. It is not that no tool has been called. For example,"
+        },
+        {
+            "start": 482.21,
+            "end": 511.87,
+            "text": "you got to know about the outcome you said you want a 3 star hotel in a beach city AIJet booked for you where did they book? they booked a 3 star hotel for you in Chennai so you will be happy that your outcome is good but now you have to see how this work happened this work could have been done in two ways first what could have happened first they should have called in tool 1 and in tool 1 they should have seen which city has beach which"
+        },
+        {
+            "start": 511.87,
+            "end": 540.7,
+            "text": "cities hai, kaunse cities hai, jinme beach hai. Yeh ho sakta tha. Pehle, kaunse cities hai, jinme beach hai. To maan lije ki usko, 3000 city ka naam pata chal gaya, ki yeh 3000 seher duniya mein hai, jo beach kinara hai. Ho gaya. Ab, yeh dusra tool call kiya, ki yeh jo humko 3000 city pata chala hai, inme 3 star hotel search karo. Inme 3 star hotel search karo, aur book kar do. To yeh ek tarika ho gaya kaam ka."
+        },
+        {
+            "start": 540.7,
+            "end": 570.21,
+            "text": "The second way is that how many 3-star hotels are there in the world? How many 3-star hotels are there in the world? So, he will know that there are 3 lakh 3-star hotels in the world. There are 3 lakh 3-star hotels in the world. Now, which of these 3 lakh hotels is in such a city where there is beach? So, he will know. There are two possibilities."
+        },
+        {
+            "start": 570.21,
+            "end": 589.92,
+            "text": "You have got your final goal that you have booked. What is the way to do that? There are two ways. First of all, find a city which is near the beach. Then catch a city and see which is the 3 star hotel in that city and book it. This is one way. The second way is how many 3 star hotels are there in the whole world. Say there are 2 crore 3 star hotels."
+        },
+        {
+            "start": 589.92,
+            "end": 613.31,
+            "text": "Now, in these 2 crore hotels, which city has a beach? You can book it. Now, you have to make a decision. Which approach do you think is more optimal? The city one or the hotel one? The city one. Because why is he doing this? This is useless. 3 star hotel will cost 1 crore in the world. He is looking for it first. After that, he is looking for which city we have to go to."
+        },
+        {
+            "start": 613.31,
+            "end": 642.56,
+            "text": "Here, first he is searching for the city. No matter how big the city is in the world, it will be less than a hotel. It is not that the number of cities and hotels in the world will increase. It is not possible. So first he searched for the city. There are 3000 cities and 4000 hotels. It will be less than a hotel. Now he chose one of these cities and booked a hotel for you. Which trajectory do you like? Trajectory 1. But in level 1, we find out that the answers you have reached,"
+        },
+        {
+            "start": 642.56,
+            "end": 666.58,
+            "text": "How did you get there? If you get to know by looking at the log or debug log that we have reached in trajectory 1, then it is wrong. You should correct it. Write a system prompt that listen, don't do this. You are telling, you are understanding what we are saying. That path, the path to take, right? So if you think that no, my trajectory is correct, then if you are seeing this in your logs, then you will correct it. So what happened?"
+        },
+        {
+            "start": 666.58,
+            "end": 692.54,
+            "text": "You have seen the answer. How did you get the answer? You will have to see that too. Okay? It's a good thing. Second thing. Second thing. Is he calling the same tool again and again? Isn't your alarm doing this? Let's say he used the city tool. He got 3000 whistles. Now, did something happen in his answer? He used the city tool again. He got 3000 whistles again. Okay. He used the city tool again. And he got 3000 whistles again."
+        },
+        {
+            "start": 692.54,
+            "end": 708.0,
+            "text": "Now you have used the hotel tool. This is also wrong. When you had already run the city once, then why are you doing that again and again? What are we saying? When you had run the city tool once, you had got 3000, then run the hotel tool directly. Why did you run these two?"
+        },
+        {
+            "start": 708.0,
+            "end": 736.35,
+            "text": "You have to find out all this in this level 1. Under what does all this come? Trajectory. How are you getting the answer? What is this? This is a useless approach. This will cost you. The more tools you call, the more your cost will increase. So what will happen? Your cost will go up. What will go up? Cost will go up. So where do you have to catch all these things? In level 2. In which? In level 2. What do you have to decide in level 2? That my answer is coming right. It may be coming. But"
+        },
+        {
+            "start": 736.35,
+            "end": 761.98,
+            "text": "the path that LLM is using to get the answer. Is that path correct? It could also happen that LLM gets stuck in an infinite loop. Meaning, call the city and call the city again. What happened while doing this? You got 5 failure attempts and you didn't get the answer. Whose problem is this? This is the problem of trajectory. This is the problem of trajectory. LLM is not able to understand what should be my path to go. Are you understanding? So level 1 is all about"
+        },
+        {
+            "start": 761.98,
+            "end": 781.78,
+            "text": "finding or evaluating the trajectory the LLM uses to get to the answer level 0 tha answer aa raha hai ki nahi pass ki fail fail ho gaye kaam khatam pass huye kaise pass huye aisa toh nahi ki cheating dar ke pass huye ya thoda brute force approach se pass huye samjh raha hai dsnr ya hi hota hai sabse pehle toh jekha jata hai ki"
+        },
+        {
+            "start": 781.78,
+            "end": 810.61,
+            "text": "Did you solve the question or not? Did you pass the test case or not? If you didn't pass the test case, then go and sleep at home. If you passed the test case, then did you pass it with brute force? Did you pass it with efficiency? Did you pass it with the most optimized? How did you do it? That is level 1. What is level 3? Single test. When we study software engineering, then one thing is unit test. What is unit test? What is unit test? Suppose we are explaining you generally. Suppose you write a program in software engineering. So you write a sum function in it. Int sum."
+        },
+        {
+            "start": 810.77,
+            "end": 830.35,
+            "text": "And you take two variables in it. It is a simple function. And what do you return? Return a plus b. This is a simple sum function. You have written this in your code. Now, how is its unit testing done? You call this sum. You call this sum. For example, in the first test case, you write sum of 3 and 5."
+        },
+        {
+            "start": 830.35,
+            "end": 841.3,
+            "text": "What should be its answer with you? 8. So, you see that its answer should be 8 only. If your code says its answer is 9, then your code is wrong. Is it right?"
+        },
+        {
+            "start": 841.36,
+            "end": 867.14,
+            "text": "Secondly, if we pass only one number, then it will be wrong because you are asking for two numbers. Then you test whether you can pass three numbers or not. In this type of test, where you test a particular function or a particular part, it is called unit testing."
+        },
+        {
+            "start": 867.14,
+            "end": 888.48,
+            "text": "Now, this is also the work of level 3, sort of unit test. Now, your LLM agent will have a lot of tools. Suppose, you have 10 tools in your LLM. Now, some tools will be simple and some tools will be complex. What does it mean to say? Suppose, there is a tool called calculator. Now, calculator is a simple tool."
+        },
+        {
+            "start": 888.48,
+            "end": 912.85,
+            "text": "What is the problem? Calculator's work is to calculate. So, whatever you give it, it will calculate. But, there is a complex example. Suppose, there is a tool of resume parsing. Whose? Of resume parsing. What is its work? It takes PDF resume and converts you to JSON. So, this tool of yours is a very complex tool. It is a little complex tool because there is a lot of possibility of error in it. Means,"
+        },
+        {
+            "start": 912.85,
+            "end": 942.02,
+            "text": "First of all, we gave the PDF, whether we were able to read the PDF, whether the detail was extracted from the PDF, whether we were able to write it correctly in JSON, whether we were able to return it or not. This means that it was a bit of a complex work when compared to the calculator. So in level 3, you look at such complex tools or complex components and test them individually. What does it mean to test individually? Suppose this tool, resume parser, will be a function."
+        },
+        {
+            "start": 942.02,
+            "end": 969.01,
+            "text": "Like we made a program in which we parsed the resume. So you parse a resume and see its output. And after reading its output, you satisfy that yes, we sent 5-6 resumes in it. And we got the correct answer of 5-6 resumes. Means this component is working fine on its own. Means its unit testing is done. We don't know how it will work in the whole system. But this resume parsing tool is working fine on its own."
+        },
+        {
+            "start": 969.01,
+            "end": 998.29,
+            "text": "Now, this doesn't mean that the whole system is working fine. No. Let's assume that LLM made the call wrong, then what will this poor thing do? But, if everything is fine, then resume parsing at its core is working fine. What do we call this? Level 3. Means, test the single component, which is your complex component, test them. Means, in a way, do unit testing. Okay? Okay. The next thing comes. The next thing comes that you have tested this. Now, but who will test this? This one."
+        },
+        {
+            "start": 998.29,
+            "end": 1024.37,
+            "text": "Who will do the test? I have already told you to do this and that. It is a matter of course. You have seen the output, the trajectory, etc. Who will do it? We will sit and do it. My friend will come and do it. Who will do it? So 3-4 people can do it. The first thing is that you write the code for its testing. It means that everything will be deterministic. Suppose you have 5 tools."
+        },
+        {
+            "start": 1024.37,
+            "end": 1043.23,
+            "text": "Now, one tool is calculator. Now, the deterministic answer of calculator should come. It means that if someone is asking 2 plus 2 in the calculator, then only 4 should come. 6 cannot come. 3 cannot come. There is no possibility of being here and there. So, to test the calculator, write the function or code."
+        },
+        {
+            "start": 1043.23,
+            "end": 1068.05,
+            "text": "similarly, if you have some other deterministic tool like some sum tool then the answer for the sum tool should be the sum only and not the multiplication so to do all this, whatever is deterministic in which you know that apart from this, nothing else can happen we will test all these tools like this so you can write the code second, LLM as a judge"
+        },
+        {
+            "start": 1068.05,
+            "end": 1096.35,
+            "text": "Now let's talk about the resume parser. Do you want to test the resume parser? You will not be able to write the code to test the resume parser. How will you write the code to test the resume parser? It is a little non-deterministic. You can test the resume parser in its JSON format. You can test its JSON format with the code. Is this valid JSON or not? In the field we asked for, we must have asked for the name."
+        },
+        {
+            "start": 1096.35,
+            "end": 1118.83,
+            "text": "email extraction, phone number, are all these extracted or not? All these things can be done. But suppose there is a tool like who is Pratyush Narayan? Who is Pratyush Narayan? Now which code will be able to do its testing? Now which code will tell that this is correct? In which code will you write string parsing that if such a paragraph comes then it is correct and if such a paragraph comes then it is wrong? No."
+        },
+        {
+            "start": 1118.83,
+            "end": 1136.99,
+            "text": "It will be different. The more you run, the more you will get slightly different outputs. So who will test this? We will do it by ourselves. Give this to LLM. What should we tell LLM? This is a tool. Who is Pratyush Narayan? It is a web search tool. Do one thing. Test this web search tool."
+        },
+        {
+            "start": 1136.99,
+            "end": 1165.76,
+            "text": "and test this web search tool and tell us if it is working correctly or not and if it is working then tell us the accuracy so who will do all this? LLM as a judge means that which is not very deterministic for which you can't write code what code to write for web search for example we made tabily's web search now to test the web search code you will have to do web search again so that's all useless so in this you can judge LLM as a judge and third sometimes human review sometimes"
+        },
+        {
+            "start": 1165.76,
+            "end": 1194.08,
+            "text": "Human review, this also happens. Now, for example, trajectory testing. Now, who will do this? You do this or you do this. The most complex thing is that what is happening in the trajectory? So, this is done by humans. So, all three people can do it. Either you write the code to test, you tell an LLM to test my system or you do a human review. So, this was three levels of testing and three things, three people who test everything. Do you understand?"
+        },
+        {
+            "start": 1194.08,
+            "end": 1224.32,
+            "text": "Now let's talk about the last golden data set. What is this golden data set and how do we make it? Let's go. What does golden data set mean? When you make this whole system and first of all you have to think about the test cases. What does test cases mean? For example, you are making an AI agent of Zomato which works in customer support. You have to think about what can happen and what can this person do?"
+        },
+        {
+            "start": 1224.32,
+            "end": 1252.4,
+            "text": "What does it mean to say? What can happen in this? Some person can come and ask for a refund in somato. Some person can say cancel my order. Some person can say reschedule my order. Some person can complain. Or some person can say let us talk to some human. We will not talk to you. Anything can happen. Some person can come and ask you about python program. Anything can happen. How will you have to think about this test? What can happen?"
+        },
+        {
+            "start": 1252.4,
+            "end": 1280.9,
+            "text": "For example, if someone asks for a refund, then what will my AI agent do? AI agent means, when you open Zomato, you can see that chat with AI bot is the same LLM. Now he can call those tools. So when he asks for a refund, what will happen? You will write in the input that if someone is asking for a refund, then what will happen? Now for this, he will also have a lot of tools. It is possible that according to Zomato, the AI agent does not have permission to give a refund. Now it is possible that Zomato says that whenever you want to give a refund,"
+        },
+        {
+            "start": 1280.9,
+            "end": 1309.23,
+            "text": "then you will have to ask a human, you will have to ask a Zomato person. You can't give a refund yourself. So, it is possible that there are expected tools in it. For example, call human, call human or email human, anything, anything. And if a good result comes from there, then process it. What does it mean to process it? If a person is saying that we did not like the food, give a refund of 300 rupees. So, this person will call the human."
+        },
+        {
+            "start": 1309.23,
+            "end": 1334.51,
+            "text": "If call comes from a human, then he will refund. If not, then don't do it. So what is this? Your expected tools. Now, if someone made a mistake and asked for a refund, and he didn't call the human, he directly refused or gave a direct refund, then it is wrong. You will be wrong in that. That is why you have to take expected tools. According to me, these expected tools should be there. Expected arguments. This tool should be called."
+        },
+        {
+            "start": 1334.51,
+            "end": 1364.32,
+            "text": "What arguments should be called in the tool? When you call a human or send a message to a human, what message will you send to him? For example, if a person is asking for a refund, then you will send a message to the human that this person is asking for a refund. Look at his order ID. Now suppose if a person asks for a refund and you send a message to the human that this person wants to cancel, then it is wrong. He didn't want to cancel. So what argument are you passing in the tool? You will write that here. And finally, success check means the work that happened."
+        },
+        {
+            "start": 1364.32,
+            "end": 1392.59,
+            "text": "that did not happen, which was of level 1. That work did not happen, work did not happen. So by doing this, you make a lot of things like this, what do you call it? Golden data set means, my system should be like this according to me. Now, which person will evaluate this? Anyone, means either do code, or do your LLM, or sit as a human, it does not matter to anyone, but golden data set means that according to me, my system should work like this."
+        },
+        {
+            "start": 1392.59,
+            "end": 1414.21,
+            "text": "for these scenarios. Now in this, you can write 10 scenarios, you can write 10 such test cases, you can write 100, you can write 1000, you can write whatever you want, you can write 2, 3, whenever you are satisfied that we have covered everything. There is no one like Ante Rami who will do everything and think everything. No. But if you have a very simple system,"
+        },
+        {
+            "start": 1414.21,
+            "end": 1444.03,
+            "text": "then write 2 test case if you have Zomato AI agent then write 1000 test case if you are making Google AI agent then write 1 lakh test case whenever you are satisfied that now we have covered all the cases and all the cases are going on then stop making golden data set but in golden data set these 4 things are there input means what is happening what is the scenario input is not text input anything can happen any scenario can happen if you upload a photo in Zomato then what will happen don't know what will happen"
+        },
+        {
+            "start": 1444.03,
+            "end": 1460.46,
+            "text": "To solve expected tools, what are expected tools according to me? Expected argument, what should be the call in that tool? And success check means no work has been done. What do we call this? Golden data set. So this video covers the evaluation of AI agent."
+        },
+        {
+            "start": 1460.46,
+            "end": 1482.66,
+            "text": "In the next video, we will show you its readymade tools. You can also write by yourself. We will show you readymade tools that how to actually write this. When you make an AI agent, then what is to be done in the evaluation? What is to be done in step coding after that? The concept is the same. No one can ask you a question other than this. Thank you for watching. Let's meet in the next video."
+        }
+    ]
+}

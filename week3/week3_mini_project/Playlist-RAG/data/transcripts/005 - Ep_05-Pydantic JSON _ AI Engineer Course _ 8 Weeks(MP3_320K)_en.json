@@ -1,0 +1,509 @@
+{
+    "audio_file": "005 - Ep_05-Pydantic JSON _ AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2397.541,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 10.94,
+            "text": "Welcome kids to Day 5 of AI Engineer Series. Those who are joining for the first time, don't watch it from here. Watch it from Day 1 because we have noticed many times that many kids"
+        },
+        {
+            "start": 10.94,
+            "end": 37.41,
+            "text": "We will watch today's video and not the previous one. So no doubt about whether this should come in it or whether we should get Python. All the doubts in your mind have been answered in day 1 or in the intro episode. So it will happen that the dinner party is going on and you directly enter the main course time. You are saying, sister-in-law, serve tea. Tea time is over. So you should come to the dinner party from the beginning. So you watch it from the beginning. There is no problem. There are 4-5 episodes. So watch it from the beginning. There will be a flow. Let's go."
+        },
+        {
+            "start": 37.41,
+            "end": 65.52,
+            "text": "After today's episode, you will like to make a mini project which we will also give you in the homework. Those who will be able to do that homework, please try it. Those who will not be able to do it, we will do it and tell you tomorrow. After today's episode, you will be able to make a real world scenario by yourself. Because for so many days we have been just watching the trial and error. That we asked and got some answer. We were happy to see the answer. It won't seem that we are learning something or not. Watch today's episode. After that, a lot of fun will start."
+        },
+        {
+            "start": 65.52,
+            "end": 88.86,
+            "text": "So today's episode is on structured output. On what? Structured output. Okay. This whole episode revolves around this. In this, we will teach you about Pydantic and JSON. Now why is it important to learn about this? You will get to know in a while. After this, at the end of the episode, when you learn all this, we will give you a homework in which you will get to know"
+        },
+        {
+            "start": 88.86,
+            "end": 113.86,
+            "text": "You will have to make a resume parser for an HR. For whom? For HR. Now see, what is HR? How do you get a job? You upload your resume. Now some HR will go and download it. Then she will read it. Then she will see the job description. Then she will think to call her or not to call her, to let her stay, to call her after some time. There must be a variety of things. After today's episode, you will have to make a software or a program which"
+        },
+        {
+            "start": 113.86,
+            "end": 120.9,
+            "text": "take a resume. Resume can be done in any way. Either it can be a PDF or it can be Word. After that,"
+        },
+        {
+            "start": 120.9,
+            "end": 147.01,
+            "text": "HR will have to give a sample. What does sample mean? It means job requirement, which you call job description, which is written on the website. HR will give a job description that you need this and that, you should have this much experience, you should have this much internship, you should have Python in your skills, you should have anything. With these two things, your LLM will finally tell HR that what is the percent chance that this candidate is a good fit."
+        },
+        {
+            "start": 147.01,
+            "end": 175.09,
+            "text": "For example, if your LLM answers that this candidate is 82% good fit, then HR will call him. If LLM answers that no, no, no, he has a 38% match. 38% means what is needed in the job and the child you have is very different. So only 38% chance. HR will not call him. So this will be your homework. Anyway, we will talk about this later. But for now, let's start. Structured output or Pydantic or JSON reading and let's know why it will be needed. So let's start."
+        },
+        {
+            "start": 175.09,
+            "end": 194.72,
+            "text": "So, what we were doing till now is that we used to give a prompt to your LLM. Generally, what happens in ChatGPT is that you give a prompt."
+        },
+        {
+            "start": 194.72,
+            "end": 212.45,
+            "text": "Your prompt is a string. Generally, string means a paragraph. If you write in ChatGPT, then what do you write? In English language, we write a paragraph or a line. The response that you used to get, we have seen the response till now, response.choice.completion, we used to print the answer. That too was a string by chance."
+        },
+        {
+            "start": 212.45,
+            "end": 225.79,
+            "text": "meaning if you were asked how to write on machine learning then essay is a string or paragraph of English chat GPTB does the same when chat GPTB gives you something in response it gives you a paragraph which you can read"
+        },
+        {
+            "start": 225.79,
+            "end": 250.54,
+            "text": "Now, this thing is very good for humans. Meaning, if you are making an AI agent or if you are using ChatGPT on the website, if it is only for humans, it is very good for them. Because it is very easy for humans to read paragraphs. For me and you, it is very easy to read an English paragraph and we understand what it is. It is very easy for us. For whom? For humans. For computers,"
+        },
+        {
+            "start": 250.54,
+            "end": 279.5,
+            "text": "the same thing which is very easy for you or for me to understand the paragraph and take the information from it, this becomes very hard for the computer. In the computer or in general DSA, wherever the string comes, that thing becomes one of the hardest things to parse. Parsing means looking at it, reading it, understanding it and getting valuable information from it. This is one of the hard things for any computer program or any programmer."
+        },
+        {
+            "start": 279.5,
+            "end": 305.38,
+            "text": "topics or one of the hard things to do. Now, what did we say? As long as you are studying or we are studying, it is very easy. But when you make an AI agent, what were we doing till now? Till now, we used to print the response and read it. Till now, it was very good. But when you go to a company, when you make such an AI agent or such a tool, then you will not read it 90% of the cases. What will happen in 90% of the cases?"
+        },
+        {
+            "start": 305.38,
+            "end": 322.34,
+            "text": "Suppose you make an AI agent for some work. The output of that AI agent will go into some other code. It will be the responsibility of that code to read this output and take some decision from it."
+        },
+        {
+            "start": 322.34,
+            "end": 344.51,
+            "text": "Generally, in companies, it won't happen that you make an AI agent and its output is read by one person. Because this AI agent won't work once or five times a day. This AI agent will work 1 million times a day. How much? 1 million or 10 lakh times. Now, no human has the courage to read 10 lakh answers and remember the answers and understand them. That's why..."
+        },
+        {
+            "start": 344.51,
+            "end": 374.03,
+            "text": "In 90% of the scenarios, as we keep advancing, the output of LLM or GROK will go to some other code and the code will be responsible for taking some decision from this output. For example, when we talked about the resume, it is possible that you got some output. The responsibility of any other code can be in C++, Java, JavaScript, Go or any other code."
+        },
+        {
+            "start": 374.03,
+            "end": 394.27,
+            "text": "It will be his responsibility to read this output and take some decisions. Either tell me what is the percentage of the candidate or do something else. So it will be his responsibility. And if you leave this output in normal string form, like we just left it. What is response? It is string. For this code,"
+        },
+        {
+            "start": 394.27,
+            "end": 420.05,
+            "text": "it will be very very hard. Either the person who is writing this code, who consumes the output of LLM and does something with it, for this person, it will be very hard and this person will be very sad. Because we have already told that whatever people have done with DSA, string parsing is a very hard thing to do. Because it is very strange to parse things from paragraphs. We will explain this by giving an example."
+        },
+        {
+            "start": 420.05,
+            "end": 433.82,
+            "text": "Suppose you are making an AI agent for a customer complaint. For what? For a customer complaint. Suppose you are making it for an app and say, we get a lot of customer complaints. Let's assume it comes on email. On what?"
+        },
+        {
+            "start": 433.82,
+            "end": 461.9,
+            "text": "Now we have to pass this customer complaint to LLM and we have to categorize it in some other code. What kind of complaint is this? Is it an electronics complaint? Is it a food complaint? Is it anyone's complaint? So now let's assume that the customer will write the complaint in English. When we and you complain, we write it in normal English. Now let's assume that we have written hi by doing this."
+        },
+        {
+            "start": 461.9,
+            "end": 477.57,
+            "text": "My name is Pratyush. Or I bought an iPhone from your store. Or"
+        },
+        {
+            "start": 477.57,
+            "end": 506.9,
+            "text": "It stopped working. It stopped working. Let's say this is my complaint. It stopped working. Brother, my name is Pratyush. And let's buy an iPhone. It stopped working. And let's write what is my email. Let's say email is visible. But let's say it is visible in email. Please contact me. Please contact me on. Let's say abc at the rate gmail.com. What did you write? At the rate gmail.com. Let's say you gave your phone number. Here you wrote regards."
+        },
+        {
+            "start": 506.9,
+            "end": 536.18,
+            "text": "What did he write? Regards. And again he wrote his name. Pratyush. And he wrote his phone number. Okay. We write someone's phone number. 2155. Let's say it's a phone number. Okay. We don't want to write ours. That's why you wrote it here. Now that person is writing an email. He sent it to you. Where did he send this email? On your email ID. Where will this email ID go directly? Let's say it will go to LLM as a prompt. What will go as a prompt? So the email he wrote became a prompt for your LLM. Is that right? Okay."
+        },
+        {
+            "start": 536.21,
+            "end": 557.17,
+            "text": "Now, now, now, now assume that it is the responsibility of your LLM to extract the data of this user from this email. Now, this email is very big. There is something written here and there in the email. It is written in English. We and you immediately understood. If we give you this email and tell you to extract two or three things from it. From this, extract the name of that person. Extract his email."
+        },
+        {
+            "start": 557.17,
+            "end": 583.94,
+            "text": "find out his phone number if you have and find out his issue if we ask you to find out these four things it would be very easy for you you would read this email and you would ask to find out his name my name is Pratyush so this is his what is this? this is his name okay I bought an iPhone from your store it stopped working means there is an issue of electronics let's assume there is an issue of electronics so you would say the issue is of electronics"
+        },
+        {
+            "start": 583.94,
+            "end": 604.24,
+            "text": "please contact me on abc at the rate gmail.com. So they say, yes, this is his email. And while reading, they say, yes, this is his phone number. So for you, it is very easy. You read this email. Immediately, you got all the information by extracting. But, but, but, when you tell LLM, please extract this information."
+        },
+        {
+            "start": 604.24,
+            "end": 633.28,
+            "text": "So, the way it will extract and give you and the answer it will give you, it may not just give you these four things, it may give you additional things. Meaning, it may be that the response of your LLM is this. Sure, like what does Chat-JPT say? Chat-JPT acts before every answer, right? Yes, sure, sure, let me help you with that. Maybe it will say, sure, let me help you with this. Let me help you with this. It will say like this, let me help you with this. Name is, name is."
+        },
+        {
+            "start": 633.28,
+            "end": 652.72,
+            "text": "Let's say it's Pratyush. That's a good thing. The phone number is 82155. The email is so and so. The email is ABC or whatever. And the issue is electronics. Now your LLM will give you this output. Your LLM will give you this output."
+        },
+        {
+            "start": 652.72,
+            "end": 682.19,
+            "text": "Extracted the information. But this is also in string form. Now when you will send it forward. When you will send it forward on that code. The person who is consuming it. Now he will have to do some parsing on it again. Let's say he didn't want this. He didn't want this. He didn't want this. He didn't want this. He didn't want this. He didn't want this. He didn't want this. He didn't want this."
+        },
+        {
+            "start": 682.19,
+            "end": 709.89,
+            "text": "let's assume he has a name variable in which he just needs a name. He doesn't need this or that. He has to write a parsing algorithm on the output of your LLM. How will you write it? Let's assume you have a DSA problem. Now we give you this paragraph in the string. We tell you to find these four things and show them. So what will you do? It is possible that someone will find the name, match the name in the string."
+        },
+        {
+            "start": 709.89,
+            "end": 738.8,
+            "text": "Now after name, we have to check if it is correct or not. After that, we have to find the name of the student. After that, we have to find the phone number. We have to search the phone number. We have to find the phone number. We have to search the phone number. After that, we have to find the phone number. After that, we have to search the phone number. We have to find the phone number. After that, we have to search the phone number. After that, we have to search the phone number. After that, we have to search the phone number. After that, we have to search the phone number. After that, we have to search the phone number. After that, we have to search the phone number."
+        },
+        {
+            "start": 738.8,
+            "end": 768.37,
+            "text": "as a string. Your job is to extract these four things from this string and print them. Exactly these four things, neither too much nor too less. 95% of students don't know how to do this. Because there are many things in this. We are saying matching strings and parsing strings and extracting strings is one of the hardest things to do in a computer program as of today. So that's why this will be a problem. If you have made a good LLM, you have given a good response,"
+        },
+        {
+            "start": 768.37,
+            "end": 796.05,
+            "text": "But the person who will write this code, he will scold you that what did you give me? I mean, more than half the time it takes you to parse. We don't understand what is there and what is not. What program will we write next and what will we make next? Do you understand what the problem is? That's why you can't pass the output of the string as it is anywhere. When your end user or whatever you are reading is also a computer program, you can't pass it like this. That's why you can't do anything."
+        },
+        {
+            "start": 796.05,
+            "end": 813.36,
+            "text": "Structured output will have to be passed. Just passing the output will not work. This string-string game is only up to human LLM. The computer programs in the future cannot do it in string. They don't know how to do it in string. You will have to present a structured output there."
+        },
+        {
+            "start": 813.36,
+            "end": 839.06,
+            "text": "The four things that the person needs, name, email, phone number, issue, these four things you will have to pass. You will have to pass exactly this. You will not have to pass useless Ramayana Mahabharata. So this issue comes when you do such a development in the company and you pass it like this. So this is the reason why we are teaching it and why it is important to study. Did you understand? Let's go ahead and tell you what its solution is. Let's go."
+        },
+        {
+            "start": 839.25,
+            "end": 868.61,
+            "text": "Jason came to solve this structured output. Jason didn't come to solve this LLM. Jason has been around for a long time. But the problem was this. When there was no LLM, when you work in a company, it doesn't happen that the entire code of the company runs on your laptop. No, it doesn't happen like that. The company is so big that some computers are kept in America. Computer means server. Server means computer. Some computers are kept in America. Some are kept in India."
+        },
+        {
+            "start": 868.61,
+            "end": 897.09,
+            "text": "Some are in India, some are in Bombay, some are in Delhi. All of them have to talk to each other and all of them have to share data with each other. The format of sharing data is the same format which is called JSON. JSON means JavaScript Object Notation. What does it mean in simple words? What we just told you that if the data goes into a pure string, there will be a problem."
+        },
+        {
+            "start": 897.09,
+            "end": 917.68,
+            "text": "That is why JSON format is a widely used format for communication. It is easy to send in JSON format. What is JSON format? Just what I have just taught you, what were the four requirements above? You had a requirement of name and you had a requirement of email."
+        },
+        {
+            "start": 917.68,
+            "end": 946.98,
+            "text": "and your requirement was phone number and your requirement was issue. These were the four things required. There was no requirement for front and back. Okay. What is JSON format? If you make a JSON file, then it looks like this when you look at the file. A curly braces, a curly bracket. After that, the first thing you need is name. It became like this. Name should be in the form of string. So it became Pratyush. It became like this. It is over. Comma. What else do you need? Email."
+        },
+        {
+            "start": 946.98,
+            "end": 976.29,
+            "text": "Email is also of string format. We are just showing you that if you convert your data to JSON format, then how will it look like? abc at gmail.com. The next thing we needed was phone. What kind of phone? Let's assume it's of number format. After that, issue. Let's assume it's of string format. What will happen? Electronics. Your JSON is over."
+        },
+        {
+            "start": 976.29,
+            "end": 1005.71,
+            "text": "Curly bracket is closed. This format is called a JSON file. Why is it good? Why is it better than a string? Because extracting information from a code is so easy now. For JSON, you don't need to manually parse. You don't need to read the file line by line. No. For JSON, there is a lot of extractor written. What is written? Extractor is written."
+        },
+        {
+            "start": 1005.71,
+            "end": 1030.58,
+            "text": "You can use simple extractor. Extractor means library. It is a simple library. You will get the syntax anywhere. What you can do with library is simple. Assume the name of this JSON file is data file. What is data file? JSON file is so simple to parse that if you give JSON data file to someone, then with the help of JSON library, if he will do data file dot name,"
+        },
+        {
+            "start": 1030.58,
+            "end": 1041.73,
+            "text": "He will get directly Pratyush. He will get directly Pratyush. He will not have to search what is the name of this. If someone data file dot"
+        },
+        {
+            "start": 1041.73,
+            "end": 1069.26,
+            "text": "phone will get directly 82155 datafile.email will get directly abc at email.com so the person who needs all this it becomes easy for him to read because if you send in this format then there are libraries for json that person will write one line it is possible that person will just write this that person will just write that end phone is equal to suppose the file you send is datafile.phone"
+        },
+        {
+            "start": 1069.26,
+            "end": 1087.1,
+            "text": "One line will write what will come in his phone number 82155. In comparison, you sent him a very big string of 5-6 lines. Now he is reading the string, looking at it, understanding what his phone number will be. How much difference do you understand that sending a JSON file makes it so easy for the reader."
+        },
+        {
+            "start": 1087.1,
+            "end": 1113.36,
+            "text": "It is easy for a computer to write code. It is also easy for humans. You are also able to understand this, right? It is not that you are not able to understand. If someone shows you this, you will also know. If someone asks you what is a phone, you will quickly find the phone and tell that it is 82155. So JSON format is easy to read for humans and easy to read for computers. That is why it is widely and popular. It is not that there is only one way to send this. No, there are many ways. But"
+        },
+        {
+            "start": 1113.55,
+            "end": 1141.79,
+            "text": "Because it is such a convenient and simple way to use JSON file in such cases where you have to communicate and you have to tell things. What is JSON file? Let me tell you once again in Hindi. Suppose you are a watchman. You are standing in front of a watchman building. Your boss has told you that the name of the person who comes in the building and"
+        },
+        {
+            "start": 1141.79,
+            "end": 1171.86,
+            "text": "Note down the number plate of the car. As a watchman, you can also write a line in your diary that Pratyush came at 2 o'clock and 0XXO came from the DL car. You can also write a simple string. What you can do in your diary is that as soon as a car comes, you just note down two things. You note down the name Pratyush."
+        },
+        {
+            "start": 1171.86,
+            "end": 1201.86,
+            "text": "Pratyush, and number plate, number plate, anything, DLXE7338. You can also note like this. If you are noting like this, means you are writing a string in general language, that Pratyush ji came at 2 o'clock, this time he came by car number. This is general string, this is unstructured output. Okay? Okay? This is, this way you are noting, this is JSON output, or it is structured output. It is structured. It is easy to write, because you don't have to write that much. It is easy to read."
+        },
+        {
+            "start": 1201.86,
+            "end": 1230.83,
+            "text": "This type of output is called structured output. And this type of output is called unstructured output. It has no structure. You have made it. You can understand it. It would be difficult for someone else. Assume that you have written 100 lines in your diary and given it to the owner. Now the owner is asking what is this? What will we understand from this? In comparison, if you give such a structured output to your owner, then the owner will also understand better. Yes, it is fine. The name was Pratyush. The number plate was this. The name was this. The number plate was this. So this is the JSON format."
+        },
+        {
+            "start": 1230.99,
+            "end": 1238.72,
+            "text": "So what we will do is, whatever output we get from our LLM,"
+        },
+        {
+            "start": 1238.72,
+            "end": 1262.05,
+            "text": "We will change the output to JSON format. We will store it in JSON format and after that we will send it forward. As it is, we will not send the output of LLM here. It will be a problem. So this is what we were saying that it is important for you to understand why it is structured and why it is unstructured. But how will we do it? We don't know how to do it. We will use it for the same thing."
+        },
+        {
+            "start": 1262.05,
+            "end": 1288.83,
+            "text": "Pydantic is a library in which you can tell your program that we need these four things, we need this, this, this, this, these four things. Your LLM will give any response, no matter how many stories your LLM has made in the beginning, the final response that it will have, it will fill these four things. We will convert these four things into JSON format and we will also read it in the last that what is JSON. Let's move ahead, let's talk a little about Pydantic. Let's go."
+        },
+        {
+            "start": 1288.83,
+            "end": 1318.56,
+            "text": "So, what is Pydantic? Pydantic is a way to tell your program or whatever you are writing about LLM that what do we need? For example, right now you know that we need three things Name, Email and Issue But how will we tell them? There should be some way to tell them that we need these three things To tell our output, to tell LLM that don't make your output a story Give us a JSON format of the same type So, how do we tell them? Look, there is a library called Pydantic So, first of all, what do we do? From Pydantic"
+        },
+        {
+            "start": 1318.56,
+            "end": 1345.5,
+            "text": "what? from pydantic import there is a name of the library which is called base model base model means this is my base model we need these four things if we are making a customer complaint then it is possible that he has given a lot of things he has written his father's name we don't need his father's name we have written his Aadhaar number we don't need his Aadhaar number we need his name, email and his category category means issue category"
+        },
+        {
+            "start": 1345.5,
+            "end": 1363.28,
+            "text": "Apart from this, no matter how much money is written, we don't want it, we don't want to pass it forward. For this, we make a class. Assume that the name of the class is ticket. Assume that you are solving the ticket of the customer complaint. Every email is a ticket for you. Now in that ticket, we say that this is my base model."
+        },
+        {
+            "start": 1363.54,
+            "end": 1390.54,
+            "text": "This is my base model. After this, whatever you want, write it down. And what type of things are those? Is it string? If we talk about name, then name is string. If we talk about email, then email is also string. If we talk about phone number, then phone number can be integer. What will we say? We need three things. We need name, which is of string type. And we need email, which is of string type. And we need..."
+        },
+        {
+            "start": 1390.54,
+            "end": 1419.55,
+            "text": "What do we need? Category, which is string type. We need these three things. Apart from this, we don't need any other information. Okay? So, you are telling your program that we need this. Okay, this is done. You have made a class. How do we use it in the LLM response? After this, we make a schema. What does schema mean? A system. We don't know the meaning of English. Let's see the meaning of English. We want to tell you the literal meaning of schema."
+        },
+        {
+            "start": 1419.55,
+            "end": 1449.6,
+            "text": "We know it like this. Schema means a framework. It's a system. It's a framework. That we want this. So after schema, you write ticket. Don't worry about syntax. Even we don't know it. Syntax will be remembered gradually. After that, model. Model. JSON. Schema. What? Model. JSON. Schema. This has become a schema. This schema means this has become a framework. Of these three things. Of these three things. Is it right? Okay."
+        },
+        {
+            "start": 1449.6,
+            "end": 1469.92,
+            "text": "Now you have to tell him the response format. What will you have to tell him? Response format. You have to tell him that your response format should be. Response format is equal to. What should it be? After this you have to write the type of it. It should be. What should it be?"
+        },
+        {
+            "start": 1469.92,
+            "end": 1498.91,
+            "text": "It should be a JSON object. It should be a JSON object. It means, what we showed you in curly braces, where it was written like this, name this, name that. So, the alien will understand that whatever response we want to give, we don't want to give it in a string. We want to give it in a JSON format. In which? We want to give it in a JSON format. And, what should happen in a JSON format? These things written in the schema, these three things written, this should happen. What should happen? This should happen. Okay."
+        },
+        {
+            "start": 1498.91,
+            "end": 1528.46,
+            "text": "After that, you will write a system prompt. What will you write? System prompt. Did you understand system role? If you have to tell LLM something, that we want this. Did you see? You had to tell LLM that you are my manager or you are my girlfriend. Behave in that way. So, this is also a behavior. You are telling LLM that your behavior should be this. For that, we will write one prompt which will be system prompt. How will we write? We will write a message system message"
+        },
+        {
+            "start": 1528.46,
+            "end": 1557.62,
+            "text": "System is equal to, what will be its role? Its role will be system. What will be its role? System. Okay. And its content, what will be its content? We will make a variable whose name will be system prompt. What will be its name? System prompt. Now what will we give in system prompt? Whatever you have to tell in system prompt, you will write it. System."
+        },
+        {
+            "start": 1557.71,
+            "end": 1588.1,
+            "text": "Prompt. System prompt is equal to. What will we say in system prompt? We will use this F string. F. 1, 2, 3. We will give 3 quotations. And we will say return output in JSON format. In JSON format. Matching. Matching this schema. This schema. Which schema?"
+        },
+        {
+            "start": 1588.1,
+            "end": 1615.81,
+            "text": "Write your schema variable in curly braces. And close these three quotes. In this way, when you have to enter a variable in a text prompt, that brother, give it in the schema. Which schema? This schema, the variable schema. What happened to you? This is your system prompt. And what happened to your message system? It will give your system prompt to your LLM as a prompt. After this, everything will remain the same. What will we do?"
+        },
+        {
+            "start": 1615.81,
+            "end": 1643.23,
+            "text": "Now whatever you have to write in the main prompt, we will make a text. Now we will show you in the code. We will make a text. We will write a complaint in the text. What was the complaint? Hello, my name is Pratyush. Buy me an iPhone. My phone is broken. Whatever it is, we will write it in the text. What will we say in our prompt? Extract user information from this text. What will we say in the prompt? Text. After that, we will make a normal message."
+        },
+        {
+            "start": 1643.23,
+            "end": 1668.7,
+            "text": "which we make, what will be its role? its role will be user and its role will be user because it is a normal prompt and what will be its content? its content will be the same as it used to be after that we will make a messages array and in that both things, first our system prompt which will pass our message to the system after that"
+        },
+        {
+            "start": 1668.7,
+            "end": 1686.05,
+            "text": "We will pass a normal message and send this message in our response. After this, we will see how your response looks like. After this, your response will appear in JSON format. Then we will show you how to change that JSON format into a variable."
+        },
+        {
+            "start": 1686.05,
+            "end": 1710.74,
+            "text": "It's a three-line game. As I said, JSON has a lot of libraries. You don't have to think too much about it. It's a straightforward syntax. You will slowly remember it. So, what does this entire system ensure? That the output of your LLM is in which format? It should be in JSON format. And what should be the schema or framework of JSON format? Whatever you put in your ticket or in your schema."
+        },
+        {
+            "start": 1710.74,
+            "end": 1740.32,
+            "text": "So this is a complete system. Let's code and show you. It will be more understandable and fun. Come on, we will start. Now we are in day 4. So the same process will remain. How will the folder of day 4 be made? uvinit day 4. Till now, we think that you should know all these things. You must have learned. Okay. We did CD day 4. After that, what happens? We set the virtual environment. How did we set? uvvenv dash dash python 3.11 Some people were saying that why to use the old version? It doesn't matter that much. After 3, everything is fine. Okay."
+        },
+        {
+            "start": 1740.32,
+            "end": 1768.56,
+            "text": "After that, activate VENV by activating VENV scripts. Now, what we will do is, we will copy and paste the same code that we wrote on day 1. You will not think that we have written something new every time. It is slowly being made. It is an iterative process. Once you write the code, it will be made on it. We will not write something separately. We have separated it. We have made its file jsonpedantic.py and we have made it like this."
+        },
+        {
+            "start": 1768.62,
+            "end": 1786.93,
+            "text": "Now let's start. What are you making now? You are making a ticket management system. So what will we do? We will write that the prompt will change. Now we will write the text first. Text means what the user has said. What is the user's complaint? So here we will write some random text. Hello, my name is Pratyush."
+        },
+        {
+            "start": 1786.93,
+            "end": 1810.38,
+            "text": "Purchased iPhone which is stopped working. So the customer can write any complaint. And the customer can include any details in his complaint. He will not ask you anything. If he wants to do anything. See here it is written that my address is Delhi. You don't need his address. He wrote it. He wrote it. That my address is Delhi. He can write that my father's name is so and so Kumar. He will also write that. He will write whatever he wants. Okay."
+        },
+        {
+            "start": 1810.42,
+            "end": 1826.06,
+            "text": "so you can't limit it to just tell us your name and this and that, no, it's his mind, he will write anything, he will write whatever he wants, okay, we have written a text, now let's change our prompt a little, see in the prompt you have to tell your llm that this is a ticket,"
+        },
+        {
+            "start": 1826.06,
+            "end": 1855.86,
+            "text": "So how do we write the information by extracting from this? You have to use the string f. So what happens in this is that when we print, if you want to include a variable in a string, then what do you do? f, after that inverted comma, double comma, three times. Here we made a mistake, not single, not single. Double inverted comma, you have to do it three times and close it. See, we will do it again. So you write prompt is equal to small f. This means f type strings are called in Python. So f, after f,"
+        },
+        {
+            "start": 1855.86,
+            "end": 1878.7,
+            "text": "Open 3 inverted commas and close 3 inverted commas. Now write in the prompt that this is a customer ticket and please extract the personal information and provide it to me. So we will write that this is a customer ticket. Please extract something something. What will you write? Please extract the personal information. Correct. And from this."
+        },
+        {
+            "start": 1878.7,
+            "end": 1907.66,
+            "text": "Please extract the portfolio information for this. Okay. Now, what does this mean? This is the text. So, you can give a variable in the curly bracket. So, what will be the full meaning of this? This will take the whole text to LLM. This is it. Do it with this. Now, see, we will print the answer and show you. What will it print? See the answer. Now, let's run it. To run it, yes, before running it, you will have to include the libraries. We had not done the library. Do uv add grok. We used to do grok. We also used to do python.env for env and"
+        },
+        {
+            "start": 1907.66,
+            "end": 1925.92,
+            "text": "For now, you will need pydantic as well. So after uv add, you can write whatever you want. Done. Now run your code. How? Python and whatever you have written, jsonpydantic.py, then it will run. Now see what it will say after running. See. Yes, now see."
+        },
+        {
+            "start": 1925.92,
+            "end": 1944.53,
+            "text": "Now see here, we have given things, not that we haven't given, but here is the personal information. So we had said that the one who makes the story, and see we have put star before the name, we have put star before the name, we have put star before the name, so we have put. Now we will increase the temperature, what happens by increasing the temperature? You will get a different type, see what will happen."
+        },
+        {
+            "start": 1944.53,
+            "end": 1961.73,
+            "text": "Now see, here is the person. Now what is the name? Two stars and two stars in front. Now if someone goes to parse this, then he will be worried that what is it? 1, 2, 3, 4. So he gave information but in an unstructured way he is giving information to you which you cannot send. Now we will"
+        },
+        {
+            "start": 1961.73,
+            "end": 1985.17,
+            "text": "We will use something that we have read. What will we use? Pydantic. To tell it that don't give us such information. We need information in JSON format and in this schema. From which schema? So first of all, what will we import from Pydantic? Base model. Base model means that this is my base. We need these things. Don't give us things other than this. Please keep us away from it. You can read that yourself."
+        },
+        {
+            "start": 1985.17,
+            "end": 2008.53,
+            "text": "First of all, we will create a class named TICKET. In TICKET, whatever you need, whatever fields you need, and what is the data type of those fields, we have to tell you that we need three things. We need name, email, and issue. Apart from this, we don't need anything else. After this, what will we do? We will make a schema. If we make a schema, then what will we do in the schema? In the schema, we will write that TICKET"
+        },
+        {
+            "start": 2008.53,
+            "end": 2024.59,
+            "text": ".ticket.modeljson"
+        },
+        {
+            "start": 2024.59,
+            "end": 2052.58,
+            "text": "After that, what will we make? After that, we will make a response type. We said response type. What should be the response type? It should be JSON. We will say response format. Response format is equal to. In this, we will write in curly brace that its type should be a JSON object. What should it be? It should be a JSON object. This code that we are writing, there are many mistakes in it. Slowly see how we will solve the error. There is a mistake in it. Some people know it. Some people may not know it. No problem. Keep watching."
+        },
+        {
+            "start": 2052.58,
+            "end": 2066.35,
+            "text": "After that, we will write system prompt. System prompt means we have to tell it how you will behave. We will give f string in it. And we will call it our system prompt. Listen, extract whatever information you want to give us."
+        },
+        {
+            "start": 2066.35,
+            "end": 2095.06,
+            "text": "and give us in JSON format, under this schema, don't make a schema from your mind. This schema means that these three things are required, no other things are required. So we say extract and return strictly based on this schema. Which schema? Schema writes its variable in curly braces. So your system prompt is ready. Make a message of your system. What will happen in it? Its role will be system. Its content will be its system prompt. It will be good."
+        },
+        {
+            "start": 2095.15,
+            "end": 2116.3,
+            "text": "Now I think everything is done. Now we will add the message system in the messages list of the main message. So in the messages string, we will add the messages system before the main message. So we will send a system prompt in this first. After that, whatever goes will go. Now."
+        },
+        {
+            "start": 2116.5,
+            "end": 2146.35,
+            "text": "We will pass the response format in our client chat when it is completed. What will we pass? Response format is equal to response format. Now it will understand that my response is going to be in this format. Now see the mistake has started. It is saying ticket has no attribute model json schema. So think for some time. What mistake did you make? It is saying that the class ticket we made does not have model json schema. So the schema you made is wrong. Why is it wrong? See. Go up for some time."
+        },
+        {
+            "start": 2146.35,
+            "end": 2166.05,
+            "text": "Think about what is wrong in this. After class ticket, you have to write the base model in the bracket. Why did you import the base model? You have to write it in the class ticket. After class ticket, make the base model by giving the bracket. This is the work of error. Now it will be understood. Now see one more interesting error."
+        },
+        {
+            "start": 2166.05,
+            "end": 2186.08,
+            "text": "What is he saying? The last line of the error. Messages must contain the word JSON in some form to use response format. The system prompt that we have written, in the system prompt, we have not said to give it in JSON format. We have said to extract it and give it. You will have to write in the system prompt that we want JSON."
+        },
+        {
+            "start": 2186.08,
+            "end": 2210.27,
+            "text": "Response format is to tell it that this should happen. In system prompt, you will have to write and give me a JSON output. Only then LLM will understand. System prompt tells it to give JSON format. Response format, you pass it in the parameter that brother, give it in the form of JSON object. So JSON should come somewhere in your system prompt or in your messages, in your user prompt."
+        },
+        {
+            "start": 2210.27,
+            "end": 2237.86,
+            "text": "Now see, everything is fine. This is a structure information. This is called a JSON object. Name, email, issue. Look carefully. In your text, we have some more things. See, in your text, it is written, my address is Delhi. The address has not been returned because the address is not in your ticket, not in your schema. In this, we have written, I broke up with my girlfriend Sheetal. That too will be ignored because the girlfriend's name has not been asked. Only three things have been asked. In that, whatever Ramayana he will write,"
+        },
+        {
+            "start": 2237.86,
+            "end": 2251.58,
+            "text": "Nothing will be different in this. Now see how to read this. This is the adjacent object. How will the next person read the next code? As I said, it is very easy. You don't have to do anything. Let's print it here and read it."
+        },
+        {
+            "start": 2251.58,
+            "end": 2278.13,
+            "text": "First of all, what will we do? Import json. What will we do? Import json. Import json is done. Raw json. This is a raw json. So raw json is equal to answer. Whatever answer is printed, it is called raw json. This is raw. After that, make a data file of this. How? JSON.loads and pass raw json in loads. This json has a library only. I told you that json has a library of everything to do something separately. It is available. Now,"
+        },
+        {
+            "start": 2278.13,
+            "end": 2304.7,
+            "text": "small ticket is equal to, in your ticket class, double pointer, data, data file should be written, data is also wrong, double pointer, whatever data file you have made, in which you have loaded raw JSON, write that. Now, you can print ticket.name, ticket.email, ticket.issue, whatever field is in your JSON, you can print it line by line. This is wrong because, what should have happened in line number 66? Data file, because your data file is the name of the variable, not data."
+        },
+        {
+            "start": 2304.7,
+            "end": 2314.98,
+            "text": "See, it is wrong. It is saying that the data is not defined. So, go and file the data. Now, see how easily these three things will be printed. See how easily they are printed."
+        },
+        {
+            "start": 2314.98,
+            "end": 2342.21,
+            "text": "See, the print is done. See below. Pratyush, email, iPhone not working. Did you understand everything? So in this way, if we pass this, then the next one can read it by doing this. Or you can pass it here. Make it easier for him. Pass the things he wants directly from here. So see what happened. It is said that how to make the output of your LLM structured so that it is easy for people and computers. Now we will explain you the homework."
+        },
+        {
+            "start": 2342.21,
+            "end": 2370.32,
+            "text": "If it's done, then it's okay. If it's not done, then it's okay. We will explain it to you tomorrow. This is a kind of mini project. You have to take a resume in PDF or Word. You have to read it with file handling. HR will give you a list. What will HR give you? Many things can be written in it. HR will give you a list of experience. It will give you a list of required. Experience, 2 years. Skills, Python, C++, Java, JavaScript. One of these. Projects, you need such and such project. Machine learning project. HR will give you. You?"
+        },
+        {
+            "start": 2370.32,
+            "end": 2396.62,
+            "text": "you will have to extract these things from the resume. Let's see in the resume, there is a section of experience, there is a section of skill. You have to extract these things. You have to match them with the list of HR and you have to get a percentage. That means you say that okay, this person's 70% is matching with your required. The rest is not matching. So try to make this. It will be a very interesting project. And see you in the next lecture. Thank you very much."
+        }
+    ]
+}

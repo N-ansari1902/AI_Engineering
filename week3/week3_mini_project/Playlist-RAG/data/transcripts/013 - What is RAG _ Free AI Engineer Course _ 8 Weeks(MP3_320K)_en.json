@@ -1,0 +1,344 @@
+{
+    "audio_file": "013 - What is RAG _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1737.541,
+    "segments": [
+        {
+            "start": 0.66,
+            "end": 19.52,
+            "text": "If you go to chat GPT and ask him how many subscribers he has then he will tell you that he has 83,000 subscribers. If you ask him how many subscribers he has on Instagram then he will tell you that he has 200,000 subscribers. But if you ask him in the same chat GPT that which company does Pratyush Narayan wear underwear he will not tell you."
+        },
+        {
+            "start": 19.52,
+            "end": 47.07,
+            "text": "He will guess, LLM never says that he doesn't know. He will guess and tell that he is a smart guy, but he will not tell clearly or give correct information. Why is this happening? Same chart GPT, same Pratyush Narayan, everything is the same. This is happening because your first question that how many subscribers are there? That is public information, we cannot hide it. We will not hide that I have so many subscribers on YouTube. No, it is available on the internet. You can also go and see it in today's Ritmo. That is why he will tell."
+        },
+        {
+            "start": 47.07,
+            "end": 61.52,
+            "text": "The second question is my personal information. We don't know which brand we are wearing on the internet. That's why ChatGPT doesn't know. To solve this exact problem, RAG is made. RAG means Retrieval Augmented Generation."
+        },
+        {
+            "start": 61.58,
+            "end": 87.1,
+            "text": "It's not as complex as it sounds. It's a very simple and small thing. But it's a very important thing. And you have entered week 3. Now your real learning will start. Till now you were warming up that you have learned LLM, you have done call, you have done DIM. Now you are learning real things that are really used and asked in interviews. So what happened to this problem? What happened?"
+        },
+        {
+            "start": 87.1,
+            "end": 114.58,
+            "text": "In 2022, ChatGPT was released. It was very magical at that time. It used to do all the code. It used to understand all the bugs. So the software companies of the company said, wow, call ChatGPT and put him in our company. They said, okay sir, put him. Now they started asking ChatGPT, listen, there is a bug here. This service is not working. So they saw that ChatGPT gave a strange answer. It means he is saying something completely wrong. It is possible that this will be wrong."
+        },
+        {
+            "start": 114.58,
+            "end": 133.14,
+            "text": "So no one understood. It took some time. Gradually it started spreading that ChatGPT does general code. If you ask it to write binary search, it will write it immediately. When we ask that this feature is not working in my company, then it makes something from its own mind. Only then did we understand."
+        },
+        {
+            "start": 133.14,
+            "end": 158.82,
+            "text": "For example, the company Akamai. The code and software of Akamai, how does it work? How does it work? How does it work? It is not available on the internet. No one has put it on the internet. No. Only those who work in Akamai know that. What does Amazon do? Amazon's website is visible on the internet. But how was Amazon's website made? What is the coding in it? It is not available on the internet. It is available on Amazon's internal."
+        },
+        {
+            "start": 158.82,
+            "end": 186.43,
+            "text": "then everyone will understand that the internal knowledge of the company will never be known to ChatGPT, Claude or Gemini. Because they are trained on internet data. Your personal information, Akamai's personal code is not trained on ChatGPT. It will never give the correct answer. And what is more terrifying than that is that it was not giving the correct answer. It was giving the wrong answer thinking that this might have gone wrong."
+        },
+        {
+            "start": 186.43,
+            "end": 214.58,
+            "text": "So the best solution for this problem is RAG. The best solution for this problem and the simplest solution is RAG. Now what is RAG in simple words? What is the full form of RAG? The full form of RAG is R for retrieval. What is R for? Retrieval. What is A for? Augmented. A for is augmented. And what is G for? Generation. What is G for? Generation."
+        },
+        {
+            "start": 214.64,
+            "end": 234.37,
+            "text": "In Hindi, it means that you have an LLM and you ask him a question. If the question is publicly available in the knowledge that how many subscribers this channel has, he will tell you immediately. If that information is not publicly available,"
+        },
+        {
+            "start": 234.37,
+            "end": 253.55,
+            "text": "If that information is a personal information of someone, an internal information of a company or a personal information of a person, then you have to give them some additional knowledge or additional information. They can read that information and give you an answer. For example,"
+        },
+        {
+            "start": 253.78,
+            "end": 270.13,
+            "text": "if you ask him that chat GPT tell me one thing will I get a job or not then chat GPT can't tell you because he doesn't know anything about you you are not a public figure so he doesn't know anything about you yes if you give him your resume"
+        },
+        {
+            "start": 270.13,
+            "end": 290.48,
+            "text": "He can read it and tell you whether you will get a job or not. He can read your resume and tell you whether you will get a job or not. So this is what happens. When you ask an LLM a question which he is not aware of, you give him some additional information."
+        },
+        {
+            "start": 290.48,
+            "end": 319.79,
+            "text": "After reading that information, LLM will give you the answer. In simple words, this is the meaning of retrieval augmented generation. So don't worry after listening to this. There is no problem if you don't understand English. No one can understand. Okay. In other words, we were talking about what is the meaning of retrieval, what is the meaning of augmented generation. These are all things. But at its core, what is the meaning of rack? Tell him something. He will read it and give you the answer. In simple words, this is the meaning. Let's move ahead. Let's open it slowly. What happened? How did it happen?"
+        },
+        {
+            "start": 320.34,
+            "end": 343.84,
+            "text": "So now when this problem came, what was the problem? That you will have to tell LLM something about internal information from the beginning. Then it spread that how to do this? It is a problem, how to solve it? So someone came first and said that do one thing, tell in system prompt. What should I tell? Tell the brother in system prompt in the beginning. That means whatever you have to ask, you know that there is something internal."
+        },
+        {
+            "start": 343.84,
+            "end": 358.88,
+            "text": "system problem, two lines in system problem, so he will read it and answer. So for this, there was a clap, that wow, this is very groundbreaking, now tell us the system problem. But then the problem started, that the engineers started saying that what amazing thing are you saying, what does Amazon do?"
+        },
+        {
+            "start": 358.88,
+            "end": 383.36,
+            "text": "How can we explain this in 10 lines in a system prompt? If someone asks you what does Google do? You can say that Google searches but what does Google do internally? What is its architecture? What is its distribution? If someone asks you to explain this in 10 lines, then this is a crazy thing. If someone asks you to explain this in 10 lines, then this is a crazy thing. If someone asks you to explain this in 10 lines, then this is a crazy thing. If someone asks you to explain this in 10 lines, then this is a crazy thing. If someone asks you to explain this in 10 lines, then this is a crazy thing."
+        },
+        {
+            "start": 383.36,
+            "end": 410.16,
+            "text": "You can say that you are studying from this college, my C.G.P. is the same, this can be said. If someone tells you to do one thing, tell your entire resume in system problem or your educational journey from you till now, from LKG to B.Tech 2nd year, tell everyone in 5 lines in system problem, then this is useless. So I said that no, this will not work, it will be made in small things. This will not work in big problems when there is a lot of information."
+        },
+        {
+            "start": 410.16,
+            "end": 437.14,
+            "text": "It can't be made in System Prom. Think of something else. Okay, it can't be made in System Prom. So, let's do one thing. Make a big PDF. Make a big PDF file. In that, write everything you know. Meaning, suppose someone is working in Akamai. Someone said to make a PDF in Akamai. Name it Akamai PDF. Whatever you know about Akamai, how it works, where it works, in which office it works, in which country, write everything in PDF."
+        },
+        {
+            "start": 437.14,
+            "end": 465.31,
+            "text": "So he said, wow, okay, let's write it in PDF. And LLM will tell you to read this PDF. Just like we did in the resume project. Whatever you know is written in your resume. Upload the resume. LLM reads that resume and gives you the answer. So this went on for a long time. Yes, this is the solution to this. Now this works. What was the problem in this? Now this PDF became very big. This PDF became very big."
+        },
+        {
+            "start": 465.31,
+            "end": 494.45,
+            "text": "And it didn't grow. We got a lot of PDFs like this. Why did we get a lot of PDFs like this? Because when you try to write the data of a big company in one place, it will not move in one PDF. First of all, the PDF will be of one million line. There will be a hundred types of PDFs like this. So now tell me one thing. Suppose you are working in Akamai and you have been given an LN. You have to ask him that this is not going on."
+        },
+        {
+            "start": 494.45,
+            "end": 505.95,
+            "text": "Now we have to know what to do with that LLM. The knowledge base which is made up of thousands of PDFs is called knowledge base. It is a document in any company."
+        },
+        {
+            "start": 505.95,
+            "end": 534.37,
+            "text": "People have been making documents for 20 years. What happens is that if you work on something, different types of documents are made. Architecture document is made. Software design document is made. Implementation document is made. Coding document is made. Testing document is made. The document of how to use it is made. And thousands of people have been making such documents for 20 years. There will be lakhs of documents in Akamai. So someone said that uploading lakhs of documents is one thing. LLM will read lakhs of documents."
+        },
+        {
+            "start": 534.37,
+            "end": 563.89,
+            "text": "In this, the whole token of LLM will be finished. Do you know what is token price? The more data LLM has to consume or the more data LLM has to write, the more the token will burn. Someone said that if this lakh of PDFs are uploaded and LLM comes to read them, LLM is reading them on every question, then LLM will not work for more than a day. More than the profit of your company, the bill of LLM will come. The bill of 2-3 crore rupees will come every month. Someone said that this PDF"
+        },
+        {
+            "start": 563.89,
+            "end": 593.89,
+            "text": "In small problems, it is fine. If you want to get your resume read, then upload it. If you want to get your hospital bill read, then upload it. It goes on till there. But in big tasks, you go and try it yourself. Today, what do you do? Make an Excel file. What do you make? Make an Excel file. Keep 50000 rows in it. Okay. And 200 columns. And try to upload it in ChatGPT. It will tell you that your prompt is very big. Your prompt is too long. What is it? Too long. Because if you read such a big document, the token will burn. It will end your day's usage."
+        },
+        {
+            "start": 593.89,
+            "end": 622.38,
+            "text": "Someone said that it will work for small problems. Even now, it won't work in big companies. PDF can't be uploaded anywhere. He said okay. Now, another trick came from this. Do one thing. Do retrieval. What do you do? Retrieval. What does retrieval mean? Taking things. Taking, removing things. Someone said do one thing. Let LLM be there. Make a software. What should I make? Make a software. He said what else to do?"
+        },
+        {
+            "start": 622.38,
+            "end": 651.38,
+            "text": "The work of the software is that your knowledge base is a pdf and the retrieval software will first look at your question that what question are you asking? Suppose you are asking how to play cricket?"
+        },
+        {
+            "start": 651.38,
+            "end": 677.98,
+            "text": "What you will do is, you will find these keywords in your knowledge base. Which keywords? Cricket became a keyword. Play became a keyword. To became a keyword. How became a keyword. Meaning, you will find all the keywords in your knowledge base. All the keywords that match with your knowledge base, they will pick up all the lines. What are those lines?"
+        },
+        {
+            "start": 677.98,
+            "end": 703.73,
+            "text": "Suppose your knowledge base has different types of information. It has information about cricket, football, and also about khokho. Earlier when you asked LLM how to play cricket, he would have read the entire PDF and answered you. It would have been a waste of time. If someone asked you to write a software, he would have asked you what software to write. The user is asking how to play cricket."
+        },
+        {
+            "start": 703.73,
+            "end": 732.8,
+            "text": "Let's say this is all written in a chapter. Let's say there is a football chapter and a cricket chapter. Let's say if any chapter matches with this keyword, cricket, then take out that chapter and keep it in one place. Now this information which is very small, give it to your LLM. LLM will just read this small information and give you the answer."
+        },
+        {
+            "start": 732.8,
+            "end": 762.77,
+            "text": "In simple words, this was the first iteration of RAB. This doesn't happen in today's date. But this was the first iteration of RAB because what are you doing in this? First of all, you are making a knowledge base in this. Now that knowledge base can be anything. It can be PDF, it can be JSON file, it can be dictionary, it can be anything. After that, when the user asks a question, then not LLM, but some other software retrieves it. What does it retrieve?"
+        },
+        {
+            "start": 762.77,
+            "end": 785.9,
+            "text": "It retrieves relevant information. What does it do? Relevant information. Because in knowledge base, there is a lot of information written. What is relevant information? Which chapter is relevant to the question? Then it will say that there is only one chapter in cricket and that is relevant. Okay. Where does this relevant information go? It goes to LLM as a context. This is called context. Do you understand what context means in Hindi?"
+        },
+        {
+            "start": 785.9,
+            "end": 815.58,
+            "text": "What is the context of this? So this as a context goes to LLM. LLM reads this context and gives you the answer. What is this? This is the first iteration of RAG. This is the first iteration of RAG. When RAG was made, it was like this. That is why RAG is called retrieval augmented generation. Meaning, retrieve the information. Give it to LLM. LLM reads it"
+        },
+        {
+            "start": 815.58,
+            "end": 844.96,
+            "text": "will generate your answer. That's why RAC is called Retrieval Augmented Generation. So what was this? It was the first iteration of RAC. But there are a lot of problems in this. The more you can't think about it, the more problems it is going to have. We will tell you what problems are going to happen when we go into code. In today's date, what is used in today's date? The retrieval software. What is retrieval software? This has changed. How has it changed? And"
+        },
+        {
+            "start": 844.96,
+            "end": 852.56,
+            "text": "The way to store this knowledge base has also changed."
+        },
+        {
+            "start": 852.56,
+            "end": 877.5,
+            "text": "This is called vector DB. You must have heard somewhere in the real world that this vector DB. When we were in day 1, we went to one place. What was its name? Quadrant DB. We told you that this is vector DB. It will be useful. Register it and keep it. What is used for this subject? Vector DB. We will go into that slowly. But it is important to understand that what is rag in simple words? So rag in simple words is that there is a knowledge."
+        },
+        {
+            "start": 877.5,
+            "end": 904.72,
+            "text": "retrieve the question and give it to LLM, LLM will read it and it will generate the answer, retrieval augmented generation. Now in today's class, forget about vector DB, embedding, everything will be forgotten, everything will be done slowly but in today's date, we will show you this first iteration rag in code and we will also tell you what is the problem in it, there are many problems in it, if there is no problem, then this is what happens, vector DB will not go mad, vector DB is made, if there is no problem, then it will keep running here."
+        },
+        {
+            "start": 904.72,
+            "end": 934.93,
+            "text": "There are a lot of problems in this, even very small and big problems. Let's go to the code and we will tell you how to code this. Come to the code, now we will show you how to code this. We will tell you how the first iteration rag used to look like. So make a week 3 folder, make a day 11 rag, make a UV init, make a UV add grok etc. We will not waste time in that. So this is a skeleton, this is what we were using. Okay. So first of all, let's make a LLM function. Ask LLM as we make it again and again."
+        },
+        {
+            "start": 934.93,
+            "end": 964.59,
+            "text": "So what have we made? We have made Ask LLM. There will be a question in it and it will answer that question. How will it do it? First of all, you make your user prompt. In user prompt? Yes, make it. Make your message. Give your role in the message as a user. What did you give as a? User. And what did you give in its content? You gave a question. So your message is ready. After that, you add it in the messages. Like we used to do. Okay. After that, remove the response."
+        },
+        {
+            "start": 964.59,
+            "end": 987.74,
+            "text": "After that, what did we get? response is equal to client dot, sorry, client dot chat dot completions, chat dot completions dot create, dot create, model is equal to this, and we will remove this. This auto complete got spoiled. Model is equal to model, and messages is equal to messages."
+        },
+        {
+            "start": 987.74,
+            "end": 1017.55,
+            "text": "Messages is equal to messages. So you understand this much. We haven't done any rocket science in this. Extract the answer from this. How do we do it? From the response, if you get the choices, then from the zero of the choices, because we have given only one, and its content, and in the end, answer the return. This is simple. Okay. Now let's make our question below. First, let's ask a public question. Do you know?"
+        },
+        {
+            "start": 1018.42,
+            "end": 1043.54,
+            "text": "Parovit Pratyush. It's a good thing. Okay. Let's make one more system prompt because we don't want it to go away. What do we call it? Let the token go away. So what do we call it in system prompt? First of all, let's make a system prompt. sys prompt ompt is equal to answer in"
+        },
+        {
+            "start": 1043.54,
+            "end": 1072.38,
+            "text": "One line only. We don't want our token to end. You can skip it if you want. But you can do it. What will we do in system message? We will give its role as a system. And we will give its content. What will we give it? In its content, we will give this. Give sysprompt. It's a good thing. Don't forget to add system message in this. It won't work in message list. Done. System message is done. Do you know Padovit Pratyush? And what will we do? Ask LLM"
+        },
+        {
+            "start": 1072.38,
+            "end": 1106.64,
+            "text": "We will return it by asking it a question. Now let's run it. Let's see what happens. What happened? Okay, ask LLM. Ask LLM. It's okay. Ask LLM question. It happened again. What does it do? Answer is equal to response dot choice zero dot dot dot dot dot dot. What is this? Message dot run. Okay, I missed the message. Now it will work. Fat fellow."
+        },
+        {
+            "start": 1107.82,
+            "end": 1138.0,
+            "text": "Model is equal to model. Messages equal to messages. Still not working. Have you gone mad? What went wrong? What went wrong? See, we also forget the syntax. There is nothing to worry about. What is he saying? Ask LLM. This has happened. No attribute. Chat completion has no attribute choice. Okay, choices. Choices. Yes, choices. Okay. Read with Pratyusha sir online teaching. This is publicly available. This is public. Now see, we will"
+        },
+        {
+            "start": 1138.0,
+            "end": 1168.05,
+            "text": "We will ask such a question which he will not know. Now we have asked in this question that How old is Pratyush Narayan? He will not know this generally because I don't have information of Pratyush Narayan's age. Could you provide? So this problem came that I have internal information. He doesn't know. So he doesn't know. Now how to make a rag? What to make a rag? What happens in a rag? Step 1 is that you make your knowledge base. What do you make?"
+        },
+        {
+            "start": 1168.05,
+            "end": 1197.49,
+            "text": "knowledge base. So, what we do is, we make this knowledge base in PDF, whether in dictionary, whatever you want, we make it in dictionary. In this, what we will do is, according to keywords, we will provide knowledge in this. First of all, we will write age and we will say that the age of the age of Pratyush is the age of Pratyush is 25 years. This is one information. After that, what will we say?"
+        },
+        {
+            "start": 1197.49,
+            "end": 1225.71,
+            "text": "Net worth. What will we say? Net worth. So, we will say in this that the, what will we say? The net worth of Pratyush is, assume that we have written 2000. Net worth is done. So, this is my personal information. We have given it in knowledge base. But, now you have given it in knowledge base. How will LLM get to know? After that, what happens? After that, comes step 2. What happens in step 2? Retrieval. Retrieval. Yes. Remove this. Remove this."
+        },
+        {
+            "start": 1225.71,
+            "end": 1250.45,
+            "text": "Now, what happens for retrieval? Simple function, which we said to make a software. There is no rocket science software. You can write simple software. What simple software can you write? Def retrieve. What is the spelling of retrieve? Retrieve. Retrieve info. Retrieve info. Now, a question will come in this. In this, we will pass the user's question. The work of this person is that according to the question,"
+        },
+        {
+            "start": 1250.45,
+            "end": 1277.57,
+            "text": "we will first convert the question into lower case so that we don't have to worry about the syntax now we know that there are some things in the knowledge base so what we will do is if age in question so we return the age of the knowledge base else if net worth"
+        },
+        {
+            "start": 1277.57,
+            "end": 1298.93,
+            "text": "Net worth in question. Else if net worth in question. So what will we do? Return knowledge base's net worth. Return knowledge base's net worth. Else. Else. If we don't get it, then return none. Now see, what is this software doing? This software is doing a very simple work. I have written it so simply on purpose so that you understand what retrieval is."
+        },
+        {
+            "start": 1299.44,
+            "end": 1328.54,
+            "text": "He looked at the question. Any question can be asked. Any problem can be asked. He said that if the age is written in the question, if the age is written anywhere in the question, then give the age of the knowledge base. The age of the knowledge base means give this information. Okay. If the network is written anywhere in the question, then give this line. This means that when you return this of the knowledge base, this is the dictionary. What is it? Key value. You can understand it like a hash map. So give this line. If these two things are not in the question,"
+        },
+        {
+            "start": 1328.54,
+            "end": 1358.4,
+            "text": "I don't have anything else in my knowledge base. So, don't do anything. Give none. Now, how is it used? How can it be used? Look. Now, look. Now, you have come to your LLM. Same thing is happening. You are asking your question from this only in Ask LLM. First of all, it will find its context. How will it find its context? How will it find its context? By passing information in retrieve info. By passing question in retrieve info. Now, here you have context. What will happen in context? In context, either this line will happen."
+        },
+        {
+            "start": 1358.4,
+            "end": 1387.71,
+            "text": "Either it will be this line or it will be none. Now see how we change our system pronoun. Keep the answer in one line only. And answer. What did we say? Answer only based on this context. Do not hallucinate. Do not hallucinate. Now we will keep the context in our system pronoun. How will we do it? f strings. We had taught how to keep f strings. 1, 2."
+        },
+        {
+            "start": 1387.71,
+            "end": 1411.7,
+            "text": "Now what will we give in this? We will give context. How will we give context? We will give context variable. See this. What happened? Three things happened in this. Retrieval. Retrieved. Augmented generation. Now LLM will answer you according to this context. Even if LLM knows something from public information, you will not get its answer. Because what have we written? Answer only based on this context. Which context?"
+        },
+        {
+            "start": 1411.7,
+            "end": 1442.56,
+            "text": "Give the answer according to the retrieved data. There is no need to be smart. Now see what comes. Now we ask in the question, What is Pratyusha's age? Now see what happens. Now see. Pratyusha is 25 years old. How did we get to know? We got to know from the knowledge base. What is Pratyusha's net worth?"
+        },
+        {
+            "start": 1442.56,
+            "end": 1473.71,
+            "text": "Net worth. Yes. Net worth. Now see. What is Pratyusha's net worth? Yes. Pratyusha's net worth is 2000 rupees. So it started working. Rag started working. First iteration started working. Now, but if it was working, then why did it change? Some people thought it was a very good thing. Some people thought it was working. So this is what rag is. No, this is not what rag is. Now see what happens. Now see what we do. There are a lot of things that are wrong in this. How rich is Pratyusha? How rich is Pratyusha?"
+        },
+        {
+            "start": 1474.03,
+            "end": 1502.22,
+            "text": "Okay, now tell me one thing, how rich is Pratyush? Let's run this and see. There is no information provided about Pratyush. It's impossible to determine their wealth. Now tell me one thing, what is Pratyush's net worth? And how rich is Pratyush? Is there any difference in these two questions? Is there any difference in the meaning of these two questions? No, there is not. You didn't get the answer. Now see. Now see. Instead of how rich, how old is Pratyush? See. There is no information about Pratyush."
+        },
+        {
+            "start": 1502.22,
+            "end": 1529.44,
+            "text": "Tell me one thing, what is Pratyush's age and how old is Pratyush? Is there any difference in these two questions? No, there is not. One question got the answer and the other one got the answer. Why? Because this retrieval software is a very rigid software. What does it do? If age is not written in your question, then you will not get knowledge about age. You write how old is Pratyush. Where is the age? He is looking for the age. Now,"
+        },
+        {
+            "start": 1529.44,
+            "end": 1562.11,
+            "text": "First of all, this is a very rigid software. It is matching word by word with your question. This is not the only problem. Let's see what we do. What is Sumit's age? There is no information about Sumit's age in the context. Sometimes, what is age?"
+        },
+        {
+            "start": 1562.11,
+            "end": 1592.51,
+            "text": "What is age? Age of Pratyusha is 25 years. What is age? Did it have anything to do with Pratyusha? Was the age of Pratyusha asked? No. What is age? Whose age? You should have asked LLM. He didn't ask. Why? Because as soon as you saw the age of your retrieval, he gave you this knowledge base. So all these problems came into it. Now see one more thing. What is Pratyusha's age? What is? The age of Pratyusha will be asked. What is Pratyusha's age?"
+        },
+        {
+            "start": 1592.51,
+            "end": 1622.05,
+            "text": "Make a spelling mistake in age. There is no context. Make a small spelling mistake in age. Isn't there a spelling mistake in ChatGPT? Yes, there is. Does ChatGPT understand? Yes, it does. Will your retrieval software understand this? No, it won't understand. Why? Because this is a very rigid system. You are taking questions and you are matching the keywords of the questions. Now some people will argue that this is a strict match. Regular expression matching is one thing."
+        },
+        {
+            "start": 1622.05,
+            "end": 1651.87,
+            "text": "spelling mistake ke sath bhi aega to wo bhi de denge ab kuch log bolenge ke bhaiya age ka synonym me dal dijiye ke agar old bhi hoga question me to age wala lekin aesa kitna kaam kariye ga aesa kitna synonym dalye ga age ka aap bol rahe hai ki age ka synonym utha ke dal denge ke agar question me kahi old likha hua hai to ye wala de denge ek baat bataye ke aesa kitna if-else likhtiye ga aese to aap lakho if-else jingiver if-else likhti ra jaiye ga isi liye kaam nahi karta tha first titration yahi tha rag yahi hota hai at its core this is rag"
+        },
+        {
+            "start": 1651.87,
+            "end": 1677.31,
+            "text": "But it can't work when you go to the real world. Do you understand why it can't work? It can't work because of all these problems. Now, after that, this knowledge base will also keep on increasing. Another problem will come that it is a very big knowledge base. It has a different problem. But the simple reason why it can't work, see this, it won't work. You will change anything in this. If there is a small change in your prompt, your rag will break. Do you understand this?"
+        },
+        {
+            "start": 1677.31,
+            "end": 1703.66,
+            "text": "That's why it was born in the future of embedding, chum, vector DB, tokenization, etc. What was all that? To make this system error prone, to make this system better. This is the system, this is the concept, this is the whole thing. How can we do it in a better way? How can we do this retrieval in a better way? The knowledge base is in the dictionary, how can we store it in a better way? LLM is reading context now."
+        },
+        {
+            "start": 1703.66,
+            "end": 1718.03,
+            "text": "How can you do it in a better way? So all the things that will come in the future, there is a small, small, small optimization on top of it, so that this system becomes good, fast, error prone. We will see that in the coming lectures. You go and make this for sure."
+        },
+        {
+            "start": 1718.03,
+            "end": 1737.54,
+            "text": "If someone asks you this in an interview, if you tell them this much, then it shows that the fundamentals of basic knowledge are clear. They haven't taken any risk that they made an account on quadrant and did this. But what happened in that? This happened at the under the hood, which is called this. So let's meet in the next lecture. Do this for sure. Now you guys can enter into the serious territory."
+        }
+    ]
+}

@@ -1,0 +1,339 @@
+{
+    "audio_file": "003 - Ep 03_ I Love You_ System Role   Temperature _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1641.397,
+    "segments": [
+        {
+            "start": 0.94,
+            "end": 30.24,
+            "text": "If you say I love you to a person. What do you say to a person? I love you. We love you a lot. We have fallen in love with you a lot. Now, it depends on who you are saying I love you to. If you are saying I love you to your girlfriend, for example. What will be your response from there? I love you too will come. Very good. Or some good response will come. Okay. If you say I love you to your office manager or your office colleague or your college teacher. What will be the response from there? From there, the response will be posh. Or police FIR."
+        },
+        {
+            "start": 30.24,
+            "end": 57.82,
+            "text": "It means that the message is the same. You are saying the same thing to everyone. I love you. It depends on whom you are saying it to. If you are saying it to your girlfriend, you will enjoy it. If you are saying it to your manager, colleague, office senior, or college teacher, you will get a police case. It means that if you say one message to everyone, it doesn't mean that you will get the same response. You will get the response according to the person. This is the first thing. Secondly,"
+        },
+        {
+            "start": 57.82,
+            "end": 85.1,
+            "text": "let's say you have a college friend you ask him a simple question how do you get good marks in exams? how do you get good marks in exams? how will you get good marks? now it depends if your friend is simple like most of the kids are simple so the simple answer will be to study how do you get good marks in exams? by studying but if he is a little"
+        },
+        {
+            "start": 85.1,
+            "end": 114.72,
+            "text": "who is a little mischievous type. So he will say do one thing, do cheating. Let's make a cheat tonight and do cheating. If he is a very mischievous type of person, then he can say something out of the blue that how to get a good number in the exam. He will say do one thing, kidnap the teacher. What to do? Kidnap him and ask him to give a good number. So again, your question was only one that how to get a good number in the exam. Based on this person's personality, that means this"
+        },
+        {
+            "start": 114.72,
+            "end": 136.54,
+            "text": "What kind of a person is he in real life? Is he a risk taker? Does he want to play safe? If he wants to play safe, his answer should be to study. If he is a completely useless person, means he doesn't know anything at all, then he will ask you to kidnap the teacher. So these are two extreme answers. Both of them can give you a good score in the exam. If you study, you will get a good score. Kidnapping a teacher can also give you a good score. But..."
+        },
+        {
+            "start": 136.54,
+            "end": 161.68,
+            "text": "It depends on the personality of the person. The upper scenario does not depend on the personality of the person. It does not depend on the personality of the manager. It depends on the relationship between you and the person. What is the relationship between you and the person? If someone says I love you. If you say I love you to your girlfriend and in return you say I love you to your daughter."
+        },
+        {
+            "start": 161.68,
+            "end": 180.22,
+            "text": "So you will get a different response from both. It depends on the role of both. What is your relationship with them? Today we will tackle these two things in this lecture. What is the name of these two things? System role and temperature. The above thing we talked about. This is the girlfriend and this is the I love you. What is the role of a person in your life?"
+        },
+        {
+            "start": 180.22,
+            "end": 209.52,
+            "text": "It is called system role in the world of LLM or AI. And the example below, how is a person's personality? How is a person? How is this person at the core? If you ask something from him, then how will the answer come? That thing is called temperature. In any AI interview, these two things are asked very well. People don't know because people just run the code, pass the parameters. They don't understand what is the difference between the two. Why are both used? These two things will be understood today."
+        },
+        {
+            "start": 209.52,
+            "end": 238.26,
+            "text": "Welcome to Day 3 of AI Engineer series. Let's start quickly. First of all, let's talk about system role. In yesterday's lecture, if you remember, we told you that in LLM, there is not only message, there is also role of message. And there are three types of roles. Which three types? First of all, there is user role. Consider this as default role. User means you. Whatever message you ask, you ask it as a user. Second role is assistant."
+        },
+        {
+            "start": 238.45,
+            "end": 264.83,
+            "text": "Chat GPT gives you the answer or LLM gives you the answer as an assistant. That means you are a user and chat GPT is an assistant. Apart from this, there is a third role which is called system role. What is system role? System role tells LLM what is the main work of system role. You have to send a message with system role. Those two things will tell LLM who you are."
+        },
+        {
+            "start": 264.83,
+            "end": 289.17,
+            "text": "Who are you? What is the relation between you and me in this chat? What does it do? System role. For example, if you want to send a message, I love you. What do you want to send? I love you. How? As your user. So, you will write in the role that we are also users. And my content is I love you. This is what you want to send."
+        },
+        {
+            "start": 289.17,
+            "end": 315.9,
+            "text": "But on top of this, if you send this message as it is, if you send just one message, then there is no guarantee of how LLM will respond. Meaning, there is no relation between you and LLM yet. It is possible that LLM will give you a generic answer. It will say, I love you too, Pratyush. It will give you a generic answer by doing something like this. But if you want to customize it, if you want to tell it hard code or not,"
+        },
+        {
+            "start": 315.9,
+            "end": 339.3,
+            "text": "You are this person. Answer us according to this. So before this, you can send another message. What will be its role? Its role will be system. Its role will be system. What does system mean? You are telling LLM that listen to me carefully, this is a system role. You have to behave in this way in this whole chat."
+        },
+        {
+            "start": 339.3,
+            "end": 358.16,
+            "text": "you are my girlfriend you are my girlfriend and you can send both these messages together which message first this system role"
+        },
+        {
+            "start": 358.16,
+            "end": 386.85,
+            "text": "and then your user. What will happen with this? LLM will read your first message. He will know that this is a system role. It means he is giving us an instruction. We have to behave according to this. Until any other instruction comes. It reads that you are my girlfriend. So now that LLM or that chat GPT will feel that she is your girlfriend. After this, when he will read your message, I love you. So he will reply to you as a girlfriend. He will say I love you too or he will reply something like this. But"
+        },
+        {
+            "start": 386.85,
+            "end": 415.68,
+            "text": "If you change the system prompt, you say you are not a girlfriend, you are my office colleague. What do you call it? Office colleague. Now LLM will think that Pratyush and I are office colleagues, which means we have a professional relationship. After this, if you message him, I love you, he will give you his appropriate response. He will say that all this is not appropriate in the workplace, which is corporate language. So this means that LLM's response to decide, either LLM's"
+        },
+        {
+            "start": 415.68,
+            "end": 444.64,
+            "text": "The system is used to determine the role of LLM, to determine the relationship between you and LLM. Now, if you tell this in the interview, then you will be asked that okay, what is the impact of this in the real world? Why is this made? This is fine, you are giving the example of I love you etc. It is good for playing. What is the work in the real world? So its work is in the real world. For example, let's assume that a company buys the subscription of Claude. What does it buy? It buys the subscription of Claude in its company."
+        },
+        {
+            "start": 444.64,
+            "end": 470.91,
+            "text": "Now she wants to make an AI agent. What is an AI agent? As a worker, she wants to make an AI employee. Now does the post of all employees in the company is the same? Have you seen in any company that everyone's post is the same? Means everyone is saying that we are engineers. No, there are different types of people in the company and they have different jobs. For example, there is a developer in the company."
+        },
+        {
+            "start": 470.91,
+            "end": 476.85,
+            "text": "There is a developer in the company whose main work is to write code."
+        },
+        {
+            "start": 476.85,
+            "end": 505.04,
+            "text": "and test the code meaning a junior level role code developer like we are a software development engineer so we are a developer my main work is to write code there is an architect in the company what is the main work of this? to design things what to do? to design, to see security to see maintainability if you have studied system design then you must have understood that how the overall system will behave so there is some architect in Akamai in my team what is his work? how to design the product of Akamai"
+        },
+        {
+            "start": 505.04,
+            "end": 514.24,
+            "text": "He is an architect. He is also a manager. What is the job of a manager? The job of a manager is to manage people."
+        },
+        {
+            "start": 514.24,
+            "end": 537.22,
+            "text": "People have to be managed. So even though all three people work in Akamai, all three have different responsibilities, right? The developer's work is not to design, or the developer's work is not to manage people, the architect's work is not to write code, his work is not to think that in this design, will there be an array or will there be a linked list? No, leave it to the developer whether to put an array or a linked list. His work is to decide an overall design."
+        },
+        {
+            "start": 537.22,
+            "end": 557.63,
+            "text": "So if the company buys a cloud and this system role does not exist, then if you ask anything from the cloud, then there would be a generalized response from there. If you are asking what is the solution to this problem, then the cloud would give it what it understands. But if you are doing any development in this AI field, if you are making this system and"
+        },
+        {
+            "start": 557.63,
+            "end": 575.23,
+            "text": "You make different agents, you take one cloud, you make an API of one cloud or you make a client like we made a client yesterday and you call it in the role system that you are a senior level architect. You are a senior level architect."
+        },
+        {
+            "start": 575.23,
+            "end": 589.04,
+            "text": "and then the question will be asked from this then you will get the answer from the perspective of a senior level architect that brother what you are doing has a security issue it will not be maintainable means this site will be closed sometime it will not be reliable"
+        },
+        {
+            "start": 589.04,
+            "end": 618.51,
+            "text": "In this, you will get the answer according to the concept of system design. If you make another client in this system role and write there that you are a junior developer, then you will get the answer from the mind of a junior developer. Junior developer will not tell you that there is a security issue in this. What will you tell junior developer? If you solve this bug, then he will say that yes, this is the case. This array had an index of minus one axis, that is why this segmentation."
+        },
+        {
+            "start": 618.51,
+            "end": 648.32,
+            "text": "If there is no system role, then if Akamai would have taken cloud, then it would have been that one cloud is everything. This does not happen in the company. So what can happen in this is that you can assign the client of any cloud or any LLM to real's post that cloud number 1 you are an architect, cloud number 2 you are a junior developer, cloud number 3 you are a tester. Think according to that. If there is no system, then this is not possible. So this is the real world impact system."
+        },
+        {
+            "start": 648.32,
+            "end": 676.46,
+            "text": "Did you understand? There is no need to understand more than this. Let's move on to temperature. Now let's talk about temperature. Temperature means temperature. What is the direct meaning of temperature? You are altering the personality of the LLM. In the system, you were altering the role of the LLM. You were altering the post of the LLM. Here it is the same LLM. You have not done any role in it near the system. You are altering the personality. What does it mean to alter the personality?"
+        },
+        {
+            "start": 676.53,
+            "end": 703.55,
+            "text": "Generally, in the Grog API, you can pass temperatures from 0 to 2, which means 0, 1, 2. Temperature 0 means, which is the default, your LLM will play safe. Now what does safe play mean? Safe play means, we are not talking about any legal safe play, we are not talking about risk taking, that your LLM will become criminal. No, no. Safe play means, it will be less creative."
+        },
+        {
+            "start": 703.55,
+            "end": 725.38,
+            "text": "We haven't come to the topic yet, but you should know how LLM works. What does LLM do? Whatever message you send to it, LLM predicts what should be its answer. LLM doesn't know. See, LLM are not a truth-telling machine. Like when you search on Google,"
+        },
+        {
+            "start": 725.38,
+            "end": 754.35,
+            "text": "If you ask who is Pratyush Narayan, then you will get Pratyush Narayan's description. He is a truth-telling machine. He will give you the information you need. LLM is not a truth-telling machine. LLM is a prediction machine. He predicts according to you. Yesterday, we gave an example of a girl. If you make a girl remember days of week. You make a girl remember from Sunday to Saturday. That girl doesn't know anything else. She is 2-3 years old. Learn to speak. You have made her remember days of week in some way."
+        },
+        {
+            "start": 754.35,
+            "end": 762.64,
+            "text": "Now, if you tell her, son, Sunday, Monday, and you tell that girl, Sunday, Monday, then she,"
+        },
+        {
+            "start": 762.64,
+            "end": 792.02,
+            "text": "She will predict. She doesn't know anything. She doesn't understand. But she has somehow remembered Sunday and Monday. So what will she do? She will do prediction in her mind. She will say, okay, she is saying Sunday and Monday. So we know Sunday, Monday, Tuesday. So she will tell you Tuesday. You will think that she is very smart. She gave us the right answer. She didn't give the right answer. She is predicting. She is predicting what she knows till now. If you tell her January, February. It is possible that after January, February, she would have said Friday. Because she knows days of week. So she does prediction."
+        },
+        {
+            "start": 792.02,
+            "end": 816.13,
+            "text": "Temperature modifies the creativity of this prediction. If you keep it at temperature is equal to zero, it will give you the nearest prediction. In this girl's example, she thought that her answer should be Tuesday. She will give you direct Tuesday. But,"
+        },
+        {
+            "start": 816.13,
+            "end": 845.44,
+            "text": "When you start increasing the temperature, your LLM starts getting creative. Now, it doesn't take a safe choice. Now, it will give you something else. For example, in that girl's example, if you tell her, son, Sunday or Monday, then the safe choice is according to that girl that she should say Tuesday. Now, she will think of something else. Tuesday is the most obvious answer. It will not go to the obvious answer. She will think of something else. She will say Sunday, Monday. Now, what is the rhyme doing with this? Come on, let's see the rhyme. She will tell you, Sunday."
+        },
+        {
+            "start": 845.44,
+            "end": 871.76,
+            "text": "after sunday monday she will say ande because ande is rhyming according to her so now that girl is giving you a creative answer so the whole meaning of temperature is that brother temperature 0 means give us the best prediction you think temperature 2 means generally it is till 2 2 means extreme do one thing be very creative for example someone says you ask him tell the name of food delivery apps what do you say?"
+        },
+        {
+            "start": 871.76,
+            "end": 896.88,
+            "text": "tell me the name of the food delivery app so it got a safe prediction generally khaana khazana khaana khazana mantu ka dhaba these are its safe predictions what is its unsafe prediction? swiggy what does swiggy mean? it doesn't mean anything how is swiggy related to food? if you set t as 2 then you might get a swiggy answer is there any relation between swiggy and food?"
+        },
+        {
+            "start": 896.88,
+            "end": 921.78,
+            "text": "No. If you set t is equal to 0, then you will be called general related to food. You will be called food treasure, dhaba, hotel, etc. If you set t is equal to 1, then you might get zomato. Why? Because zomato is not related to food either. But zomato rhymes with tomato, which is a food. So this is a very apt example to explain temperature."
+        },
+        {
+            "start": 921.78,
+            "end": 951.34,
+            "text": "T is equal to zero means don't use your creative mind. The best prediction that you can understand, give the simplest answer. He will say, yes brother, food is a treasure. T is equal to one means, come on, be a little creative, don't keep a simple answer, don't keep a simple name. Say something else. Then he will say, okay, one food is tomato, put a Z in it, it will look good to hear. Take this, bro, zomato. You will say, no, no, not even this, now T is equal to two, tell me something else. Then the brother-in-law will say, keep this name, Swiggy. You will say, what does Swiggy mean? He will say, what do you know, Swiggy, something will happen, keep Swiggy, it looks good to hear."
+        },
+        {
+            "start": 951.34,
+            "end": 972.06,
+            "text": "This is the most apt example to understand temperature. Temperature enhances the personality of the alarm. Now again, why should this be used in the real world? This should be used in the real world because again, if a company buys a cloud and the company has to solve a problem. The company has to solve a problem. Yes, so what we were saying is that now"
+        },
+        {
+            "start": 972.06,
+            "end": 995.3,
+            "text": "We have understood the system, why will we use temperature in real world? Because we were seeing whether the temperature increases creativity or randomness. Randomness is a better word because it increases randomness in your answer. There is a random word that Swiggy is telling you. So why do we need randomness? Depending on your use case, for example, if you are making an AI agent for a doctor,"
+        },
+        {
+            "start": 995.3,
+            "end": 1016.78,
+            "text": "You don't need creativity in that. You don't have to be creative in that. You have to answer as close to facts as possible. Meaning, if you ask a doctor that my stomach is hurting today, then don't be too creative in that. Listen to the symptoms and diagnose the disease. There is no need to be creative in that. But,"
+        },
+        {
+            "start": 1016.78,
+            "end": 1033.68,
+            "text": "If you are hiring a storyteller for a media company. What are you hiring? I mean you are making an AI out of a storyteller. So tell me one thing, is there a need for randomness in a storyteller? Of course there is. A storyteller has to be creative."
+        },
+        {
+            "start": 1033.68,
+            "end": 1062.96,
+            "text": "The doctor's job is not to be creative. The doctor's job is to tell what he knows, what information he has read, what he has read in his book. The story teller's job is to be creative. The story teller's job is not to write what you have read in the book. No. The story teller has to think. For example, if someone asks this AI to generate a horror story, then he will want the AI to be a little creative, a little random so that something different comes out. Or the example of the food delivery app. If a founder is naming his food delivery app, then it is possible that he wants"
+        },
+        {
+            "start": 1062.96,
+            "end": 1089.58,
+            "text": "So, based on different use cases, you adjust the temperature and for different use cases, you need a different degree of temperature. So again, to recap, what is system and temperature? System tells LLM that what is your and my relationship or on which post are you? Temperature tells LLM that what is your personality? Both are used. System is used that when you"
+        },
+        {
+            "start": 1089.58,
+            "end": 1119.06,
+            "text": "in the same organization, multiple clients are using it, then everyone should have different posts, different tasks, they should answer according to different things. What is temperature? If you make an AI agent for different use cases, then according to different use cases, you need a different degree of randomness or degree of creativity. So this is the work. Now let's go to our laptop and we will tell you live what we were saying. Let's go to the laptop."
+        },
+        {
+            "start": 1119.06,
+            "end": 1147.86,
+            "text": "We had left you in day1 by writing hello llm.py, right? You were in the day1 folder. Let's make a day2 folder because we want a different folder for every day. First of all, press cd .. in week1. In week1, you have to repeat the same step that we had repeated in day1. What did we repeat? uvinit day2. This is automatically in week1, your day2 folder. You can see that the day2 folder is made here. Right? So first of all, do uvinit day2."
+        },
+        {
+            "start": 1147.86,
+            "end": 1172.78,
+            "text": "Now, when we said that we have to copy the environment file, then there is nothing to copy. We have to right-click on the environment file and paste it in the folder of day2. There is no command to copy it. Now, let's go back to the terminal. Now, what you have to do is, you have to make your venv again. What does it mean to make it again? You have to make it because it is a new folder. How will it be made? uv venv python 3.11"
+        },
+        {
+            "start": 1172.78,
+            "end": 1202.21,
+            "text": "This is wrong. So don't worry why it is wrong. Why is it wrong? Because before Python, there were no dashes. So this is a small error. Done. Now it asks you to activate it. Activate it because we had taught you how to find out if you are inside the virtual environment or not. It will find out that the last line, PSCZ, before that day 2 means that you are inside the virtual environment. That's right. Now do this hello llm.py as it is by copying"
+        },
+        {
+            "start": 1202.21,
+            "end": 1231.1,
+            "text": "now make a new file in day 2 which we will call systemtemperature.py because you will see that we will change 2-3 words in this hello llm.py we will not write much copy and paste it here first make a new file code systemtem.py paste it here as it is close hello llm is correct save it now it will not work because we have not imported grok and .env so you will have to import it how will you have to import it just run it and see it will not work"
+        },
+        {
+            "start": 1231.1,
+            "end": 1252.66,
+            "text": "It is not getting module.env. It is not understanding it. How will we import? uv, add, grok and python.env. Watch this. Now watch this. First we make a video and then we give voice over to it. So now we will do syntax error in this. So I will not be able to import and it will not work. So children get scared in this that it did not work. Watch this. Read it."
+        },
+        {
+            "start": 1252.66,
+            "end": 1274.98,
+            "text": "If you don't understand, then ask chargebt. So add is a command. Now instead of grog, we have written g-r-o-z. So it is not an error, it is a mistake. Now it won't work. In this, we have written python twice. In this line, uv add grog python python.env. It won't work because we have written two lines, but it didn't work. Now you get scared in this. Now you start commenting, oh, this is an error, this is not told, this is wrong."
+        },
+        {
+            "start": 1274.98,
+            "end": 1299.44,
+            "text": "Nothing wrong with that. Have patience. Read the error. Look at the command and see what you have written. Most of the time, 90% of the time, it is a human error. The computer does not get damaged so quickly. It is a human error. So what is its correct command? uv add grok Python dot env. Now look, it is saying again that it did not get dot env. Why did it not get it? Because now we have understood that Python was written twice. So now we will correct it. See how we correct it. Right?"
+        },
+        {
+            "start": 1299.79,
+            "end": 1329.01,
+            "text": "Now even if we go and see the python project that everything is looking good, python is not getting it. Then we read our command and thought that python has written twice. Now see what will happen. Now we will write. We are making a video and you have to sit. Now we will write uv add python dot env. Now dot env will be imported. But we have not done grok yet. The line of grok was wrong. I don't have grok yet. Dot env is there. The code will not work now."
+        },
+        {
+            "start": 1329.04,
+            "end": 1356.86,
+            "text": "Now we will clear it and run it once again. Now we will run it once again. Now we will run it once again. Now we will run it once again. Now we will run it once again. Now we will run it once again."
+        },
+        {
+            "start": 1356.86,
+            "end": 1386.82,
+            "text": "For now, we have commented the print response. You don't have to print the whole response. We are only interested in the answer. We want to see what the answer is. So, we have commented the print response. Now see, what we had taught you that we will send a system before the message. We will make another message dictionary whose name will be message underscore system. What will we do in this? We will see the role of the system. And in its content, what do you want to say to it? So, we will see what we will write in it first. You are my loving girlfriend."
+        },
+        {
+            "start": 1386.82,
+            "end": 1414.74,
+            "text": "Loving girlfriend. And the prompt on line number 16, Do you know Paravit Pratyush? We will change that and do what? I love you baby. It means that we are saying to our girlfriend, I love you baby. So see what will my girlfriend give us? She will give us a very beautiful answer. Now one more thing. Now in the messages list, you pass the message system before the message. You don't have to pass the message system later. What will happen later? First you say I love you, then you say you are my girlfriend. This is not right. First pass it."
+        },
+        {
+            "start": 1414.74,
+            "end": 1442.67,
+            "text": "Now let's see what the answer is. I love you too, sweetie. You always know. This is the answer. It was very nice. You must have enjoyed it. You must have enjoyed it. That's why we'll take an example. Now we'll just do one thing. In the content of the message system, you are my loving girlfriend. You are my strict office colleague who also happens to be my manager. It means that you are not a girlfriend. You are my office colleague and my manager too. You are very strict. Okay."
+        },
+        {
+            "start": 1442.67,
+            "end": 1468.85,
+            "text": "You don't have to write lady-vedi, just remove lady-vedi because it doesn't matter. Now see what the answer will be. Oh my God, now see. Excuse me, what did you say? And it also says, staring at you with a shocked and disapproving expression. It means, just like you go to a manager and say, I love you, baby. See what he writes. It's the policy of the company. It's a harassment case. It means, whenever you get scolded, he scolds you."
+        },
+        {
+            "start": 1468.85,
+            "end": 1498.46,
+            "text": "So what does this mean? System. This is the meaning of system. This is the example of system. Okay? Now see what we will do. Now we will explain you temperature. So you understood the system. Now let's come to temperature. What do we call temperature? Creativity controls. What does yours do? Creativity controls. So now we will do one thing. We will change the system and write that you are a brand manager who suggests name for my brand. Means you are a person. You have to suggest a name for my company. Suggest name for my"
+        },
+        {
+            "start": 1498.46,
+            "end": 1526.43,
+            "text": "food brand, that I have a food brand, I have a food company, for that you have to suggest a name, okay? And the prompt, change the prompt, don't write I love you baby, we will change the prompt. We will ask the prompt to suggest a name, that I have a food company, suggest a name and tell us, okay? So see what it will tell us. Now, when you don't pass the temperature, till now you can't see any temperature that you have passed, by default it is zero, zero means safe temperature, what? Safe temperature. Now see,"
+        },
+        {
+            "start": 1526.43,
+            "end": 1554.26,
+            "text": "I suggest the name Saver. Saver means to have fun. So Saver is fine. Saver is a good name. So he must have thought that Saver is a safe choice. Now see how we will change the temperature. Where do you have to change the temperature? The response that you will get, client chat completion create. In that two things were passed. First model, second message. Pass it here only. Temperature is equal to anything. Pass it in the range of 0, 1, 2. More than 2 is wrong. Now see."
+        },
+        {
+            "start": 1554.26,
+            "end": 1574.91,
+            "text": "What did it suggest in 1? It suggested a lot of names in 1. Now we will change the prompt or change the system. We will tell it to suggest only one name. There is no need of 10 names. Suggest one name only. Now see what it suggests. Let's see. Temperature 1 means it was a little creative. Temperature 0 must have been a little creative. Now see. Now see. Taste yo. Taste yo. Now taste yo is a little."
+        },
+        {
+            "start": 1574.91,
+            "end": 1603.25,
+            "text": "Tastyo is a unique name from savor. Savor is an English word. Tastyo is not an English word. Tastyo is something that is made and mixed together. In temperature 2, it is called Tastyo. Tastyo, not Tastyo. Tastyo. Tastyo is a little fancy name. So, as you increase it, it will become fancy. And we have said that we don't have to give temperature 3. What is the range? 0 to 2. Mostly, the model operates from 0 to 2. You can't give it in 3. We will give it in 3. See, it is wrong. Gaurav said that it is not allowed. So, as you can see, as we are changing it, it is becoming a little fancy."
+        },
+        {
+            "start": 1603.25,
+            "end": 1626.21,
+            "text": "Now what will we say to it? We will say to the system that it is not a food company, it is a clothing company. It is a clothing brand. What do you tell for a clothing brand? So what did you tell for a clothing brand? In temperature 2, you told Vesto. Vesto means ganji. So you said Vesto. It will be good to listen to Vesto. What did you say in temperature 0? Vestra. Vestra means Vastra. Vastra is a Hindi word. So you said Vestra."
+        },
+        {
+            "start": 1626.21,
+            "end": 1641.4,
+            "text": "You can see that it is not entirely printable. This is according to the model, what it likes, what it doesn't like. According to that, you are understanding the concept of what happens, how everything works. So just code it. You will get GitHub. See you in the next day."
+        }
+    ]
+}

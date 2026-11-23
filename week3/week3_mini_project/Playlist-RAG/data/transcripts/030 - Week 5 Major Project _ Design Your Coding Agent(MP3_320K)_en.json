@@ -1,0 +1,154 @@
+{
+    "audio_file": "030 - Week 5 Major Project _ Design Your Coding Agent(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 691.381,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 23.9,
+            "text": "Hello kids, so today's AI series will be the most interesting project according to me. You will make your own coding agent. What will you make? Your own coding agent. Like there is cloud code, codex, Gemini. So you will design your own. So see, after this project you will understand that this cloud code or codex, how does it work in reality? Because those who are working in the company, who have experienced for 4-5 years, they also don't know how it works."
+        },
+        {
+            "start": 23.9,
+            "end": 49.57,
+            "text": "Now if you open the cloud code and you say that the button of the website we created is not working, we are not doing this or that. So what happens in the cloud? The file starts opening, thinking starts, changes, tests, you just sit and press yes, yes, yes, yes. But in any interview, you may be asked that when you use cloud, how does it happen? What happens? Do you understand or not what happens? So in this project, we will explain the same thing to you."
+        },
+        {
+            "start": 49.57,
+            "end": 70.14,
+            "text": "In this video, we will explain you what it is, what to make and how to make it work. Submit it and we will come back on Monday and check it. So see, now the first thought that comes to your mind is that what does a coding agent mean? That we have a code and if we tell it to fix this bug or add this function, then it will do it. So the first thought that comes to our mind is"
+        },
+        {
+            "start": 70.14,
+            "end": 90.91,
+            "text": "It means that there won't be much in this. We will take a file and paste it in ChatGPT and tell it that it is not working. No, this can work for the function of the lead code. If you write two sums in the lead code, then it is a code of 40 lines and if you paste 40 lines, ChatGPT will tell you. It will work on a small code basis. When you go to a big company, suppose you go to Amazon."
+        },
+        {
+            "start": 90.91,
+            "end": 120.21,
+            "text": "Amazon has a code of 10 lakh lines, 5000 files, Git repo of various types. How much will you paste? There is a context window to paste that much. When you use it, you see that its context window is of 1 million tokens. If you don't understand what a token is, then what is a context window? How much information can that person take at once? How much can your LLM understand at once? Think that you are a person, you can only take limited information. If we make a video of 40 hours and throw it on you for 40 hours, then you will forget."
+        },
+        {
+            "start": 120.21,
+            "end": 126.42,
+            "text": "that what happened before and what happened now. That is called context window. When you go to a company then"
+        },
+        {
+            "start": 126.42,
+            "end": 155.7,
+            "text": "Your coding agent can't work in such a way that you copy the entire code and give it to him and then he will search for it. This will not work. So look, this coding agent that is made, you will have to understand how it works and with what motivation it was made. So it works the same way as an intern works. When an intern goes to a company, for example, if you have a job tomorrow, you will go to a big company. For example, you went to Amazon. Now on the first day, without explaining anything, what do companies do? They give you a bug. Now if a person comes and"
+        },
+        {
+            "start": 155.7,
+            "end": 179.5,
+            "text": "and told you that listen you have to go to the Amazon website and the discount button of the website we have enabled 10% discount for the Diwali sale but what we are seeing is that instead of 10% there is a 5% discount this is a bug solve it this will be told to you neither will it tell you anything nor will it teach you anything nor will it tell you anything a bug will tell you that listen brother"
+        },
+        {
+            "start": 179.5,
+            "end": 197.34,
+            "text": "We thought it would be 10% discount but it is only 5%. Fix it quickly and merge it. Diwali sale is about to come. So you as an intern, as a human, what will you do? You will start reading the code of Amazon from beginning to end. No, you will not start reading because it is not possible. How much code will you read in the beginning? You can't read."
+        },
+        {
+            "start": 197.34,
+            "end": 226.9,
+            "text": "why can't we read it? because there is too much code so what will we do? we will go to codebase and open vs code and because someone has told us that there is a problem in discount so we will search where discount comes in the code so suppose you will get to know that there is a discount in 20 places in the code so you will focus on those 20 places only in amazon there is a lot of code written there is a code written that when you do this then the color changes, what is the connection with that? this is the code of the database, what is the connection with that? you have to solve the discount you have to see that"
+        },
+        {
+            "start": 226.9,
+            "end": 246.1,
+            "text": "Instead of 5% discount, why is it coming? This is your target. So you will search the discount and you will get to know that there are 5 files where the discount is happening. There is a variable. After that, you will go to every file. You will again search the discount in every file. Suppose you go to the file and that file is of 5 lakh line. You don't have to read that much. You don't have to do everything."
+        },
+        {
+            "start": 246.1,
+            "end": 274.18,
+            "text": "Where is the discount happening? Where is the discount being calculated? If you search for discount again, then you get a function of calculate discount. There you get to know that it was written there that int discount is equal to 5% of amount. That should have been 10%. Suppose you have made a typing mistake or made some error, then there was 5%. So, by doing this, you get the exact place that yes, there is an error. Now, we are giving a very simple example. It is not that simple."
+        },
+        {
+            "start": 274.18,
+            "end": 303.7,
+            "text": "you might have to go to some other function and check it. So, whatever it is. So, you do that flow and pinpoint that, yes sir, there is a problem because of this line. See, 10% should have been written in this line. Here 5% is written. That's why everyone is getting 5% in the Diwali sale. It's a good thing. So, you found your bug. Now, what do you do? Now, you will change it. So, what does it mean to change? You will not write the entire file by deleting the entire file. No, no, no. Only that 10 which is written. By backspacing 10,"
+        },
+        {
+            "start": 303.7,
+            "end": 328.98,
+            "text": "Then you will call your senior and ask him that this is a problem from my point of view. We have done this 10 times. Do you think this is right or not? Then the senior will tell you that yes, this is right. After that, you will do what? You will merge directly. No. After that, you will run the test. Whatever the test of Amazon will be, unit test, etc. So you will run the test."
+        },
+        {
+            "start": 328.98,
+            "end": 346.5,
+            "text": "that whether a user is really getting 10% or not. If that test fails, it means that your solution is still wrong, maybe you have to solve somewhere else, then you will go again. If that test passes, then you and that senior both become confident that yes, we have solved the bug and you will push it."
+        },
+        {
+            "start": 346.5,
+            "end": 376.02,
+            "text": "This entire journey of an intern and a person has been made exactly to simulate this. Exactly this is what you have to implement in your project. So coding agent is nothing. Coding agent means an LLM who has some tools. So what did the intern do? What did the intern do from step 1 to step 4? First of all, that bug should go to your LLM in English. What bug did your senior give you? Discount should be 10% and 5% is coming."
+        },
+        {
+            "start": 376.02,
+            "end": 390.03,
+            "text": "They will send the LLM in English. After that, what will your LLM do? LLM will read it. And as you have decided to search for discount. Why to search for discount? Why to search for discount? Why not for Diwali search? Because your mind says, yes, brother."
+        },
+        {
+            "start": 390.03,
+            "end": 419.92,
+            "text": "If there is a bug in the discount, then the name of the variable must also be a discount. The name of the variable must not be Pratyush of the discount. Let's search for a discount and then move forward. Similarly, if you think that there is a discount bug, then we will search for a discount in the code. Your LLM will also call the same tool which will search for a discount in your code base. And if you get a file of 10 types, your coding tool will also get a file that yes, this is a discount in 10 files. This will go back to your LLM."
+        },
+        {
+            "start": 419.92,
+            "end": 439.42,
+            "text": "LLM will look at it. Now LLM will like the file the most. Since he will feel that yes, the possibility of being in this file is high. What did you do in that file? You opened the file and searched for a discount in the file because there are 5 lakh lines in the file. You can't do this because you have sent 5 lakh lines to LLM. LLM will be finished. What will LLM call?"
+        },
+        {
+            "start": 439.42,
+            "end": 465.04,
+            "text": "Search in the file where the discount is. Let's assume that there are three places in the file where the discount is written. Again, you will tell your LLM that these three lines or these three functions have the discount written on them. Now what to do? As you read these three lines and you decide that yes, there is a bug here. Your LLM will also do the same. It will read these lines, read this function and your LLM will decide that yes, there was a mistake in this line. Now as you were saying,"
+        },
+        {
+            "start": 465.04,
+            "end": 475.65,
+            "text": "that we will change the manual here, we will make a small change. We will not delete the entire file by pressing Ctrl A. We will do what needs to be changed. Your LLM will also give the exact instructions."
+        },
+        {
+            "start": 475.65,
+            "end": 504.99,
+            "text": "In this number, write this. Where int discount is equal to 5% of amount, replace that line. Int discount is equal to 10% of amount. What is this? Replace. It will not write the entire file, LLM. It will replace that line number. Because the entire file is of 5 lakh lines. You just have to replace line number 70. So why take the entire file? So LLM will exactly call this tool. Which one? Replace this line with this data."
+        },
+        {
+            "start": 504.99,
+            "end": 528.54,
+            "text": "Once it was replaced, what did the intern do after that? He asked his senior. In the world of LLM and coding agents, what do they call it? Human approval. When Claude does something, you sometimes have a pop-up, right? That we will change this. Choose to accept or reject. So you press on accept. What you press on accept is the approval of the senior that yes, it looks right. This is right. Once this is done, what did the intern do after that?"
+        },
+        {
+            "start": 528.54,
+            "end": 552.9,
+            "text": "LLM will also do the same. LLM will call its tool which will run the test on this code. If that test fails, then what did the intern do? He went back. Same, if that test fails, then you will send LLM that this test failed. LLM will see that conversation again and he will feel that he had to change two places. This work will happen again and the test will run again."
+        },
+        {
+            "start": 552.9,
+            "end": 579.38,
+            "text": "When the test is passed, your LLM will give you the output that we have fixed it. So you have to make this exact system. What system? An LLM which is GROWW. And in this you need 4-5 different tools. What is the first tool? To search in codebase, to find the file. In which file is this word written? What is the second tool? To search in the file. Search file. In which line is this word written in the file?"
+        },
+        {
+            "start": 579.38,
+            "end": 606.66,
+            "text": "The third tool is to replace the line. In the file server.py, replace the line number 70 and write this. Don't replace it. Never delete the entire file and make a new one. It will be wrong. You have to replace the line. The fourth tool is to ask for human approval. You should get a message asking do you accept this or not. Once you click yes, the fifth tool is to run the test of the code base."
+        },
+        {
+            "start": 606.66,
+            "end": 633.54,
+            "text": "So, he makes 4-5 tools and an LLM to make a coding agent. The things you see nowadays like cloud or codex, obviously they are more complicated than this. There is MCP server, context management, sandbox and many other things. But the core idea of how a coding agent should work is based on this core idea. So, if someone asks you in an interview how a coding agent works, explain it like this."
+        },
+        {
+            "start": 633.54,
+            "end": 662.48,
+            "text": "unexperienced because LLM doesn't have any knowledge about your codebase just like your intern doesn't have any knowledge so just like an intern will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like a kid will solve a code like"
+        },
+        {
+            "start": 662.48,
+            "end": 691.38,
+            "text": "implement tools, implement LLM, make a file, intentionally put a bug in it. You can put a complex bug, you can put a good one, you can put a simple bug. And see if your LLM can solve that bug or not. If it solves it, then you have made your own coding agent. So make it. If you want, then put a link in the comment. Whatever you make, GitHub or whatever you make. And on Monday, we will come and show you this code live. Okay? So let's meet in the next video. Thank you very much for coming."
+        }
+    ]
+}

@@ -1,0 +1,464 @@
+{
+    "audio_file": "022 - LangGraph Implementation _ AI Engineer Course(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2482.069,
+    "segments": [
+        {
+            "start": 0.27,
+            "end": 29.87,
+            "text": "Hello friends, so in the previous session, we had seen the introduction of Langraph. Today we will see the implementation of Langraph. When you read anything, like when you have read DSA, Python, C++, then you must have done a hello world. Let's print hello world and see if it is working or not. We will do the same thing today. There will be no AI or LLM in this. Today we will just teach you how to code Langraph so that you get an idea. And we are saying one thing again and again that Langraph is not a rocket science technology."
+        },
+        {
+            "start": 29.87,
+            "end": 59.02,
+            "text": "The more you think that you won't get anything if you don't read the langraph, okay? Langraph is a framework. What does framework mean? If you have to write 200 lines in order to do something, and it's going on and on, then the framework makes it easy. That's all there is to it. There is no such thing in the world, in AI engineering in general, that you can't do it without a langraph. I mean, there is no such thing that you have to read the langraph to do it, otherwise you won't be able to do it. It's just a framework."
+        },
+        {
+            "start": 59.02,
+            "end": 76.21,
+            "text": "if else, if else is written a lot and langraph makes it easy. That's all there is to it. So let's go. In today's lecture, we are again saying that nothing is related to AILLM. In one file, you will understand what a langraph is, how a langraph is used, when it is used, how it is used. Okay? So let's go."
+        },
+        {
+            "start": 76.43,
+            "end": 104.66,
+            "text": "Now, what is the best way to explain a line graph? What we discussed yesterday? What is a line graph? Consider it as a flow chart. It had a state, a node, an edge. But you must have forgotten all that. No problem. Imagine a simple DSA problem. Someone has given you a DSA problem. What is the problem? It is a very easy problem. Son, we will give you a number in the input. You will say, okay, we will give you a number. What do we have to do now? Now, what is your job? If that number is less than 100,"
+        },
+        {
+            "start": 104.66,
+            "end": 128.62,
+            "text": "What is it? Less than 100. So you have to keep doubling it. What do you have to do? You have to keep doubling it. As soon as that number is more than 100 or equal to 100, then you have to stop and print something. That means if you have given a number 5, then 5 is less than 100. So you have to make 5 as 10. Then you have to make it 20. Then you have to make it 40. Then you have to make it 80. Then you have to make it 160."
+        },
+        {
+            "start": 128.62,
+            "end": 158.53,
+            "text": "As soon as the number becomes 160, that means as soon as the number becomes more than 100, you have to stop and print it. This is the question. So how will you solve it? There are many ways to solve it. You can solve it by writing a while loop. While n is less than 100, so n is equal to n into 2. As soon as it breaks, you will print n. You can do it with for loop. It is a variety of method. What does it mean to say? If we think about this question generally, what you have to do is that you have to"
+        },
+        {
+            "start": 158.53,
+            "end": 184.53,
+            "text": "You have to keep doubling and as soon as the number is more than 100, you have to stop. That means you have to finish your game. You have to do this. In the crux, you have to do this. You can write it however you want. Write while, do while, ifs, elses, anything. But at the crux, what you have to do is, you have to keep doubling the number. How long do you have to do it? Until it is more than 100. And as soon as it is more than 100, you have to finish it."
+        },
+        {
+            "start": 184.53,
+            "end": 206.96,
+            "text": "And you have to keep doing this double. As soon as it happens, you have to stop. Now, in this, you will understand the lang graph the best. Why will you understand the best? Because the lang graph gives you exactly this. The drawing we made for you, the drawing we made for you, the lang graph does this. Once you think of that drawing in your mind,"
+        },
+        {
+            "start": 206.96,
+            "end": 236.45,
+            "text": "What should happen? When we were in class 10, I was in computer science. I don't know how many of you were there. As far as I remember, you must have studied computer science in college. There was a thing which was called flowchart. What was it called? It was called flowchart. What used to happen in flowchart? You had to make a box drawing. What used to happen in that? You used to start by making a start circle. After that, there used to be a processing node. After that, it used to be conditional by making a diamond."
+        },
+        {
+            "start": 236.45,
+            "end": 250.86,
+            "text": "Now what used to happen here is that there used to be a condition that whether this condition is being met or not. Now two things were possible in this condition that either you can do yes or you can do no. So if you say yes, then you used to go back to this."
+        },
+        {
+            "start": 250.86,
+            "end": 277.5,
+            "text": "and suppose if this condition is no, then after no, suppose you go to another processing and at last your flowchart, your program is over. This kind of flowchart was used. Those who have studied in 9th grade will remember that flowchart used to say this. Lang graph implements this flowchart. This flowchart helps to put this flowchart in the code. Do you understand? Okay. How does it do it and how will you use it? It is very simple."
+        },
+        {
+            "start": 277.5,
+            "end": 305.79,
+            "text": "See, there are three types of things in a langraph. The first thing in a langraph is called a state. State means, as we explained in the previous lecture, it is a shared whiteboard. What is it? It is a shared whiteboard. It is a shared whiteboard which can be seen in every person's program. Now, what does shared whiteboard mean? In an office,"
+        },
+        {
+            "start": 305.79,
+            "end": 335.36,
+            "text": "Five people are working in one office. Five engineers are working. That's a good thing. Five engineers are working on one project. Okay. Now assume that five engineers are working on five different things. One person is making the backend. That means one person is making the backend of the website. One person is making the frontend. One person is making the database. One person is making its payment gateway. One person is making its login system. So five people are working on five different ways. Okay."
+        },
+        {
+            "start": 335.36,
+            "end": 365.07,
+            "text": "Every morning at 10 am, the manager comes and asks the whole team to update the project. What do they do for this? There is a whiteboard in the office. What is it? There is a big whiteboard in the office, which can be seen by all five engineers. Everyone can see that it is written on the board. Now, as the work goes on, he writes his things on the board. Suppose, when a person made a database, he wrote on the whiteboard that the database"
+        },
+        {
+            "start": 365.07,
+            "end": 392.74,
+            "text": "It is ready. This thing will be visible to all five. Suppose the payment gateway that was being made, there was some error in it. So he went and wrote that in my payment, Paytm has been integrated. And it has not been integrated on the phone. It has not been integrated on the phone. Everyone can go and read this too. The front-end person can write that suppose the front-end person had to make 5 pages in front-end. So he can say that 3 pages have been made."
+        },
+        {
+            "start": 392.74,
+            "end": 398.75,
+            "text": "and 2 pages have not been created. What does it mean to say? This whiteboard is like an update board."
+        },
+        {
+            "start": 398.75,
+            "end": 426.03,
+            "text": "In your program, whatever changes happen, like in the above program, when we were writing that double a number till 100, in this program, tell us what was changing? What was changing? This number was changing. When the program started, you got 5. Once you doubled it, it became 10. Next time you doubled it, it became 20. Then it became 40. So what data is changing in the program? This number is changing. And exactly,"
+        },
+        {
+            "start": 426.03,
+            "end": 451.82,
+            "text": "This data is written on your whiteboard which can be seen and read by all functions of the program. This is the work of state in Elangraph. Now when state is this, the next thing is nodes. What are nodes? These five engineers are nodes. These five engineers are one node. What are they? They are nodes. Every engineer is a node. What does node mean?"
+        },
+        {
+            "start": 451.82,
+            "end": 478.22,
+            "text": "The person who is working in your program, in our case, if we are writing in Python, then Python functions can be nodes. The person who is working on the data of this whiteboard, the person who is working directly on the data of this whiteboard, what is he called? He is called nodes. Now,"
+        },
+        {
+            "start": 478.22,
+            "end": 505.73,
+            "text": "One very important thing to understand is that there may be 10 functions written in your program. It is not necessary that every function is a node. Some functions can also be without a node. For example, if there are 5 people in your office and there is a person in your office who makes everyone drink tea. This person is not a node. Why is this person not a node? He is also doing the work of making everyone drink tea."
+        },
+        {
+            "start": 505.73,
+            "end": 524.66,
+            "text": "If these five are working, then this is also working. But this is not a node. Why is it not a node? Because it is not directly working on this data. It is not directly working on this website. So this person will never go to the board and write that today we made three people drink tea and two people did not drink tea. No, that is not needed."
+        },
+        {
+            "start": 524.66,
+            "end": 543.02,
+            "text": "Similarly, if you say in your program that my data is this number, then it is possible that there may be some other function in your program, some other work is being done, any work. But if it is not directly interfering with this number, then it is not a node, it is a general function. Who is a node?"
+        },
+        {
+            "start": 543.02,
+            "end": 569.62,
+            "text": "which is working on the state or the data written on the board and is changing that data. Do you understand? So, there is no node to serve tea, there is a general person to serve tea. These five people are nodes. Why? Because they are directly working on the data written on that board. Good thing. Third, what is third? Edges. What is third? Edges. Now when a person is a node, now suppose in your program,"
+        },
+        {
+            "start": 569.62,
+            "end": 598.72,
+            "text": "There are five nodes and five people. Now there should be some connection on them. Why is a line graph called a graph? What is a graph? When you were studying DSA from me, the collection of vertex and edges is called a graph. When we were studying graphs, we were studying that there used to be a zero, a one, a two, a three. There used to be edges between them. That's why this graph will be made. So what is edges? Nodes connect edges. Nodes connect"
+        },
+        {
+            "start": 598.72,
+            "end": 626.51,
+            "text": "connect karte hai edges connect karte hai edges ab ye jo connection hai ye siddha siddha bhi ho sakta hai siddha siddha ka kya matlab hai ki maan lijiye aap ek kaam banaye aur aap likh diye ki jab ek node 1 matlab koi ek function chalega uske baad directly node 2 chalega matlab dusra function chalega iss example me agar maan lijiye ek aadmi backend bana raha hai to aap aisa bol sakte hai ki jaisi backend ban jayega"
+        },
+        {
+            "start": 626.51,
+            "end": 647.66,
+            "text": "directly after that, front-end will be made. After that, front-end will be called. What can be said? Either these edges can be conditional edges. What can be? Conditional edges can be. What does it mean to say? You are a person whose work is to make back-end. So, you can also see that now if"
+        },
+        {
+            "start": 647.66,
+            "end": 674.99,
+            "text": "If the back-end is successfully created, then the next call will be of the front-end. But if the back-end is not successfully created, if there is an error or failure in it, then another person will be called. For example, a subject matter expert or Claude will be called. So if the back-end is successfully created,"
+        },
+        {
+            "start": 674.99,
+            "end": 688.69,
+            "text": "The next person will be front-end. But if the back-end is not made successfully, then there will be a call. This is called conditional edges. So, you are understanding. In a line graph... In a line graph..."
+        },
+        {
+            "start": 689.04,
+            "end": 709.46,
+            "text": "Langraph is made up of three things. State, node and edge. State means whiteboard. Node means the one which works directly on the whiteboard data and changes it directly. Edge means connection between all nodes. What will happen after one node? What will happen after that? Line. Simple line. Edge means line. Now how do we write it? How do we do it in code? It is very simple."
+        },
+        {
+            "start": 709.58,
+            "end": 738.38,
+            "text": "Now what is state? We call it whiteboard but we can't write whiteboard in whiteboard program. That's why state is a dictionary. What does dictionary mean in Python? Key value pair. Key value pair means the name of the key and the value of the value of that thing. So if we see our program, what are we doing in it? We are doing the number. What is changing in our program? That number is changing. So we can write that our state"
+        },
+        {
+            "start": 738.38,
+            "end": 764.93,
+            "text": "It is written like this, class and state and what is this? A type dictionary. Okay. And how many things can you keep in this? So we have to keep only one thing on our board, which is a number. Its name is number. And what is this? This is an integer type. Number and integer. If something else was changing in your program, suppose you are making a whiteboard which represents a man."
+        },
+        {
+            "start": 764.93,
+            "end": 780.99,
+            "text": "you can write as much data as you want on whiteboard"
+        },
+        {
+            "start": 780.99,
+            "end": 802.7,
+            "text": "But when you write this, it means that the lang graph has made a white board. It has written number on it. What is the value of this number now? There is nothing now because you have not told it the value yet. It is just written number. As the value of this number changes or you keep saying, this number will be updated here and this board lang graph."
+        },
+        {
+            "start": 802.7,
+            "end": 831.25,
+            "text": "in his office that he is writing a number there. That is the value of the number. And all the nodes together can see the value of this number. Yes, at a given point of time, the value of the number is 10. Okay, someone teased him. Okay, someone teased him. Everyone knows everything. Do you understand? Okay. What is a node? A node is a simple Python function. Simple Python function. But, but, but. Now suppose you write a function, double. The work of double is to double the number. But there is a way to write it."
+        },
+        {
+            "start": 831.25,
+            "end": 853.42,
+            "text": "Definition of double. You can give any name if you want. What will go in its argument, in its parameter? This whole state, this whole whiteboard will go. This whole whiteboard will go. It will go like this. And every node needs to return only one dictionary. Every node needs to..."
+        },
+        {
+            "start": 853.42,
+            "end": 883.31,
+            "text": "that it returns a dictionary. You will know why this happens now. You have written this function. Now, what is the name of this function? Now, what is the work of double? Reading the number written on the board now and doubling it. So, how will the number be read on the board? This number will be read. See, the number of the board will be read like this. This will be read. Board number is equal to state number. See this."
+        },
+        {
+            "start": 883.34,
+            "end": 912.72,
+            "text": "State ka number. Pass. Padh liye aaye. Yeh kya hai? Yeh line ka matlab hai ki board pe dekho abhi jo bhi value likhi hui hai usko store karlo board number me. Pass. Pass. Pass. Ab is double ka kaam kya hai? Ab aap kariye. Ab aapka jo bhi kaam hai is number pe kariye. To hum bolenge ki new number is equal to board number into 2. Achhi baat hai? Padh liye aur new number ko double kar liye. Achha."
+        },
+        {
+            "start": 912.72,
+            "end": 941.25,
+            "text": "but who will update the board? update lang graph if you return this what will you do? return what is the return type of this? dictionary means key value pair so whoever you want to update whichever data points you want to update return them so this function this double how many data was updated? only one data that number has been updated so what will it say?"
+        },
+        {
+            "start": 941.25,
+            "end": 970.8,
+            "text": "The new value of the number written on the board, make it a new number. Make it a new number. Your note is ready. See, this is your note. Why is this a note? First of all, you are giving the whole state in its argument. Meaning, it can read the whole state. It can read the whole board. What does it return? It returns the key value pair of the dictionary. What does it do? It reads the board number."
+        },
+        {
+            "start": 970.8,
+            "end": 992.42,
+            "text": "He doubles it and returns it. As soon as this person returns it, this value will be updated on the lang graph board. You will not need to update it separately. What is this called? It is called a node. What is this? It is a node."
+        },
+        {
+            "start": 992.42,
+            "end": 1020.37,
+            "text": "You have written this node, write another node. Write another function whose name we will give as finish. Finish means it will end now. So how will we make finish? In the same way, in the same syntax. Definition of finish. Now because our finish is also a node, then what argument will it take? It will take state. Every node will take state. Every node will take state. It's a good thing. What is necessary to return? It is necessary to return dictionary. Okay. Now what is the work of finish?"
+        },
+        {
+            "start": 1020.37,
+            "end": 1050.13,
+            "text": "the work of finish is nothing, the work of finish is to print the number of the board so first of all read the number of the board board num is equal to read the number written on the state ok read it now what will you do? print it print it print the board num ok what will you do with return? return you have to do dictionary only but you haven't changed anything you haven't changed anything do the same do the same number"
+        },
+        {
+            "start": 1050.13,
+            "end": 1078.75,
+            "text": "Do the same thing. Don't update anything. You haven't updated anything. Okay. No problem. Number. And what will happen to this? Board number. Board number. So, is finish updating anything from board? No. It is reading. It is printing. What will happen after this? After this line? Nothing will happen. Nothing will change on board. Because it didn't do anything. It took double this number. It doubled it. And sent this number here. So, it updated on board. Finish is not doing anything in it. Finish read that."
+        },
+        {
+            "start": 1078.75,
+            "end": 1099.81,
+            "text": "Print it and write the same thing here. So, will anything change on the board? No, it will not change. What will happen? It will not change. Do you understand? So, what happened to these two? It became a note. It became a state and a note. How do we make an edge? Now, see what we will do. How do we make an edge? Now, what is the method of making an edge?"
+        },
+        {
+            "start": 1099.81,
+            "end": 1125.12,
+            "text": "You can make the edge direct or conditional. What does conditional mean? We want to have two edges in this program. First of all, there should be one node named double. We have just made double. And there is one node named finish. Now, where will we start? We will start with double."
+        },
+        {
+            "start": 1125.12,
+            "end": 1154.86,
+            "text": "How long will double run on that number? Until that number is less than 100. If that number is less than 100, then double will run again and again and again. What does this mean? The number written on the board is 5. It will be 10. It is still less. After 10, it will be 20. It is still less. After 20, it will be 40, 60, 100. How long will this run? Until it is less than 100. After it is more than 100, the finish will run. So there should be one person to decide whether that number is less than 100 or more."
+        },
+        {
+            "start": 1154.86,
+            "end": 1170.45,
+            "text": "For this, we will write one more function which is not a node, but a general function, a person who makes you drink tea. In general, it has some helping work. It is not directly a node. So, what will we write? Definition of"
+        },
+        {
+            "start": 1170.8,
+            "end": 1197.76,
+            "text": "Decision. Decision. You can give it a complete state. You can give it a complete state. But its work is not to return a dictionary. Suppose its work is to return a string. Its work is generally to return a string. It will do only one thing. If the state's number is less than 100, then it will return a string."
+        },
+        {
+            "start": 1197.76,
+            "end": 1227.42,
+            "text": "which we will call double. This string will return double. Else, this string will return whose name will be finish. Its name will be finish. See this. This function. Is this function a node? No. This function is not a node. Why? Because it is not returning dictionary. It is not directly affecting the things of the board. It is just reading the things of the board and taking a decision. So our flowchart will look something like this. You will start"
+        },
+        {
+            "start": 1227.42,
+            "end": 1254.64,
+            "text": "You will start with double and you will give any value of number on your board. Every time, every time, double will ask this person, will ask this decision, what is the decision? If his decision is double, then double will call himself. If this person's decision is finished, then double"
+        },
+        {
+            "start": 1254.64,
+            "end": 1284.03,
+            "text": "will call finish. And as soon as finish is called, your program will end. Meaning, what is your starting node? Your starting node is double. What will double do? It will double check every time. It will double check every time. Listen, should we make a decision? If this person makes a decision of double, then what will double do? It will call itself. If this person makes a decision of finish, then who will double call? It will call finish. And as soon as finish is called,"
+        },
+        {
+            "start": 1284.03,
+            "end": 1297.41,
+            "text": "what is the work of finish? just print the number and after finish your program will be done so you understand this now we will show you its code so you will understand more"
+        },
+        {
+            "start": 1297.41,
+            "end": 1317.62,
+            "text": "It should be clear as to why we are making it so complex. If you wanted, you could have done everything in one function. The purpose is not to explain this question. There is no need for an hour long video to explain this question. The question is to be doubled. We want to explain to you what everything is and how everything is connected. That is why we are doing this. There was no need to write this function."
+        },
+        {
+            "start": 1317.62,
+            "end": 1346.34,
+            "text": "This double could have been done by itself but we want you to learn how to add conditional edges and how to add direct edges. How to make a node an entry point and how to make a node an exit point. We want you to learn all this. Come to the code, you will be very happy. Come to the code. We are running this in a general google collab. You can do this there too. To run there, you have to do UV add lanchan. We are doing it in google collab. My laptop is not open."
+        },
+        {
+            "start": 1346.34,
+            "end": 1377.42,
+            "text": "So, let's start. First of all, what you have to do is from typing import type dict. And from lang graph dot graph import end and state graph. State graph. Import two things. Let's tell you what happens. First of all, make your state. How to make state? Class. State. Which type?"
+        },
+        {
+            "start": 1377.42,
+            "end": 1404.7,
+            "text": "Type dict type. Okay. What will happen in this? What do we have to keep in our statement? How much data do you have? You have one data, right? Keep its name as number. And make it as an integer type. Your class is over. Okay? Now, you come and make your notes. Make your notes quickly. So, first of all, we make a note whose name we keep as double. What will double take? State. State. And what will double return do? Dictionary. Let's make it a little like this. Okay? Yes, okay. It should work."
+        },
+        {
+            "start": 1404.7,
+            "end": 1435.28,
+            "text": "Dictionary. What is the work of double? What is the work of double? First of all, you have to read the number of the board. How will you read it? With the number of the state. You will read it like this. Its autocomplete has gone bad. Okay, no problem. You will get the new number. How will you get the new number? By doing board num into 2. After that, we will print it. What do we print? In double. We have printed it in double. What is he doing?"
+        },
+        {
+            "start": 1435.28,
+            "end": 1460.38,
+            "text": "ctrl c ctrl v back my keyboard yes ok we will print it in double ok we will print it in double and we will print this number also we will print this number as new number good thing after that its work is done so what you have to return"
+        },
+        {
+            "start": 1460.38,
+            "end": 1478.19,
+            "text": "whatever you want to update you can return more than one thing but keep one thing in mind that whatever you are returning here it is not like you can return on one key value as much as you want suppose you have four things on your board name, age, address and phone number"
+        },
+        {
+            "start": 1478.19,
+            "end": 1507.23,
+            "text": "if you have a node which is modifying name and phone number then you can return new name in name and new phone number in phone number but you can't return things which are not in state now suppose there are 4 things written in state that man's name, his age, phone number and address what are you returning in a node? his wife's name, where is his wife's name in state? you have to return whatever is in state if you want to change something then write it in state then only you can return, it shouldn't be like this ok? let's go this became your def double"
+        },
+        {
+            "start": 1507.23,
+            "end": 1541.09,
+            "text": "According to this, we also make the def finish. You make the def finish. And keep the name of finish as finish. Okay, okay, okay. It will read the boardnum. And it doesn't need to do all this. So it will just print int finish. And it will print its boardnum. What will it do to its boardnum? It will print it. And it will... Oh, what happens? The mood is bad. Yes, okay."
+        },
+        {
+            "start": 1541.09,
+            "end": 1574.22,
+            "text": "He has gone mad. I don't understand what this keyboard wants and thinks. Let's write it this way. The control is not working, so what will we do? BoardNum and the number is also BoardNum. We will change the keyboard. This is its job. It has no other work to do. Is it okay? Is it finished? Okay. Now write your third function. What was the third function? Decision. Decision. Def decision. Okay. What will Def decision do?"
+        },
+        {
+            "start": 1574.22,
+            "end": 1608.43,
+            "text": "This too will take the state. Let's see where it is going. It is not working. Is it not working here or not? It is working everywhere but not here. The problem is happening here. Now it is fine. Now what can we do? It is not working. It is not working. It is not working. It is not working. It is not working. It is not working."
+        },
+        {
+            "start": 1608.59,
+            "end": 1638.69,
+            "text": "if the state's number is less than 100 if the state's number is less than 100 if the state's number is less than 100 then what will it return? it will return double else what will it return? finish don't use this software google art neither it is auto-complete nor anything else never use this"
+        },
+        {
+            "start": 1638.69,
+            "end": 1667.74,
+            "text": "ok we have told you done write all three things return return return ok take all three things ok write all three nodes now it comes to how we will add it in our graph now you have to make your graph slowly slowly so first of all initialize your graph initialize your graph we give its name builder this is syntax you have to remember it slowly builder is equal to state graph"
+        },
+        {
+            "start": 1667.74,
+            "end": 1694.78,
+            "text": "and your own state. What does this do? It initializes your graph. Keep G capital in the state graph. Okay. It initializes. Now you have to add both your nodes to the graph. How do you do it? builder.addNode Now you have to give two things in this. The name of the node. You can give anything in this. It is not necessary to give double. You can give it as per use. What is next?"
+        },
+        {
+            "start": 1694.78,
+            "end": 1720.5,
+            "text": "the name of exact python function so what is the name of our python function double so here we have given double and the name of node is also double so generally people do this because there will be confusion you can keep the name of node something else if you keep the name of node triple and your python function is double then there will be confusion generally people keep the name of both the same ok this will be builder in the same way add the finish builder.add"
+        },
+        {
+            "start": 1720.5,
+            "end": 1742.83,
+            "text": "node, name it finish, you can name it whatever you want and which is the python function? the python function with finish both the nodes have been added to your graph now what do you do? builder now what do you do? entry point means from which node should the program start flowchart will start from somewhere"
+        },
+        {
+            "start": 1742.83,
+            "end": 1770.58,
+            "text": "Now, when you used to do the question of graph, it used to have source node, source node. From where to start? Start from 0. So, from whom do you want to start? We want to start from double. From whom to start? Double. Means, my graph should go on double. So, what we do is, builder.setEntryPoint. SetEntryPoint. From which node? In this, you have to remember that you have to keep the name of the node."
+        },
+        {
+            "start": 1770.58,
+            "end": 1795.39,
+            "text": "not the name of python function but the name of node because our node name is also double so you write double here but that's why we are saying that always try that both remain same now you write here prapyush and here you put double then it will be wrong ok so here the name of node langraph is recognizing your nodes by the name of node write set entry point now now now what we said conditional edge now your program will go first on double"
+        },
+        {
+            "start": 1795.39,
+            "end": 1825.5,
+            "text": "you have two options on double if that number is less than 100 then double should call itself this means double should call itself again if that number is more than 100 then double should call finish so you have to add that we will add that builder.add conditional edge this is conditional edge means according to condition edge will go according to condition edge will go now how to write this first of all"
+        },
+        {
+            "start": 1825.5,
+            "end": 1850.82,
+            "text": "From which node are you starting edge? From double. We have to get edge from double. Okay. On which? Who is on decision making? Our decision function is decision. How much decision does your decision function give? Your decision function either returns double or it returns finish. Now what you have to write is that if your answer is double,"
+        },
+        {
+            "start": 1850.82,
+            "end": 1878.35,
+            "text": "then where do you have to add edge? if your answer is double then where do you have to add edge? back to the double node so write double here now if your condition is finish then where do you have to go? you have to go to finish write finish in inverted comma see this is finished now what does it mean? let me explain you"
+        },
+        {
+            "start": 1878.54,
+            "end": 1898.27,
+            "text": "What does this mean? Add conditional edge. What does this mean? First of all, this is from which node are we taking edge? We are taking edge from double. Okay. Where is decision making happening? It is happening here. How many types of answers can we get from this function? Two types. If the answer of this function is double, then where should your node go?"
+        },
+        {
+            "start": 1898.27,
+            "end": 1927.12,
+            "text": "should come back to the double note. If the answer is finish, then where should your note come? It should come to the finish note. Do you understand? Okay. Once you come to the finish note, then your program should end. So here you will add one more edge, which is not conditional, a simple edge. If you come to the finish once, then where do you have to go? End. End means your graph is over. End means your flowchart is completely over."
+        },
+        {
+            "start": 1927.12,
+            "end": 1956.83,
+            "text": "did you understand? now you have to make a graph by compiling builder. you have made your graph by compiling builder. now see your graph is ready now how will we run it? so we will run it like this if name equal equal to main run it like python does what is the syntax of this?"
+        },
+        {
+            "start": 1956.83,
+            "end": 1982.16,
+            "text": "Name is equal to main. Now how will we do this? We will run this. Result is equal to graph.invoke. Graph.invoke. Now you have to give values of your state. What is there in your state? What is its initial value? What do you want? We want that my initial value should be 5. And close it by doing this. Is it over?"
+        },
+        {
+            "start": 1982.16,
+            "end": 2008.59,
+            "text": "That's it. You don't need to do anything after this. So look at this. Now let's run this. Let's see if there is any syntax error or not. This guy has made it very strange today. I don't know what is the problem in running it so much. It is running. It is running. It is running. Let's run it and then we will explain you once again the whole code till the start. First let's see if there is any mistake. Is there any mistake here and there? Are you able to see it? Okay. It is running."
+        },
+        {
+            "start": 2008.59,
+            "end": 2034.35,
+            "text": "till then we will revise what we have done first of all we have made a state, make as many data points as you want after that make your nodes, it is important that you return the dictionary of key value pair make as many nodes as you want write as many helper functions as you want but this decision is not a node after that you have to make your builder and what is this?"
+        },
+        {
+            "start": 2036.69,
+            "end": 2062.9,
+            "text": "After that you have to add your notes. After that you have to decide that... What is it saying? From typing import type-dedict should not be there. Type-dedict, type-dedict, why should it not be there? Okay, is it type-dedict? It is type-dedict. Okay, let's do it here too. Type-dedict, okay."
+        },
+        {
+            "start": 2066.1,
+            "end": 2091.14,
+            "text": "so what you have to do is first add your nodes so all the nodes will come in a circle there is no connection between them yet after that choose your starting node that we have to start our execution from this node after that if you want you can add a conditional edge that you are on double there are two paths from double either you come back to double means you keep doing it or you go to double finish who will take this decision?"
+        },
+        {
+            "start": 2091.14,
+            "end": 2121.04,
+            "text": "This decision function can take anything. It is not necessary that the decision function returns a string. Anything. It can return a yes or no. It can return an integer. It is up to you. You can make it as you want. After that, whatever decision this decision takes, if it takes a double decision, it has to go to the double node. If it takes a finish decision, it has to go to the finish node. After that, connect the last node to the end. As soon as you reach the finish node, your program will end. Oh man! Sad conditional edge."
+        },
+        {
+            "start": 2121.26,
+            "end": 2158.48,
+            "text": "Conditional. What is the spelling of conditional? This is what it is. Conditional. What is the spelling of conditional? It has bothered me. Conditional. This is the spelling of conditional. I have written this too. Don't use Google collab. If someone is watching Google collab team then we will do that. We will criticize them. They make useless software. Okay. Everything is empty. Oh man. Condi."
+        },
+        {
+            "start": 2158.48,
+            "end": 2193.58,
+            "text": "ok ok copy paste is happening and it is working now let's see it should work ok till then let's explain once it is done then you compile your graph and you go and invoke your graph invoke means the initial value of the things on the state there should be something on the whiteboard if you will give some value of number then it will work you go and write it now it is working it will work you should not get any error"
+        },
+        {
+            "start": 2193.74,
+            "end": 2246.4,
+            "text": "I think it should work. Let's see the output. builder.add conditional edge. It's there. It's edges. Wait, don't go. Wait. It's not stopping. Let's go. It's conditional edges. Take care of syntax. Let's go. Add conditional edges. I'm in a bad mood."
+        },
+        {
+            "start": 2246.4,
+            "end": 2329.54,
+            "text": "What is it doing? I don't know. Why does it take so much time to run? Are you crazy? It's stuck. It's weird. It's stuck. You guys can run it. I don't know what it's doing. We won't use this collab after today. Okay, let's go. And... Can you see? It's making it weird. What is the syntax of install? The video is too long. No problem. It will be with you too. That's why we show everything. Okay? All this..."
+        },
+        {
+            "start": 2329.54,
+            "end": 2382.22,
+            "text": "You should watch it. It will happen with you too. We don't make such perfect videos. We don't know so much editing. Let it happen. Let's see if it works or not. Oh God! It has used 2 GB. I think it is difficult to run the LAN chain. Okay. Okay. Okay. Turn it off. Yes. Now we will run it. It is working. It is working. It is working. It is working. It is working."
+        },
+        {
+            "start": 2383.38,
+            "end": 2419.63,
+            "text": "Oh, man, that didn't happen. After conditional edge, I couldn't copy that much. Okay, copy and paste is happening here. Copy and paste from there. Let's write here. And let's run it. Okay, now it will work. It's working. Okay, see. How did 6 get printed on double? Okay, see. Now we started with 3. Let's start with 5. Okay, now see what will happen."
+        },
+        {
+            "start": 2419.73,
+            "end": 2449.1,
+            "text": "What does it mean? First time it goes on double. Double first doubles it and then prints it. So you see what is the first print? 10. 20, 40, 80, 160. As soon as 160 happened, where did the next line go? In the finish. The finish came out after printing it. This is a line graph. So it was a very simple thing but it took a little time. Try to run it on your laptop. Don't run it here. You will also have this problem. So you understood this. Now try it in your own way. There are different different approaches."
+        },
+        {
+            "start": 2449.1,
+            "end": 2477.71,
+            "text": "There is no use of AI in this. Whatever program you do, you can do it with PlanGraph. Where is AI used in this? It is not used anywhere. Try simple programs. Think about what happens. Make different types of nodes. Update different things. See what is happening. Is it updating from your node or not? Does it read other nodes or not? How is helper function behaving? What should be the starting point? Add edge. Add normal edge. Conditional means do as much experiments as possible in this. Sit down."
+        },
+        {
+            "start": 2477.71,
+            "end": 2481.97,
+            "text": "So let's meet in the next video. Thank you so much for coming."
+        }
+    ]
+}

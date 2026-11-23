@@ -1,0 +1,254 @@
+{
+    "audio_file": "010 - Ep 10_ Streaming (Like ChatGPT) _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1115.005,
+    "segments": [
+        {
+            "start": 0.59,
+            "end": 22.9,
+            "text": "Hello kids so today's lecture is about streaming which is a short and sweet video episode. This is the smallest and easiest topic that we have studied so far. Before this, the video was not coming since 3 days. People were saying that the video is not coming. There is a reason for that. Let me tell you honestly that I have another job. It is not that you have to do that job for 24 hours that's why they don't make videos."
+        },
+        {
+            "start": 22.9,
+            "end": 49.44,
+            "text": "My job in Akamai is not that kind of job. It is not a job of data entry. You have to work from 9 to 5, you have to do data entry, you have to leave at 5. It is not that kind of job. Generally, when you do a software engineering job in a product company, you also do it at some point, that's why I am telling you. So what happens is that you have to solve some problem that day. What do you have to do? You have to solve the problem. No one has seen that problem before today. The same problem is solved in a product company. What happens in a service company?"
+        },
+        {
+            "start": 49.44,
+            "end": 66.45,
+            "text": "You get normal work like this is already made, do this in this. In a product company, whatever big bug or feature is given to you, that problem has not been solved before the ad, so you have to solve it by sitting. It is not like you go and tell Claude to write this, it is done. No, it is not like that, it is very complex."
+        },
+        {
+            "start": 66.67,
+            "end": 86.51,
+            "text": "So sometimes what happens is that the work that we get on Monday and Tuesday does not get completed by 5 pm. After that, if we make this video of AI, then the problem is that now we have to read a little bit to make the video of AI, then we have to explain it to you. During this time, it keeps going in my mind that the company's work would have happened in it, then it would have happened."
+        },
+        {
+            "start": 86.51,
+            "end": 111.84,
+            "text": "So we can't do much multitasking or contact switching. We don't know how to do it. So we were doing the same thing for the last 3-4 days. Now that the company's work is over, then we are making this video with a light mind. Now that tension came out of my mind that the work is not done, it is not going on in my mind. That's why sometimes it doesn't come."
+        },
+        {
+            "start": 111.84,
+            "end": 139.44,
+            "text": "We will finish it, but we will not be able to solve it in the comments. We will not be able to solve it in the comments. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want to make any contact switching. We do not want"
+        },
+        {
+            "start": 139.7,
+            "end": 163.58,
+            "text": "Streaming is a very small topic. Basically, when you use ChatGPT, you use it to explain something. For example, you say explain the internet or answer ADSA. You might have noticed that when you type explain the internet or explain ADSA problem,"
+        },
+        {
+            "start": 163.58,
+            "end": 178.69,
+            "text": "It's not like ChatGPT gives you the full answer in one go. It's not like that. Try to remember. Whenever you have used ChatGPT, whatever ChatGPT you have used, what happens is that the answer starts printing one by one on the screen. Is it or not? Try to remember. Whenever you use it, whenever you use a big..."
+        },
+        {
+            "start": 178.69,
+            "end": 197.1,
+            "text": "You can ask for a small answer like what is my name? You can ask for a big answer like 10 lines or 20 lines. You can ask for a code of DSA or a code of Lead Code Guard DSA. You can ask for a code of 50 lines. You can ask for a code of 50 lines. You can ask for a code of 50 lines."
+        },
+        {
+            "start": 197.1,
+            "end": 209.25,
+            "text": "It doesn't happen that you ask him to tell you the DP code. So he thought for a minute and then you got the DP code. It doesn't happen like that. It happens slowly. As soon as you ask chat GPT, it says working."
+        },
+        {
+            "start": 209.25,
+            "end": 238.77,
+            "text": "What is working? You do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this and then you do something like this"
+        },
+        {
+            "start": 238.77,
+            "end": 255.57,
+            "text": "you are watching this youtube video then how are you watching it? do you know how the network works?"
+        },
+        {
+            "start": 255.66,
+            "end": 285.26,
+            "text": "this whole youtube video that we have made is of 1GB this 1GB is not in your phone right now, it is as much in your phone as you are watching right now slowly slowly the video is coming to you and you are feeling that it is looking very continuous because it is coming so fast that you are feeling that yes we are watching this, we are watching live, we are not watching live slowly slowly slowly this 1GB video is being sent by bite by bite, chunk by chunk to your mobile and you are able to see it this is called streaming when you send a stream of objects"
+        },
+        {
+            "start": 285.26,
+            "end": 311.79,
+            "text": "stream of object. If you have 10 balls and you are playing catch-catch. One ball is caught, second ball, third ball, fourth ball, fifth ball. If you don't throw 10 balls at a time, how will it catch? This is called streaming. What is this? There is a mode in LLM. Its name is stream. By default, what happens is that stream is equal to false. By default, what happens is that stream is equal to false. Means you don't have to stream."
+        },
+        {
+            "start": 311.79,
+            "end": 341.07,
+            "text": "Now, when you don't want to stream, what is your answer? When the entire answer is generated, let's say, explain internet in 50 lines. So, when LLM will think of this entire 50 lines, then it will send you instantly and you can print it. When you make stream is equal to true, then what happens? Now, if you ask chat GPT or your grog to explain in 50 lines, it may generate one line."
+        },
+        {
+            "start": 341.07,
+            "end": 369.38,
+            "text": "If it generates 1 line or 2 lines or 3 lines or 4 lines, any small chunk, it will send you and you can read it. This is what happens when you do it in ChatGPT. In ChatGPT, streaming is true. So that's why you think that this guy is generating like this. What is this? This is the streaming. Gradually, you get small and this is called 1 line, 5 line, small part. This one part is called chunk. This one part is called chunk. Chunk means one piece."
+        },
+        {
+            "start": 369.38,
+            "end": 388.69,
+            "text": "It is the same as if you go to a hotel and order. What do people order? They order starter, cold drink, main course and then dessert. So the hotel owner doesn't do this that when the whole thing is made, when all four things are made, he will bring one and throw it on your table. It doesn't happen like this."
+        },
+        {
+            "start": 388.69,
+            "end": 405.06,
+            "text": "First comes cold drink, then starter, then main course, then dessert. So what is the hotel owner doing? He is streaming your food. And what is chunk? This starter is a chunk. Cold drink is a chunk. Main course is a chunk. Dessert is a chunk. So this is streaming."
+        },
+        {
+            "start": 405.06,
+            "end": 426.58,
+            "text": "But now the question arises, why does ChatGPT do this? It doesn't make a difference, right? You will think, what difference does it make? If we have asked you for 50 lines, now what are you doing in Streaming 2? You have shown us 3 lines, then another 3 lines, another 3 lines, and then 50 lines. Now if you send 50 lines at once, we will read it at once. It is not possible. Why is it necessary?"
+        },
+        {
+            "start": 426.58,
+            "end": 450.64,
+            "text": "The reason for this is that whenever a user, especially a human user, takes a service and tries to rate whether the service is fast or slow,"
+        },
+        {
+            "start": 450.64,
+            "end": 474.35,
+            "text": "Last item kab aaya isse decide nahi hota hai kya? Last item kab aaya isse decide nahi hota hai. Usually, hum log, insan kya kharta hai na? First item kab aaya isse decide karta hai ki service late hai ya gala. Ab khuch sochke dekhiye. Aap kisi hotel mein gaye. Aap kisi hotel mein gaye. Thik hai? Aap ye 3 cheeze order kiye. Kya kya? Aap starter order kiye, main course order kiye, aur dessert order kiye. Kya order kiye? Dessert."
+        },
+        {
+            "start": 474.35,
+            "end": 497.41,
+            "text": "Let's assume that the starter takes 10 minutes to make, the main course takes 30 minutes to make, and the dessert takes 5 minutes to make. Now if the hotel waiter waits for all three of you to make and tries to get all three of you at the same time without streaming, how long will your food take?"
+        },
+        {
+            "start": 497.41,
+            "end": 523.74,
+            "text": "will come after 30 minutes. Why? Because he is trying to bring all three. So it will take 30 minutes to make Paneer Butter Masala. Without Paneer Butter Masala, he will not bring the other two. So when will your food come? It will come for 30 minutes. Now you will sit for those 30 minutes, keep eating soft, keep it in your teeth, and will you say that this hotel is very useless, it is very slow service. This is what they say because it took 30 minutes to come. But what will the hotel do? You will have a starter."
+        },
+        {
+            "start": 523.74,
+            "end": 542.45,
+            "text": "He gave it to you in 10 minutes. He gave you the starter in 10 minutes. So you will be happy that the starter came immediately. Now you start eating the starter. As long as you eat the starter, now assume that your main course is also ready. After 30 minutes, he gave you the main course. After that, as soon as you eat the main course, he immediately gave you dessert. Now what will be your experience?"
+        },
+        {
+            "start": 542.45,
+            "end": 569.18,
+            "text": "Yes, it's a very good hotel. We ordered and the food arrived in 10 minutes. No, the food didn't arrive in 10 minutes. The main course arrived after 30 minutes. What came in 10 minutes? You got a chunk. You got your starter in 10 minutes. It was a small chunk. It wasn't your entire order. So the hotel took that much time. It took that much time. They gave you the starter in 10 minutes. You ate the starter. It took 30 minutes to give the main course. And after 5 minutes, they gave you the dessert. So if you look at the effective time of the restaurant, it took that much time. It didn't make it fast."
+        },
+        {
+            "start": 569.18,
+            "end": 580.16,
+            "text": "What is the perception in your mind that the hotel is very fast, we will go again and again. But if the hotel owner tries to give everything in one go, then you will think that this is a very bad hotel."
+        },
+        {
+            "start": 580.16,
+            "end": 608.64,
+            "text": "Why did it happen? Because humans, our psychology is that when the first item arrives, we rate it. When the first item arrives, we think that something is happening. Now we will wait. But when the last item arrives, it doesn't make much difference. If your first item arrives very late, then you will have a perception in your mind that it is a slow service. No matter that the time seems the same in both. That is why the company uses streaming. That is why ChargerPet uses streaming."
+        },
+        {
+            "start": 608.64,
+            "end": 631.71,
+            "text": "Suppose you ask for 1000 lines DSA code of ChatGPT. It takes 5 minutes to generate 1000 lines. If it tries to give you all the lines at once, then you will have to wait for 5 minutes. What will you do in those 5 minutes? You will complain to ChatGPT that it is a very slow service. They took the money from our pro plan and made us wait for 5 minutes."
+        },
+        {
+            "start": 631.71,
+            "end": 659.9,
+            "text": "But, if you generate one line, then it will take 10 seconds. As soon as you generate 10 seconds, one line will be sent to you. If the next line is generated, it will be sent to you. Now you are not waiting. What are you doing? Now you are watching the line being generated. It is possible that it will take 5 minutes to generate the entire line. Because it will take that much time. But now your waiting time is over. Now you have something to do, something to see. This first item,"
+        },
+        {
+            "start": 659.9,
+            "end": 673.26,
+            "text": "what is the first item? if it comes very early, then you think that the charge equity is very fast, let's ask from DSA, the answer comes immediately, it doesn't come immediately, it comes only after 5 minutes, you have something to do, that's why companies use streaming because"
+        },
+        {
+            "start": 673.26,
+            "end": 691.84,
+            "text": "When we rate any service, if we do something to send everyone together, then we say, leave it, it's a useless service. But if it will keep coming gradually, you will keep reading it gradually, then your mind will be occupied. This is the same hotel example. There is no other reason for it. This thing has been done only for human experience, to make human experience like this."
+        },
+        {
+            "start": 691.84,
+            "end": 711.98,
+            "text": "Now if this is the case, then some people will think that if streaming is such a good thing, then by default what should we say? That the stream is false. What we were doing till now, we were not doing anything till now. By default it was false. Why? Because there is a difference. When you make any AI product, you don't have to use streaming everywhere. When do you have to use streaming?"
+        },
+        {
+            "start": 711.98,
+            "end": 729.42,
+            "text": "When your end user is a human, for example, if you are designing a chatbot, then you should use streaming because a human is reading it. Who reads the response of the chatbot? A human will read it. But suppose you have a code user."
+        },
+        {
+            "start": 729.42,
+            "end": 755.04,
+            "text": "For example, if your LLM is generating a JSON file and it is going to another code, don't use streaming in this. Why don't you use streaming in this? Because this will make your JSON go bad. When you read JSON, you know what happens, right? This is what happens. And suppose it is written here that its name is Pratyush and its email is..."
+        },
+        {
+            "start": 755.04,
+            "end": 774.86,
+            "text": "This is your JSON. This is the whole JSON. This whole JSON has to go into the code so that the code can read it. If you use streaming here, it is possible that your JSON will break from here. Just send it a name. Now this is an incomplete JSON. Neither this curly brace is closed, nor is there a full detail in it."
+        },
+        {
+            "start": 774.86,
+            "end": 801.86,
+            "text": "What did you send in the next chunk? You just sent an email and sent this curly bracket. Your JSON is broken and it will not be able to read the code. So whenever you are generating a code, JSON or anything, which is reading some other code file, then never use streaming. When your end user is a human, when your response is being read by a human, like chatgpt.com is made for humans."
+        },
+        {
+            "start": 801.86,
+            "end": 817.74,
+            "text": "It is not made for chat GPT machine. It is designed to answer on a human website. Then you should use streaming because user experience becomes pleasant. That's all. If someone asks you an interview, that's all you have to say. And there is no technical reason for it."
+        },
+        {
+            "start": 817.74,
+            "end": 845.14,
+            "text": "Now we will show you how to add a very small code. We have to add one line here and two or three print statements. You will see for yourself how it will come in one go when streaming is false. And it will come slowly when streaming is true. Let's show it in code. As we are saying that it is a very small code. So make a day line of week 2. Set up all that. Add uv and vnv to grow up and python.env."
+        },
+        {
+            "start": 845.14,
+            "end": 871.18,
+            "text": "Hello LLM, we have copied from week 1 to day 1. Everything is the same here. We have written it in the model. We have written it in the prompt. Explain how internet works. Because we want a big answer. If you write a small prompt, you will get a small answer. You will not know how it is working. Make a message. Now, we will do one thing. We will show you a traditional, without stream. See this. This is the answer without stream. What is this? This is the answer without stream. Like we were printing earlier. We took out the response. And we don't do print response."
+        },
+        {
+            "start": 871.18,
+            "end": 900.34,
+            "text": "and print the answer. Now we will execute it. You will see that the answer will come in a blink of an eye. It will take some time but the whole answer will come. So we will execute it. See this. Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait"
+        },
+        {
+            "start": 900.34,
+            "end": 929.06,
+            "text": "Let's show it again. Now see, wait, wait, wait, wait. Now it has come with a click, so a little bit of wait. Now this is a very small prompt. Explain how internet is a very simple question. Assume it is a very complex question. If you ask it to design a complex architecture, then it can have a wait of 30 seconds. So it looks bad to you. It looks bad to you as a human. Now in the same thing, we will make streaming true. And we will see what the response is now. So see, the code of streaming is nothing."
+        },
+        {
+            "start": 929.06,
+            "end": 956.27,
+            "text": "Make this response variable as stream and make it as response2 as you wish. Write the same code but change one variable as stream is equal to true. By default, we say that stream is false and you don't need to write it. Once this stream comes, the way to print it is not like this. We say that when you come down on streaming, chunk by chunk data comes. Chunk means in small parts. Now, there will be a lot of chunks in this stream. So, what we will do is for chunk in stream. So, in stream, assume that"
+        },
+        {
+            "start": 956.27,
+            "end": 963.34,
+            "text": "5 chunks. Chunk means starter 1 chunk, main course 1 chunk, dessert 1 chunk. So we said let's see every chunk."
+        },
+        {
+            "start": 963.34,
+            "end": 992.93,
+            "text": "after that you will get the content from this chunk what will you get? content is equal to chunk.choices0.delta.content just like we used to get the answer from response that response.choices0 is fine till here after that message.content used to come now we will get delta.content good thing and if there is something in this content then we will print content end is equal to here and flush is equal to true what is flush is equal to true? that print it immediately now you will not have to wait immediately as it comes"
+        },
+        {
+            "start": 992.93,
+            "end": 1013.98,
+            "text": "As the chunk gets more details, we need more printing. This is the syntax of it. Now see what happens. Now you don't have to wait for 3-4 seconds. Why not? Because we are streaming now. Now see this. See this. This is what ChatGPT works like. Exactly this is how ChatGPT works. See it again."
+        },
+        {
+            "start": 1013.98,
+            "end": 1039.04,
+            "text": "See, it keeps generating. So as the answer keeps coming, as you can see on the screen, as a human, you don't have to wait. As it generates, you keep reading it. The longer you read it, the longer it will generate. So the longer the starter comes, the longer the main course will come. So you will eat it. Now you will say that this model is very good. But neither the model of GROK changed, nor the prompt changed. The model is the same, right? What has changed? We have come to streaming."
+        },
+        {
+            "start": 1039.04,
+            "end": 1062.74,
+            "text": "So this is very important when you make a chat bot, it is very important to put a message in this way. Why? Because we are consuming it as a human. If there is something in it like we read Pydantic, JSON, in which the resume parser etc. was made, then do not use streaming in it. Do not use streaming in it because some other function or some other code is being read by you, no output. Do not do all this work in it. Streaming is made for humans. Okay? So you must have understood this."
+        },
+        {
+            "start": 1062.74,
+            "end": 1090.46,
+            "text": "Now I think you guys are ready to make your major project in week 2. Tomorrow or whenever there will be another lecture of week 2. Now we will make a mini project in which we will make a real chatbot. And we will see how to deploy it. So streaming is done. We are thinking about the project. In week 1, there was a project of resume. The project of week 2 will be chatbot. Because whatever we have studied in week 2, chatbot will be the best to combine everything. Because what have we studied in week 2? We have studied JSON, we have studied Pydantic."
+        },
+        {
+            "start": 1090.46,
+            "end": 1115.01,
+            "text": "And what else did we read? We read streaming. And what else did we read? In week 2, what else did we read after JSON? I forgot. Okay, whatever we read is sufficient for chatbot. So, till now, whatever we have read, you can easily make these things. So, we will explain the project to you tomorrow. And we will make it and show you. And let's meet in the next lecture. And please go and code this."
+        }
+    ]
+}

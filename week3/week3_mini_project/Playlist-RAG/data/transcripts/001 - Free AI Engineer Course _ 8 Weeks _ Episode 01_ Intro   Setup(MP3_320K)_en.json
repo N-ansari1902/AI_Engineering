@@ -1,0 +1,324 @@
+{
+    "audio_file": "001 - Free AI Engineer Course _ 8 Weeks _ Episode 01_ Intro   Setup(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1514.413,
+    "segments": [
+        {
+            "start": 1.26,
+            "end": 30.51,
+            "text": "Welcome to Day 1 of Landing UA AI Engineer Role in 2026. Some of you must have come from YouTube and some from Instagram. For those who don't know, my name is Pratyush Narayan. I am a graduate from IIT. I work on the post of SD2 in Akamai, which is the world's largest networking company. Before starting anything, let me tell you a few things. Why does this course exist? This is episode 1, so we will see the setup here. But before that, know some things. If you have come to the new channel, then you may not know."
+        },
+        {
+            "start": 30.51,
+            "end": 52.82,
+            "text": "There are many AI courses in today's date, both free and paid. So why is this one different? Look, in today's date, any course of any AI agent or any such course is generally of two types. The first type which is very much focused on math, that math and research means in that you will get to see transformer math, backdrop, pie torch internals."
+        },
+        {
+            "start": 52.82,
+            "end": 75.04,
+            "text": "These are very good things, but these are very good things to do research, to do PhD. These are very good things if you want an anthropic job to develop opus. So this is the first thing. There are other types of courses which are rapper courses or rapper tutorials. You must have seen a lot of videos like this. Build a chatbot with me in 10 minutes. Build an end-to-end and attend agent in 20 minutes."
+        },
+        {
+            "start": 75.04,
+            "end": 97.26,
+            "text": "It looks very good. We have also watched this video a lot. It will look good. You will make it. You will feel productive. But it will not teach you anything. If you write this in your resume, you will not be able to tell the interviewer anything. You will not be able to answer one question. What do you know? You will have to follow the steps. Like in the tutorial, press this button, press that button, press the third button. It went like this. Why did it go like this?"
+        },
+        {
+            "start": 97.26,
+            "end": 121.57,
+            "text": "So most of the AI courses are on the extreme. One that goes so much into maths that the kids say, get lost. And one that is nothing, that for five minutes, someone will call you and say, look, your AI agent has been created. So these courses are different from both the types of courses. In this course, we will not teach you anything useless that will not help you in AI interviews. So we have made this course by reverse engineering. Why have we made it by reverse engineering?"
+        },
+        {
+            "start": 121.57,
+            "end": 136.24,
+            "text": "Whatever things are being asked in today's date in an AI fresher interview or in an experience interview, they have made their content from those things. After studying the content, you don't have to think about what is happening in the interview. You can understand this in such a way that if in interviews,"
+        },
+        {
+            "start": 136.24,
+            "end": 165.87,
+            "text": "Heap Data Structure is being asked. So we will teach you Heap Data Structure in a week so that you can answer it. So this is a reverse engineered course. This is not a college-like course that is being taught for free. What is happening in the real world has nothing to do with it. That is why this course is different. This course is going to be completely free. And to do this, it will not cost you a single rupee. What do you need to study this course? You need a laptop. You need an internet connection. You need a rough copy."
+        },
+        {
+            "start": 165.87,
+            "end": 191.57,
+            "text": "You don't need to take out any money or take out your credit card and make an account there. This is my guarantee. The second thing is for which children or people is this course for? This course is for those who are still in college, who don't know anything yet. Means nothing comes in the field of AI. It is possible that nothing comes in the field of DSA as well. This course is for them only."
+        },
+        {
+            "start": 191.57,
+            "end": 209.84,
+            "text": "from one to three years of experience, you want to switch to an AI-related domain, this is a course for you. Or those who are working in service-based companies and they feel that whatever is happening in my company, AI-based development or AI-based projects are going on, we have to get into that somehow. This is for them."
+        },
+        {
+            "start": 209.84,
+            "end": 227.2,
+            "text": "Those who want to do PhD in AI, those who want to understand AI math, those who want to understand deep learning logic, there is no course for them. We don't even know that much, so we are saying it with folded hands. There is no course for you. Please don't watch this. For the rest of the people who..."
+        },
+        {
+            "start": 227.2,
+            "end": 253.31,
+            "text": "AI engineer, AI deployed engineer or agentic engineer. If your goal is to do a PhD in artificial intelligence or machine learning, then this is not a course for machine learning. We will not teach you machine learning in this. We will teach you exactly what is happening in the interview. Pre-requisite as you said what you need. One more thing you need is that you know a little basics of Python."
+        },
+        {
+            "start": 253.31,
+            "end": 281.31,
+            "text": "Now you have two ways to do the basics of Python. Either you go to my channel, go to playlists. There you will get a DSA basics in four days. Beginner will get something like this. It is a four-day course. We have taught three things in it. C++, Java, Python. If you want, you can see the Python part of the four lectures. From that you will get a very good idea. What is Python? What is the variable? What is the dictionary? Etc. Etc. Either you don't feel like it. If you don't want to study that much. Okay. Go ahead."
+        },
+        {
+            "start": 281.31,
+            "end": 303.07,
+            "text": "We will teach you everything that you need in Python. But we will strongly recommend that you don't go there. There are four lectures. Each lecture is of one hour. Only one of them is of Python. So, in total, you have to do 4 by 3 lectures. So, in total, you have to do one hour's work. In one hour, you will learn enough basics of Python. You don't need any Python mastery that you know everything in Python. No, you don't need that much."
+        },
+        {
+            "start": 303.07,
+            "end": 313.95,
+            "text": "If you know the basics, then it will be good. What is a list? What is a tuple? If you know all these basic things, then it will be better. You can do that once. This total course 8."
+        },
+        {
+            "start": 313.95,
+            "end": 334.16,
+            "text": "It is going to be for weeks or 40 to 45 episodes. Every episode can be from half an hour to an hour. We haven't thought about it yet. By the time this course is over, you will learn all the things that are asked in the interview. For example, what is LLM fundamental, what is RAG, what is document Q&A."
+        },
+        {
+            "start": 334.16,
+            "end": 360.5,
+            "text": "agents, autonomous research agent, land graph, MCP server, observability, evaluation, deployment, fine-tuning, and finally a full-stack end-to-end AI project. This is the same method used in the production level code of many companies."
+        },
+        {
+            "start": 360.5,
+            "end": 385.49,
+            "text": "Don't worry. It's day 1. Leave the rest in day 1. We are just giving you an idea of what you will learn at the last. What is your work today? What is your work in today's episode 1? There is nothing in it. Open your laptop and sit in it. And in today's date, we will just do a little setup. Setup means basic setup. Whether you have those things or not. It is possible that you have all those things. Even then, we will recommend you to see the setup."
+        },
+        {
+            "start": 385.58,
+            "end": 393.15,
+            "text": "One more thing, in many AI courses, they use Ulama. Ulama is basically a free LLM."
+        },
+        {
+            "start": 393.15,
+            "end": 420.69,
+            "text": "It is paid, right? It is free and paid. What is Ollama? Ollama is fully free. So you can use it. But Ollama runs on your local laptop. For example, I have a Windows laptop. I have a gaming laptop. It has an RTX 5050 graphics card. We can run Ollama very well. If you don't have one. When we were in college, we didn't have a gaming laptop. I also had an 8GB RAM one. Many kids are using a 4GB RAM Windows laptop. In you, Ollama will not work."
+        },
+        {
+            "start": 420.69,
+            "end": 430.22,
+            "text": "you will either get stuck or you will not enjoy it. This can also happen that in some lectures we say that we have to use this one of Ulama in this, it is not working in your laptop, so how will you learn?"
+        },
+        {
+            "start": 430.22,
+            "end": 455.46,
+            "text": "For this, we will use the cloud version of Grok and we will use a thing called Quadrant. You will get these two things in the next setup part. You don't have to do any setup. It is cloud, cloud means it is on cloud, it is online. You just have to go there and make an account and note your API. What happens with that is that it will be very easy for you to learn. For Ollama, you have to download Ollama, you have to pull the model, you have to run the model, you don't know what works and what doesn't work."
+        },
+        {
+            "start": 455.46,
+            "end": 483.07,
+            "text": "I don't know if it will work for you or not. You don't have to do anything in the cloud. You have to go to the website, create an account and paste the API. We will make you do the setup part in the future. It takes more than 2-3 minutes. What will be the setup in today's setup? We will make you set up 5-6 things. Basic-basic. For example, we will install Python. We will install Visual Studio Code. We will install an extension in it. We will install Git. If you don't have a GitHub account, we will make you an account."
+        },
+        {
+            "start": 483.07,
+            "end": 507.42,
+            "text": "You will be able to register on the cloud of grok. You will be able to generate its API key. On the website of quadrant, quadrant is used which is called a rag. Rag is a very famous word. Don't worry why it is used. Keep it for now. So quadrant and a uv is a package of python. All these things we think that the next part of the setup will be completed in about 15 to 20 minutes. So look at the setup part properly."
+        },
+        {
+            "start": 507.42,
+            "end": 530.56,
+            "text": "If you have any issue with the setup, you will get the screen recording and everything. But you will get the link of the whole command or website in the description document. You can also go and install yourself from the document. If you get any error in the setup, then you can't ask us. We are not sitting there. So don't be afraid for the setup. If there is an error in the setup, what will we do?"
+        },
+        {
+            "start": 530.56,
+            "end": 555.6,
+            "text": "You can simply go to chatgpt or cloud and ask if there is an error in the setup. What to do? It will tell you. This install and uninstall is very helpful in chatgpt. It was not like this in our time. In our time, we had to read the documentation. In today's date, you have chatgpt. If there is any error, let's say you are installing python and you are stuck, the path is not getting set. You don't know what the path is. How to set it? Tell chatgpt that the path is not getting set. It will tell you exactly what to do."
+        },
+        {
+            "start": 555.6,
+            "end": 574.8,
+            "text": "So don't worry about the setup. Watch the video of the setup. Follow the document. As far as we are concerned, it is straightforward. There should be no error. We have tried a lot to avoid errors. And one more thing. This setup is for Windows users. Now I have both. I have Mac and Windows. But because 90% of kids have Windows."
+        },
+        {
+            "start": 574.8,
+            "end": 598.1,
+            "text": "We are doing this whole thing on Windows. It is the same for Mac as well. What can you do for Mac? The same thing that we are telling you, you can do the same. Whatever is the command of Windows, run it same to same. It will work, 95% of the time it will work. If there is any error, for example, there are some things that are not happening in Mac like this. If you write a command in Mac, it gives an error. Tell ChatGPT that this is the installation of Windows. I have Mac."
+        },
+        {
+            "start": 598.1,
+            "end": 624.05,
+            "text": "What to do? Tell me. Your goal should be that everything should be installed. Everything should be visible to you. Yes. 1, 2, 3, 4, 5, 6 things have been installed. That's it. That should be the goal. Okay. So don't be afraid of setup. Setup is a stupid thing. Setup is today's data. We shouldn't even make a video of setup. But let's make it. It's okay. It's day 1. So do this work. Setup. And watch the beginner one of Python. And from the next episode, we will start real things."
+        },
+        {
+            "start": 624.14,
+            "end": 649.17,
+            "text": "So let's start the setup. It won't take much time. It will take a little time. Now we will just install the basic things without which the course can't go ahead. Local LLM and Docker will be done later. So first of all, let's install Python. So the link that you can see for Python, you will find it in the document below. You can see that step if you want to do it yourself, do it yourself. For now, let's click on this link and see if the link will open or not. So you will get this version."
+        },
+        {
+            "start": 649.17,
+            "end": 678.62,
+            "text": "go to the bottom and select macOS or windows and if you do this then you will get the download installer down here click on it and let it install for a while my internet is very fast it will be done quickly if yours is slow then it will take some time there is nothing to worry about and let it be as long as it is there you can fast forward also there is nothing to worry about open this and click on install python whatever option you see here let it be"
+        },
+        {
+            "start": 678.62,
+            "end": 706.86,
+            "text": "Now you will see that the app installation may fail, so there is nothing to worry about. If you see any error, then there is nothing to worry about. The best solution for any error is to close it, start it again, and it will start again. So we will start again, install it again on Python, and it will be done. If it doesn't work, you have ChatGPT. Tell ChatGPT that there is no error that ChatGPT can't solve in installation or uninstallation. This will open. Whatever you see here,"
+        },
+        {
+            "start": 706.86,
+            "end": 718.99,
+            "text": "it means yes and means no ok so this is the advanced app setting that we showed you so we will close this for now by doing this"
+        },
+        {
+            "start": 718.99,
+            "end": 746.34,
+            "text": "And then update setting now, whatever default option you get, generally you have to do Y in everything. You will get very few cases in which you will have to write no somewhere, there is no such case. Whatever happens, let it happen, do Y, if something opens, open it, close it, close it, close it. If it tells you to install all this with Python, install C Python or install something else, then install everything at once. Don't leave anyone that we will do this later because later"
+        },
+        {
+            "start": 746.34,
+            "end": 770.77,
+            "text": "you will not be able to understand what to do. So see now installing 3.14.6 is done. Now it is done. Now it is saying that view online help. We have no interest in seeing online help. So we will close this. Whenever you want to open PowerShell, then open PowerShell by pressing Windows R. To check whether it is done or not, Python dash dash version, you can see the version, close it. Your Python is installed in your computer."
+        },
+        {
+            "start": 770.77,
+            "end": 792.16,
+            "text": "Next is VS Code and Visual Studio Code. I already have VS Code but I have uninstalled it. You will get this link in your document. Simply click on the download button. By default, your platform will be selected."
+        },
+        {
+            "start": 792.16,
+            "end": 821.25,
+            "text": "Let it be again. And this setup is a simple setup. Python VS code is a simple setup. You have to pay attention when we will make our account on Grok Cloud. We will make our account on Quadrant. So pay attention there. All this is a general case. So let Visual Studio be. It is a little big. It is of 200 MB. So according to your internet, it can take 5, 10, half an hour. Let it be. There is no problem in this. Many people will have Visual Studio. If you have it, then don't do it. There is no need to do it."
+        },
+        {
+            "start": 821.25,
+            "end": 849.18,
+            "text": "So this will open. Tell it that I accept the agreement. Do next next. Whatever the default option is, let it be. There is no problem in that. Do next next next. This will also start installing. Yes, remember one thing. When this happens, then you have to select the add to path. Don't uncheck the add to path. Make sure that it is checked. It will remain checked. But once again, you have to pay attention to add to path. If the path goes here and there in Windows, then it becomes very difficult."
+        },
+        {
+            "start": 849.18,
+            "end": 876.46,
+            "text": "Then you will have to take help of chat GPT etc. It will become a little complex. That's why we are saying this again and again. Let it happen as long as it happens. Fast forward the video. As long as it happens, we will keep sitting like this. We are making a video. We have to sit. It's over. Your visual studio is open. This was my plan from the beginning. That's why it remembers. A new window will open in you. No problem. Now you have to click on the extension. You have to install Python on the extension by Microsoft. There are a lot of Python extensions."
+        },
+        {
+            "start": 876.46,
+            "end": 903.5,
+            "text": "You have to install this Microsoft one. I already had it. Along with Python, you have to install PyLens. I already had PyLens. If you don't have it, then install it. After PyLens, you have to install something called Jupyter. J-U-P-Y-T-E-R. Jupyter. Not the Jupyter planet. This Jupyter. You have to install this too. You will also need three extensions. Python, PyLens, and Jupyter. Right? All three are published by Microsoft."
+        },
+        {
+            "start": 903.57,
+            "end": 931.34,
+            "text": "Once this work is done, then you have done Python and Visual Studio. Now we will move ahead. Now we will install Git. Not GitHub, just Git. You will type this link. You will press the download button here. Click here to download. You will also see that Git will also start installing. Let's wait for Git to install. Its exe file is being installed. Let it be. For Mac people, it is obvious that it is a bit different. It is not different for Mac people. It is the same in Mac. I don't think it is different in Mac."
+        },
+        {
+            "start": 931.34,
+            "end": 955.94,
+            "text": "Whatever is happening is a default option. Let it be. Now you can see that it is removing the previous git version. I already had git. I already had all these things. But we have uninstalled it or we have already shown it. It will work normally in your laptop as it is working normally in mine. So again fast forward fast forward fast forward fast forward. Let it be. Let it be. Let git install. Git is installed. Finish it. This page will open for you."
+        },
+        {
+            "start": 955.94,
+            "end": 984.02,
+            "text": "How to verify that the git is installed or not? Again, press Windows R, type command and open git dash dash version. As soon as you do git dash dash version, you will see that the git version is installed. This means that you have become successful in your install. Now you don't need to do anything. Close this as well. Now we will show you further how the git username and password works. If you don't have an account on github, then how you have to make it and how you have to set it. We will show you that."
+        },
+        {
+            "start": 984.02,
+            "end": 1005.78,
+            "text": "After git, we will install uv. uv is packaged like a pip. You will get this command for uv. Run this command. You will see that it is downloading uv 0.1126. Let it download. It will take some time for it to download. uv is like if you have used python, then you will install pip something something. uv is a fast version of it."
+        },
+        {
+            "start": 1005.78,
+            "end": 1033.79,
+            "text": "Once you have done UV, now it will ask you to set the path. So you don't have to do anything. You just have to close the terminal and open the PowerShell again. You will open the PowerShell again. What you have to do is the same thing again. You have to check the UV version. If you can see the version, all the things are set. You don't have to worry about it. You can see 0.11.26 whatever it is. Perfect. You have reached here. You have installed all three things. Is it right?"
+        },
+        {
+            "start": 1033.79,
+            "end": 1062.64,
+            "text": "Now you can skip this and go to Microsoft store and download a Microsoft terminal. Let me show you how to do that. First of all, open your Microsoft store. Now we will open the store. What does it type in the search? Microsoft terminal. Don't worry if you don't remember what to do. Everything is written in the document step by step. Everything we have done is written exactly the same."
+        },
+        {
+            "start": 1062.64,
+            "end": 1091.73,
+            "text": "Microsoft Terminal will install, Terminal will be installed. You can also close this. So till now you have done all the basic things. VS Code, Python, Git and Terminal. This is the option I already had. If you do LS, you will see all these things. Now look at the next part carefully. In the next part, a little complex stuff is going to happen. Now if you don't have a GitHub account, those children who don't have a GitHub account, let's make an account for GitHub."
+        },
+        {
+            "start": 1091.73,
+            "end": 1107.74,
+            "text": "You should remember the username and email of the account. I have a github account, you don't have to do much in this, just google it. It will show you some things and the default option will ask you to create an account. Now come to your terminal."
+        },
+        {
+            "start": 1107.74,
+            "end": 1123.31,
+            "text": "Let's set the variables of GitHub. You have to set your name in the line git config dash dash global user dot name. You have to enter the email from which the GitHub account is made. If it is made from your Google email or any other email, then you have to enter that email."
+        },
+        {
+            "start": 1123.31,
+            "end": 1149.28,
+            "text": "After that, if you run this line git config global list, then you should see both the things, user name and user email. You will see your own thing in this. So make an account of GitHub, set it by doing these two lines and see. Now let's go to GROK, which we were talking about, the cloud GROK. So I already have an account of GROK, but we will do one thing, we will log it out and then we will show you what you have to do. Log out, simply you have to do continue with Google. Set your Gmail account."
+        },
+        {
+            "start": 1149.28,
+            "end": 1176.74,
+            "text": "As soon as you do this, you will receive an email that you have used your email on cloud. Now your Grog page will open. Why will we use Grog? As I have told you, for API keys and cloud-based API. What you have to do here, you can see API keys on the right-hand side. Click on API key. Click on create API key. Now whatever name you like, we give you Parvati Pratyush. You give your name in API key. You will be able to use Grog with this API."
+        },
+        {
+            "start": 1176.74,
+            "end": 1199.55,
+            "text": "After that, very important thing, copy this key and keep it somewhere on your notepad or whatsapp. This is only visible now, it will never be visible in life. If this is missed, then it will be spoiled. Then you will have to make something. Copy it, write it somewhere on your notepad or whatsapp and keep it for now. I will also tell you what to do about it."
+        },
+        {
+            "start": 1199.55,
+            "end": 1219.3,
+            "text": "Now you can see that API key has been created. This is the key. You can paste this key and keep it. Do not turn it off. Now let's go to quadrant.io. Why is quadrant used? To use vector DB, to use RAG. Again, that is a matter of discussion but we are just setting it up."
+        },
+        {
+            "start": 1219.3,
+            "end": 1244.43,
+            "text": "My account was there but we will log out from here. I will show you how to do it from the beginning. You will find it here. Do continue with google. Do the same process like grok. Do any gmail here as well. Here you will get the option of continue. Do continue. Now it will open in a quadrant. And a webpage will open which will be opened by clustering. What is the meaning of cluster? What is used? We will do all this very easily. But now we will set up."
+        },
+        {
+            "start": 1244.43,
+            "end": 1266.61,
+            "text": "you can skip all this, whatever setup you see, now see, we said in the clusters page, it will tell you to create a free cluster, free cluster, free cluster, we don't have to do much work, there is no need to give money, name again, you can keep any name of your choice, we have kept the name of Paruvit Pratyush, you can keep any name, whatever is the default option of AWS, select it and create a free cluster,"
+        },
+        {
+            "start": 1266.61,
+            "end": 1292.05,
+            "text": "It will take some time in creating. Again, it is very important. What you can see here, copy API key. Copy API key and cluster endpoint both. First of all, copy the API key of quadrant and paste it where grok was pasted. Copy cluster endpoint as well and paste it there. This should not be missed because it will never be known in the future. Then you will have to start again."
+        },
+        {
+            "start": 1292.05,
+            "end": 1320.06,
+            "text": "Copy both the things, API key and cluster end point both in your notepad. Don't tell this to anyone. This is your secret. Make it like a password. Now whatever you have, you will see your cluster here. This means your setup is also complete. Now your grok and quadrant setup is complete. Now let's go ahead and tell you. Now come back to your PowerShell. Press Windows R and type command and it will open."
+        },
+        {
+            "start": 1320.06,
+            "end": 1349.97,
+            "text": "Now I will show you how to use the API key that we have saved. It is called environment variable. First of all, open the terminal. You have to paste this line. See users environment username. So this will open. See users. My username is Pratyush. So Pratyush will open. Whatever your name is, it will open. After this, what do you have to do? After this, you have to make a directory. You can make any directory of yours. Pratyush brother, AI code, mine, anything. We make a directory. Make directory. Read with Pratyush. What will you do? A folder will be created in Pratyush."
+        },
+        {
+            "start": 1349.97,
+            "end": 1373.63,
+            "text": "Come to the folder by selecting cd padhavit. Now this folder is completely empty. Now here we will make a text file. What text file? How to make? See how to make. Notepad dot env. As soon as you write it here, your notepad will open. It will tell you that it does not exist. Make it. This notepad has opened. Now here you have to write all those things. Means copy paste. How to copy paste? See how to copy paste. Let's tell."
+        },
+        {
+            "start": 1373.63,
+            "end": 1402.82,
+            "text": "Here you have to write grok api key grok underscore api key is equal to. Now here whatever your grok api key was, paste it. We are not showing our own by pasting it because again we are saying that these are secret api keys. It can be misused. Don't tell anyone now. Whatever grok api key was there, you have to paste it here without space. grok api key is equal to that key. No space, no full stop. Quadrant url q drat or whatever url is equal to."
+        },
+        {
+            "start": 1402.82,
+            "end": 1432.78,
+            "text": "paste the url that you copied here paste the url of quadrant api that you copied here don't give any space don't give any comma don't give any inverted comma if possible do ctrl s once you have copied and pasted that ctrl s come to your windows now if we do ls here you can see a .env file what is this called? whatever secret work you have is in your .env file we will make one more folder here which is mkdir week 1 we have made one more folder for week 1"
+        },
+        {
+            "start": 1432.82,
+            "end": 1457.2,
+            "text": "Now open your Visual Studio Code or VS Code. Let it open. It may take some time to open it for the first time. Now remember that your ENV file is your secret file. It should not go to Github or anyone should read it. It is just for you and your code. ENV file is a secret. Open the folder in Visual Studio Code. Where was your folder made? In Users Pratyush."
+        },
+        {
+            "start": 1457.2,
+            "end": 1485.58,
+            "text": "local disk C open, see users, see practice, see practice, see a folder, read with practice. So whatever folder you have made, select it, select the folder. Now this folder is open in your VS code. You can see here, you can see the week 1 folder and the .env file both. After doing this much, your today's work is done. The entire setup has been completed end-to-end. You have opened the VS code, you have opened your folder. Now do some final checks. If you have reached here in the video, then you can see some final checks."
+        },
+        {
+            "start": 1485.58,
+            "end": 1514.41,
+            "text": "or final check, whatever we have installed, check it. Do the python version, you should see the version. After that, do the uv version, you should see the uv version. Then what is there? After that, what is there? Git version, you should see the git version. You should have a github account. You should have a username and password set in git. Code slash slash dash dash version means the version of vs code. If you are seeing these four or five things, then your work is done. So that's enough for today. You have done all the setup."
+        }
+    ]
+}

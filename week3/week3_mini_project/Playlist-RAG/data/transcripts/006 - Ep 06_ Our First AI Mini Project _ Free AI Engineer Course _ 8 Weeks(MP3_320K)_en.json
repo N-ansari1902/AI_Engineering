@@ -1,0 +1,684 @@
+{
+    "audio_file": "006 - Ep 06_ Our First AI Mini Project _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 3255.397,
+    "segments": [
+        {
+            "start": 0.69,
+            "end": 7.2,
+            "text": "Hello guys, today's lecture is very interesting. Today is the last day of week 1, day 7. And today we will make a mini project."
+        },
+        {
+            "start": 7.2,
+            "end": 33.01,
+            "text": "In the last part of the last video, we gave you a homework that we don't know whether people watch the video till the end or not. But we gave a homework that whatever we have learned in this week, use that to make an LLM Resume Evaluator. What will happen in this? If HR pastes a job description in a simple text, means when you go to apply in a company, there is a job description that what to do in the job, what is the preferred qualification, what is the expected qualification, what is the minimum qualification, a lot of things are written."
+        },
+        {
+            "start": 33.01,
+            "end": 59.58,
+            "text": "HR will just paste that. After that, you guys will extract all the resumes that you have in a folder, in PDF, in word format, and extract them all. We will draw a score. What will we draw? We will draw a score. That brother, this resume, let's say it is of a famous person. How much percent does it fit for this job? Does it fit 80 percent? Does it fit 30 percent? Does it fit 10 percent? And in the end, we will pick the top two resumes and HR will"
+        },
+        {
+            "start": 59.58,
+            "end": 79.65,
+            "text": "And those who get the worst result will get F.I.R. So, we will make this project today. It will be very nice to make. And in every week, we will make a mini project and learn it. You can put it in your resume and learn it. You can do whatever you want."
+        },
+        {
+            "start": 79.65,
+            "end": 99.07,
+            "text": "Before starting let me tell you two important things. We get a lot of requests and comments that you increase the frequency of the video. Some people say that one video should come daily. Some people say that two videos should come daily or a three-hour video should come daily. Look, this is all very good to hear. We like it very much that you are saying to do it."
+        },
+        {
+            "start": 99.07,
+            "end": 128.37,
+            "text": "I am not saying anything wrong in this but one thing you have to understand is that if you watch a video of 1 hour in general if you watch a video of 1 hour of mine then it takes at least 4 hours to make it and upload it meaning if there is a video of 1 hour then my time goes for 4 hours why? because you think that he records it and puts it in, no it is not like that first we have to read it by ourselves we will also read it from somewhere we will read it from documentation we will ask from chat gbd, from someone else"
+        },
+        {
+            "start": 128.37,
+            "end": 156.21,
+            "text": "Whatever we do, we also have to read something, right? It takes an hour. Plus, it takes an hour. We have to code it by ourselves. We have to see the error. We have to think how to explain it. Plus, it takes us 30 minutes to think how to explain it to you. Plus, it takes an hour to record an actual video. And then it takes 20-30 minutes to upload its title, description, etc. So, look, it will take minimum 4 hours to make every video."
+        },
+        {
+            "start": 156.21,
+            "end": 179.04,
+            "text": "If we reduce this, if we don't say no to these 4 hours, if we teach it in one hour, then we can upload a daily video or it can come in 2-3 hours. But then the quality will be very low. Don't expect quantity over quality. No, add it daily by churning. Because I also have a job. You will have to understand that I also have a job of 8 hours. Plus, I have to do Instagram."
+        },
+        {
+            "start": 179.04,
+            "end": 207.34,
+            "text": "plus we have to go to the gym, wash, eat, etc. plus we have to make this video for 4 hours. So it becomes hectic. This was my point. Second point. Some kids have made this. I mean many kids have made this. One of them commented on YouTube. That kid sent us the link of his GitHub. We will show you that too. When we go to the code, we will show you that. Some kids made this and put it on LinkedIn. We came to see that. I mean many of you might not have seen it. But we saw some of it. We will show you that too."
+        },
+        {
+            "start": 207.34,
+            "end": 236.66,
+            "text": "You guys are very close. You guys have made 80-90% of the projects. Some 10% things have not been implemented which are system design type things like rate limit, error handling, exception handling. You guys haven't done all that but that's fine. We don't expect you to make it end-to-end. It's a very good thing that the people who have made this project. Kids like this a lot. The people who have made this project on LinkedIn"
+        },
+        {
+            "start": 236.66,
+            "end": 261.38,
+            "text": "We will try to read your messages. If you need a referral, please contact me. We will try to pay more attention to you. We like kids who really work. We don't like kids who talk a lot. We don't like kids who ask how many hours to study a day."
+        },
+        {
+            "start": 261.38,
+            "end": 285.66,
+            "text": "The kid who makes a story and talks about it doesn't like it. Do real work, okay? So even these people couldn't make it. We will check your homework and beat you up. But you learn by doing all this. You learn by doing all this. If you watch the video, many people won't watch it till the end. That's fine. If you watch the video and say something, leave it. What will the master do? What is he saying? He is mad."
+        },
+        {
+            "start": 285.66,
+            "end": 300.88,
+            "text": "We will see in the next video. So you will not learn by yourself. Then we will say that you will see. You will not understand by yourself. So until you will not do the work that you will do by yourself. It will be difficult to take responsibility. So this is the matter of knowledge. Let's start the project."
+        },
+        {
+            "start": 301.74,
+            "end": 328.62,
+            "text": "The first part of our code will be the same as the first part of the project. The first part of this project will be that HR will copy paste the job description or we will copy the job description from somewhere. When we will make a project, we will copy the job description of an Amazon SD1 job and paste it in the text file. So the job description has come to you."
+        },
+        {
+            "start": 328.91,
+            "end": 358.85,
+            "text": "We told you yesterday that never work on text. For text, it is better to convert text into JSON object. With whose help? With the help of Pydantic. As we saw in yesterday's lecture, don't operate on text file. Many of you might have thought that we will take JD in text and resume in text and text in text. No, we will not do that. So, we will convert job description in JSON format. For that, first of all,"
+        },
+        {
+            "start": 358.85,
+            "end": 381.25,
+            "text": "You had to make a class and you had to make a schema from the class. What does schema mean? What should be there in the JSON object that you want? So think about it yourself that in the job description, at some point, everyone must have seen the job description. What happens? What are the main things? See. First of all, there is a role in it. What role is there? Is it a software development engineer? Is it a software development test engineer?"
+        },
+        {
+            "start": 381.25,
+            "end": 390.21,
+            "text": "a principal software engineer or a management engineer or whatever it is, there is a particular role. Different people apply for different roles. So, first of all, there is a role."
+        },
+        {
+            "start": 390.21,
+            "end": 416.99,
+            "text": "Secondly, it has some required skills or required qualifications. When you open Amazon, what do you see in required? Must have a bachelor degree or a master's degree from some university in this degree. Something like that. Must have working knowledge of at least one programming language. So this is the must one. This is required skills. If it is not required, if someone comes close to 12th and applies, then it has to be rejected. It happens, right? Okay."
+        },
+        {
+            "start": 416.99,
+            "end": 445.87,
+            "text": "Secondly, preferred skills. Preferred means that these skills are not necessary. But if you have it, then it is preferred. So we can prefer you more. For example, if someone has knowledge of Linux, if someone has knowledge of Git, if someone has knowledge of Kubernetes, if someone has knowledge of CICD, if someone has knowledge of Docker, if someone has knowledge of these things, or if someone has knowledge in the AI field, then we will prefer him more. It is not necessary. It is not that if you do not know Docker, you will go out. No."
+        },
+        {
+            "start": 445.87,
+            "end": 464.74,
+            "text": "If possible, we will give you more preference. Like we talked about those kids. Making a project is not necessary. Making a project is not required. Watching a video is required. But making a project is preferred. So people give preference to preferred. After that, in some jobs, there is also minimum experience. What happens?"
+        },
+        {
+            "start": 464.74,
+            "end": 492.11,
+            "text": "minimum experience is also there SD1 job is not there but if you apply for SD2 job in Akamai then it will be written there minimum 2 years of minimum experience in this or if you apply for a principal job then it will be written 10 years of minimum experience so minimum experience can be there now in fresher job minimum experience can be there but we are making a tool which can be used in every type of JD so give minimum experience also"
+        },
+        {
+            "start": 492.27,
+            "end": 519.57,
+            "text": "Next one is Educational Requirements. Now this could have come in required skills but make it separately because there might be something else in required skills. In required, it is written that you should know C, C++, Java or one of the javascripts. In educational requirements, it is written that you should pass B.Tech or B.C.A or B.Com somewhere. You should have a bachelor's degree at least. So educational requirements are there."
+        },
+        {
+            "start": 519.57,
+            "end": 532.24,
+            "text": "After that, what are the responsibilities? Responsibilities means as a software engineer, what is your responsibility? What is expected from you? It is written that we will show you the job description in real. All these things are written in real."
+        },
+        {
+            "start": 532.24,
+            "end": 558.83,
+            "text": "First of all, we will make a class named jobD and then we will make a schema for it. After that, we will do the same thing that we taught you yesterday, how to write any prompt, how to convert any text information into a JSON object. So we will write a system prompt. We will write a big system prompt and"
+        },
+        {
+            "start": 558.83,
+            "end": 571.79,
+            "text": "In that system prompt, what will we tell LLM? Brother LLM, you are an expert HR assistant. What is it? You are an expert HR assistant. Okay, do one thing."
+        },
+        {
+            "start": 571.79,
+            "end": 598.03,
+            "text": "Read this JobD schema. Read this JobD schema in which all these things should come. And do one thing. And what do you do? Whatever text we will give you, whatever text or whatever job description we will give you, which HR will paste, give this information from that job description. Same as we did yesterday. We did the same yesterday, right?"
+        },
+        {
+            "start": 598.03,
+            "end": 627.78,
+            "text": "that read the output and give a schema in which name, email, and issue were required. We will show you system prompt in code and will write in detail that you are not a random person. You are not going to walk on the road. You are an expert AHR assistant. You have this schema available. Now what you have to do is, if we give you any text file, then you have to give the output according to this schema. This is system prompt."
+        },
+        {
+            "start": 627.78,
+            "end": 647.52,
+            "text": "What will we write in the next prompt? User prompt. Now system prompt means that LLM has understood that. He will remember what you have said. He will remember this work. Now what is your work? What will you do in the user prompt? Analyze the following job description."
+        },
+        {
+            "start": 647.52,
+            "end": 669.86,
+            "text": "job description and whatever your job description is, whatever job description is pasted in plain text, either we will copy it in plain text and put it in our variable, give it to it. After doing this, what will come in your output? In your output, this job description, this job description will come as a kind of"
+        },
+        {
+            "start": 669.86,
+            "end": 691.22,
+            "text": "in JSON object. Why in JSON object? Because response format is equal to type and JSON object. We hope you remember what we said earlier. If we remember, then you will also remember. We have not studied for more than a day. If we remember everything, then you will also remember. Give JSON object. What will happen after this? Your job description will come in a JSON format and you will get it."
+        },
+        {
+            "start": 691.22,
+            "end": 719.23,
+            "text": "Now what will we do with it? It is not that it is a raw JSON. Now we will convert it into a readable form. How will we do it? What will we do? Import JSON. We will show everything in the code. We will just tell you. Import JSON. What will happen after that? JSON.loads. JSON.loads. Who will we load? The raw answer you will get. You will get the raw JSON. After that we will make a job. Is equal to jobD. And by doing this."
+        },
+        {
+            "start": 719.23,
+            "end": 740.74,
+            "text": "Now you will get a proper JSON. How will that JSON look? If you are pasting a job description, then that JSON will look something like this. The role is of SDE1 and the required skills are of DSA."
+        },
+        {
+            "start": 740.74,
+            "end": 765.46,
+            "text": "and C++ and Python and so on and so forth. So you got a proper JSON structure which is easy to read and easy to read for HR. HR can also check whether it is proper or not. So what does this end with? Part 1. You have converted the job description paste of HR into a proper structure with the help of an LLM and Pydantic. Let's move on to the next part which is"
+        },
+        {
+            "start": 766.54,
+            "end": 796.29,
+            "text": "The next part, the most important part is to understand how to make a resume. Resume, which is the resume of children. Now the problem in this is that whatever code we saw, it was very rigid. Now you will have to understand that the job description, the one with HR, we did not put much thought in it. We said that these 5-6 things are there in the job description, which are generally there. Now when a child makes a resume, then the child is of different formats. Variety of children means variety of format."
+        },
+        {
+            "start": 796.29,
+            "end": 824.11,
+            "text": "In every resume, it is not necessary that all the things are there. For example, the best example is of experience. It is not necessary that every child has experience. Project, it is not necessary that every child has it or it is not necessary that every child writes a project. Means, children write strange things and write strange sections too. There is no rule of resume that you have to write only 5-6 sections in the resume. No. Children are given to write whatever they want. Means, you might not have seen. We have seen such resumes in which"
+        },
+        {
+            "start": 824.11,
+            "end": 852.9,
+            "text": "strange things are written like marriage details, your gender, your religion, your caste means whatever you want to do, you write it. So it's not like children follow the rules. So again, ambiguity comes here. Ambiguity means that if you think about it, there should be four things in the resume. Now there can be a child whose resume has four things or four things are in some other name. Okay, that can also be in some other name. Someone is writing experience, someone is writing professional experience, someone is writing internship experience, anything."
+        },
+        {
+            "start": 852.9,
+            "end": 877.33,
+            "text": "So for this, we have to make a generalized solution. So what is the most important thing in a resume? Experience. The most important section is experience. It can be experience or not. But if it is experience, then first of all, we will make a class of experience. Whose? Don't make a straight resume class. Why not? You will understand. Make a class of experience."
+        },
+        {
+            "start": 877.33,
+            "end": 903.49,
+            "text": "What is an experience? Experience is the same as an internship or a company. First of all, there should be a company name in it. If you are working in a company, then there should be a name for your startup as well. There should be a role in it. There should be a duration of that experience. How long have you been working? 2 years? 3 years? 1 month?"
+        },
+        {
+            "start": 903.49,
+            "end": 931.95,
+            "text": "There will be some description of it. Meaning what you did in it that you write bullet points in it. And skills used. How skills used? You will get to know that what you did in it. Meaning did you drink coffee in it? Did you work in Javascript? Did you work in frontend? Did you work in database? What did you do in network? Did you do something? So all these things come in experience. Now we will make our main class. Whose name will be in resume. Whose name will be in resume. Now you think and tell that in resume."
+        },
+        {
+            "start": 931.95,
+            "end": 955.66,
+            "text": "Generally, what are the things that happen? What do we say? Name is there. Email is also there. Phone number is also there. Location is also there but location is not required because HR may need it but there is no such need. After that, total experience years."
+        },
+        {
+            "start": 955.66,
+            "end": 975.22,
+            "text": "Experience years. Now this is not written in the resume that total experience year is 5. This LLM will do it himself. That's why your prompt should be so generalized. It should be so good that LLM can find out all these things after reading the resume. Like we find out. Okay. After that resume should have skills."
+        },
+        {
+            "start": 975.22,
+            "end": 999.07,
+            "text": "skills does not consist of one skill, there can be multiple skills in skills C++ is a skill, database is also a skill, networking is also a skill, linux is also a skill so this will be a list in the same way, experiences yes, experiences now experience, no one can have one experience, he can have three experiences, you will see my experience"
+        },
+        {
+            "start": 999.07,
+            "end": 1028.37,
+            "text": "One will be Akamai, one will be Sandwine, and one may be something else. If we look at the experience of a 10-year-old person, then there will be 5 points in it. Company A, Company B, Company B, Company C, Company C. And everyone will have a different experience. The name of the company will be different, the role will be different, the duration will be different, the description will be different, the skills used will be different. So when we will parse the resume, we will make experiences. Which will be a list of this experience class."
+        },
+        {
+            "start": 1028.37,
+            "end": 1058.16,
+            "text": "list ho jayega. Matlab ki, agar koi aadmi do company mein kaam kiya hai na, to sabse pehle to uske liye do tarike ka experience class banega, jispe do duration, do company name, do alag alag hoga. Ye dono ka ek array bana ke hum log experiences mein daal denge uske resume mein. Samajh mein aati hai baat? Achha. Uske baat kya aata hai? Projects. Projects bhi hota hai. Projects mein hum log list. Projects bhi multiple ho sakte hai. To list of string kar diji, project ko string mein convert kar deke, apna samajh lega. Teeke hai. Certifications. Certi."
+        },
+        {
+            "start": 1058.16,
+            "end": 1076.45,
+            "text": "certifications. This is also a list of string. Anything can be a list of string. You have to remember one more thing that it may be possible that all the sections are not with a child. So we will put one more in it. None is equal to none. What does that mean? It is an optional field."
+        },
+        {
+            "start": 1076.45,
+            "end": 1099.06,
+            "text": "It is not necessary that you will get all this in the resume. It is possible that you will not get anything. It is okay. Do the process. There are more things. There is achievement. But achievement is so important. No one studies achievement. Most of the college students do not even have technical achievement. So, no one writes technical achievement. In achievement, no one cares if you played the guitar or not. Let me tell you. So, this is yours."
+        },
+        {
+            "start": 1099.06,
+            "end": 1111.84,
+            "text": "Your resume class uses the experience class to fill your experiences. Now, same thing."
+        },
+        {
+            "start": 1111.84,
+            "end": 1129.81,
+            "text": "The same work that we did there, we will make a resume schema of it. With the help of which class? With the help of our resume class. So we got a schema, we got a system that if you want to see any resume, then do one thing."
+        },
+        {
+            "start": 1129.81,
+            "end": 1149.49,
+            "text": "that read that resume and extract all these things and tell us in a JSON object. Do you understand this much? So this is your part 2. So we have decided that how our resume schema will be and we have made its schema. Till now no resume has been parsed. No resume is actually read. We are just planning now. Is it right? Let's go to the next part."
+        },
+        {
+            "start": 1150.35,
+            "end": 1178.69,
+            "text": "Part 3. How to read an actual resume? I have a total of 4 resumes in my folder. I will also teach you how to keep your resume in your folder. You have to copy and paste it in visual code. How to read it? How to read it in a string? A resume is a file. It is a PDF file or a doc file. Generally, a resume is allowed in two ways. One is PDF and the other is word format. It is called DOCX format."
+        },
+        {
+            "start": 1178.69,
+            "end": 1207.71,
+            "text": "So for both of them, in Python, as it is function is written, which is called pdf reader and a document. In Python, the library is already made that you have to read any pdf file or you have to read a word file and you have to convert it into a string, that is, you have to convert the whole resume into a big string. For both of them, a file is written in Python and its syntax is also very simple, it is a syntax of one or two lines."
+        },
+        {
+            "start": 1207.71,
+            "end": 1237.68,
+            "text": "We will make two functions, one is readPDF, it will take a file path and the other is readDocs, it will also take a file path. If we pass a resume in this, it will return a string and if we pass in this, it will also return a string."
+        },
+        {
+            "start": 1237.68,
+            "end": 1265.34,
+            "text": "Now we will create a function named readResume. Because resume can be in any format. This will also take a file path. We will check that if this is a PDF, then what will we do? We will return and call this function. What function? Read PDF. And we will pass this file path in it. If it is of DOCS format,"
+        },
+        {
+            "start": 1265.34,
+            "end": 1293.12,
+            "text": "How will we know that it is a docs format? Read the name of the pdf resume. Pratyush Narayan dot pdf. It is something like that. Or if you read the suffix of the file path, then it will be written as dot pdf or dot docx. That will tell us whether it is in any format or not. If docs is in the file, then what will we return? Read docs. Read docs and return the file path. If nothing is there, then we will do a return none. Return."
+        },
+        {
+            "start": 1293.12,
+            "end": 1322.08,
+            "text": "None means if you have submitted something different from these two formats, then your resume will not be evaluated. You have made a mistake, nothing will happen, you will get 0% and HR will remove you. Now look, it is very easy to make these three functions. To make these three functions, we did not even know a little syntax, we had also seen it on the internet, so we also did not know that much syntax. It is very easy, that is, in total, these three functions are of 15 lines. So one is read, read docs and read resume. Now you have completely prepared your"
+        },
+        {
+            "start": 1322.08,
+            "end": 1351.25,
+            "text": "for actual work. So, till now we have made a full framework. What have we made? First of all, in part 1, we have made a schema for job description. We have also converted it. In which? In our job disk. In which? In our job disk or in any other thing. After that, we have also thought of a schema for our resume. When our resume will be parsed, when our resume will become a full string, then how will we want to do it? Here and there, segregate. We have made that. Now, by reading an actual resume, we have also written functions to convert it into a string."
+        },
+        {
+            "start": 1351.25,
+            "end": 1381.92,
+            "text": "Now you are ready to do the real work which is part 4 which is to do the real scoring and call the LLM here and there. Now let's move towards it. Now our work is to see the resume, extract it and pass it through the LLM and fit it in the schema that we have made. So what will we do first? First of all, we will see the resume. You guys pick up the resume and put it in the resumes folder in your Visual Studio Code."
+        },
+        {
+            "start": 1381.92,
+            "end": 1411.01,
+            "text": "There are four resumes, two PDFs and two docs. What we will do is we will iterate on this resumes folder and we will do one or two things on each of the resumes that we will get. First of all, what we will do is, one minute, first of all, yes, so first of all, what we will do is we will remove the file path of each of the resumes. Suppose this will be something like resume number one, this is resume number one, its path has come, where is it stored? Now,"
+        },
+        {
+            "start": 1411.01,
+            "end": 1439.95,
+            "text": "With this, we will get a resume text. How will we get a resume text? ReadResume, the function that we just created. In ReadResume, pass this file path. Now, is it in PDF or Doc? It doesn't matter. ReadResume is already taking this decision. If it is PDF, it is sending it here. If it is Doc, it is sending it here. It will give you text. What will it give you? What does it return? Text. It will return the whole resume in a single text file. That's it."
+        },
+        {
+            "start": 1439.95,
+            "end": 1468.98,
+            "text": "Now you have got the resume text. Now you need a parsed resume. Here you will write another function of your llm which we will call parseResume. What will you say? parseResume and in this we will pass this resume text. Now what will happen in this parseResume? The same thing will happen which happened in the job description. Job description was also a test."
+        },
+        {
+            "start": 1468.98,
+            "end": 1497.5,
+            "text": "there was a text in job description, what did we do in that? in that, we made a schema of this job class, we were writing a very big system prompt, we told it that you are an expert HR assistant, look at this schema, answer according to this, and in user prompt we said, analyze the following job description text, same exact, we will write another function like this, for this resume text, what will we call it? that you are an expert resume evaluator or something like that,"
+        },
+        {
+            "start": 1497.5,
+            "end": 1527.02,
+            "text": "take the resume schema which is on the top of the class and extract the information according to it after that what will we say in the user prompt? here is the resume text analyze it and tell us so the LLM output the parse resume output will convert every resume into a JSON object its name is Pratyush educational mtech experience is 3 years"
+        },
+        {
+            "start": 1527.02,
+            "end": 1550.58,
+            "text": "skills, C++, C and networking, etc. Whatever is defined in your schema, it will be given in the same format. Any additional information, like my father's name, mother's name, whether he comes to play guitar or not, everything will be ignored. So, if you do this once, then in your parsed resume, what is there? Every resume has a JSON. Okay?"
+        },
+        {
+            "start": 1550.58,
+            "end": 1568.4,
+            "text": "Now we will do actual scoring. Now we will do actual scoring which is part 5. So what has happened in part 4? You have both the things ready. In your job variable, the json format of the job description is ready and you have a"
+        },
+        {
+            "start": 1568.4,
+            "end": 1598.1,
+            "text": "There is a parsed resume in which your resume's JSON is also ready. So you have both the things ready. Now you just have to match them through some LLM. You don't have to do it yourself. You have to match them through some LLM. That's what you have to do. In part 5, what will we do? We will make a class of one more match result. A small one. Why do we have to make it? I will tell you. Class. Match result. What? We will make a match result. Why is it needed? I will tell you. Because"
+        },
+        {
+            "start": 1598.1,
+            "end": 1621.63,
+            "text": "We mainly need two things. First of all, we need a score which is between 0 to 100 and we need its details. What do we need? We need its details. So the score can be float and the details can be a dictionary. A lot of things can be included in the details. For example, it can be in the details that what is this match result? What will be the result by comparing?"
+        },
+        {
+            "start": 1621.63,
+            "end": 1642.02,
+            "text": "We have understood the meaning of score. We were talking from the beginning that from 0 to 100 will come. But what are the details? According to the job of every candidate, there will be some strength and some weakness. There will be some strength and some weakness. There will be some final verdict. There will be some comments on it. So all these things will be in the details. Why are we doing this? Why have we only returned the score?"
+        },
+        {
+            "start": 1642.02,
+            "end": 1659.63,
+            "text": "Assume that HR is doing a 10 lakh resume. Now 10 lakh score has come in front of her. Now what will she do if 10 lakh score has come? Now she will sort the 10 lakh score from somewhere. Now if she will sort the score, then suppose she knows that it is 95. Whose child is this? Whose resume is this? How will she have to print it? Will she have to store it somewhere?"
+        },
+        {
+            "start": 1659.63,
+            "end": 1675.95,
+            "text": "there is a lot of hassle and HR also have to see that why this score of 95 has come. It's not like LLM has given a bad kid's score of 95 and has given a very good kid's score of 32. It means something must have gone wrong. So they have to check there also. They have to see that"
+        },
+        {
+            "start": 1675.95,
+            "end": 1705.71,
+            "text": "In the end, HR can also ask you to show the top 2 students with the top 2 scores. Then they can read the details and check if they have done a good job or not. That's why we are making a small improvement. Now let's make another function whose name will be final score. In final score, only two things will be passed. One will be job and one will be parsed resume."
+        },
+        {
+            "start": 1705.71,
+            "end": 1732.72,
+            "text": "Job means the JSON object of the job description that we had made. PartsResume means the JSON object of the resume that we had made. You have got these two things. You have to write a simple prompt. Write a user prompt. You don't even need a system. Write a simple prompt. Brother, you are an HR recruiter. Listen to me. You are an HR recruiter. We give you two things. Here is the job description. And here you have given your job."
+        },
+        {
+            "start": 1732.72,
+            "end": 1747.9,
+            "text": "And here is my candidate's resume. Here I have given my parsed resume. Okay, compare these two and tell us by doing a score. And what do you give us? You give us by matching this schema in the match result."
+        },
+        {
+            "start": 1747.9,
+            "end": 1770.34,
+            "text": "Now, you know what you have to give in the score. Give us some things in the details. Give us the name of the candidate. Give us his matching skills. If there is something missing, tell us that it is missing. And give us an overall percentage. Give us an overall percentage between 0 to 100. And one..."
+        },
+        {
+            "start": 1770.34,
+            "end": 1792.16,
+            "text": "give a short final verdict that why is this candidate getting this score? If Pratyush is getting 100 then why is he getting it? Or if Pratyush is getting 20% then why is he getting it? So give all these things and keep the response short and sweet. We will show you this prompt. You will get a prompt like this. After that what will we do? We will give this prompt to him."
+        },
+        {
+            "start": 1792.16,
+            "end": 1820.72,
+            "text": "And what kind of thing will it pass? It will pass a JSON object which will be of match result type. We will call it return match result data. Where will this result come directly? It will come directly here. Result is equal to, what will we call? We will call the final score. We will call the final score and there are two things in it, pass job and this one, passed resume."
+        },
+        {
+            "start": 1820.72,
+            "end": 1847.04,
+            "text": "Now you can find out two things from this result. It will have a result.score and a result.details. Now if you want, you can store it in your array, sort it, see the top 2, top 3, bottom 3, print their details, do whatever you want."
+        },
+        {
+            "start": 1847.04,
+            "end": 1863.3,
+            "text": "This was an end-to-end explanation of what we are going to do part-wise. Before moving on to the code, let's recap this quickly. First of all, Part 1. What is Part 1? Part 1 is a job description as a text upload. A job schema will be created."
+        },
+        {
+            "start": 1863.3,
+            "end": 1893.01,
+            "text": "From that job description, we will make a job which will be a JSON object of that job description. Is it correct? Part 2. A resume schema will be made. For that, first of all, a class of experience will be made. Then a class of resume will be made which will use the experience. By doing this, a resume schema will be made. Resume schema will be made. Okay. I understood it. In part 3, we will make the functions of reading the resume. We will make read PDF using PDF reader. We will make read docs using document. And we will make a read resume which will take file paths."
+        },
+        {
+            "start": 1893.01,
+            "end": 1911.17,
+            "text": "According to pdf or doc, it will either send it in read pdf or doc. And it will return you a simple string and give you a resume. Okay. Part 4. Reading the actual resume. We will take a file path. First of all, you will need a resume in a folder. You will put a for loop on it."
+        },
+        {
+            "start": 1911.17,
+            "end": 1940.88,
+            "text": "And every file path will have your resume. First of all, how will you get the resume text? By passing this file path in the read resume. In the parsed resume, what will you pass? You will pass your resume text and you will get a JSON object of your resume. If you pass job and parsed resume in the final score, then you will get a result. There will be two things in that result. One will be the score and one will be the details. Now let's show you the code and see if it is working properly or not."
+        },
+        {
+            "start": 1941.26,
+            "end": 1963.63,
+            "text": "So now we will show you the real code. We will not show you line by line code. There is nothing written in this code that we have not explained to you. It is a very big code. It was a code of 300 lines. It took a lot of effort to write. But it is not as big as it looks. And we will show you the real job description. And we will also show you the two resumes. I have a lot of resumes."
+        },
+        {
+            "start": 1963.63,
+            "end": 1992.88,
+            "text": "I had 40-50, we took 4. What is the status of the person whose resume got the best rank and whose rank got the worst? We are not putting you down in this. We are telling you what should happen. We will tell you that too. If Anshit Verma ji is watching the video or Aashish Raj ji is watching the video, then keep watching. We will tell you. First of all, we will pick up the Amazon one. We will copy it and put it in our code. It is the same up to here."
+        },
+        {
+            "start": 1993.26,
+            "end": 2006.3,
+            "text": "Some of you might be seeing that my model has changed. Till now we were using LLM model but now we are using OpenAI model. Why did we use this? Because my LLM model's rate has been limited. Today's token is not over."
+        },
+        {
+            "start": 2006.3,
+            "end": 2034.42,
+            "text": "because today we were doing it from the beginning, we ran it many times, so many times when we use AI, how does chat GPT say that your session is over, today's session is over, tomorrow's session is over, so we had to use another model, see this is a model of 120 billion, it is a very big model, it cannot be in your laptop, it should work, it is online, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work, it will work,"
+        },
+        {
+            "start": 2034.64,
+            "end": 2058.94,
+            "text": "First of all, pick up the job description and copy it as it is. Copy it till here. Okay. Now, make a job schema in it. The roles we mentioned, required, preferred, minimum, education, responsibility, all of them. Make a job description schema. Now, write a system prompt. What is written in it? Now see how detailed the prompt is. You are an expert HR assistant."
+        },
+        {
+            "start": 2058.94,
+            "end": 2087.18,
+            "text": "What is the job? Analyze the job description and extract structured information. Return only valid JSON matching this schema. Which schema? JobD's schema. You don't have to make a schema from your own mind. After that, important. Listen to me carefully. Do not return the schema itself. It means, what happens many times, the very cheap model. The schema you give, he will give the same schema. He will not analyze the job. He will not understand what to do. So, we tell him, do not return the schema itself. And,"
+        },
+        {
+            "start": 2087.18,
+            "end": 2117.31,
+            "text": "Do not return unnecessary fields. Property, title, type are all unnecessary fields. Do not return them. After that, fill the schema with actual information extracted. Meaning, not just the schema, but also give that actual information. Minimum experience. If it is not mentioned, null it. And do not invent information. Most important, when you deal with LLM, then LLM will tell you something by hallucinating. We are saying that, do not invent from your mind. Give what is there. So, this is your system prompt."
+        },
+        {
+            "start": 2117.31,
+            "end": 2143.39,
+            "text": "User prompt, analyze the following job description. In this, we have passed our job description text. After that, create a message system, create a message user, create a response format of JSON object, create a list of messages, create a response in which we have passed these three things. The answer has come. How did the answer come? Raw JSON. We have to convert this into a readable form. How? Import JSON. Create a job data in which we have loaded raw JSON."
+        },
+        {
+            "start": 2143.39,
+            "end": 2169.76,
+            "text": "We made a job, in which we used jobD and gave the jobData. Now in your job, this one has come, schema. Whatever job description you have, this type of schema or this type of one has been converted in JSON. So what has happened here? Job. Here your part 1 is over. Okay. What was part 2? Part 2 was to define the resume schema. Let the match result remain for some time. How will we define resume schema? We will make experience."
+        },
+        {
+            "start": 2169.76,
+            "end": 2187.87,
+            "text": "And we will also make a resume in which this experience will be used. And one more thing you must be seeing, see this. None is equal to none, none, none, none, none, this, this. What does this mean? These are all optional fields. It is not mandatory. As we said, in every kind of child, every kind of thing is not present."
+        },
+        {
+            "start": 2187.87,
+            "end": 2213.2,
+            "text": "Many a times, if a student forgets to write his email and phone number, then he will say you an error. He will say that you have given us an email, so what should we do? That's why we are saying that none is equal to none. It is optional. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it. If it is, then don't put it."
+        },
+        {
+            "start": 2213.2,
+            "end": 2240.27,
+            "text": "Resume schema has been created by using the resume class. So in your resume schema, there is a system that all these fields should be in the resume. Here your part 2 is over. What was part 3? To get information to parse the resume. Where is it? Here it is. We had said that it is very easy. See. PyPDF. Import from PDF reader. Import docs from document. ReadPDF is a function. What does it do? It makes a simple text variable. Now,"
+        },
+        {
+            "start": 2240.27,
+            "end": 2267.95,
+            "text": "Your reader may have 2, 3, or 10 pages of your PDF. He starts a text from every page and if it is a text, he adds it to the text. This means that he will convert your entire PDF file into a text file and return you a text. Read Docs is a different thing. Read Docs also works in the same way. A document is created in which we give a document file. A text is created. Now, if there are paragraphs in Docs,"
+        },
+        {
+            "start": 2267.95,
+            "end": 2295.68,
+            "text": "Docs don't have a page. Docs have a paragraph. In a big document, there will be a lot of paragraphs. So, first of all, take out the text from every paragraph and add it to the text. Now, one more thing. In some resumes, there is a table. What is the table? There is a table of educational qualification. For example, it is written in it. Class 10th. School name is this. CGPA is this. Passing year is this. Class 12th. School name is this. CGPA is this. Passing year is this. What happens is that if you just extract from the paragraph, it will be missed."
+        },
+        {
+            "start": 2295.68,
+            "end": 2318.08,
+            "text": "So, extract the table also. How to extract the table? For table in document.tables. Means in that document, if there are 10 tables, then go to every table. First of all, remove its row. In that row, remove every column. Column is called cell in Python. Now, see the text of cell and add it too. So, it will add it too. If it is written in your table, 10th."
+        },
+        {
+            "start": 2318.08,
+            "end": 2333.63,
+            "text": "Ramkrishna mission school 90% so he will say 10 Ramkrishna mission 90% whatever is there he will add so with this you will extract both things Paragraph and table if you will not write this table then it is possible that table information will be lost after that simple"
+        },
+        {
+            "start": 2333.63,
+            "end": 2362.8,
+            "text": "If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal to dot pdf then call read pdf. If file path suffix lower is equal"
+        },
+        {
+            "start": 2362.8,
+            "end": 2386.08,
+            "text": "Now see, you have to say resume folder is equal to path resumes. Now where are these resumes? See, these resumes are in my day 5. Now see this day 5 folder. We will show you folder, folder, uv, init again and again. When you will make a folder, then here you will make a new folder and you can drop any resume you want to drop here. So in this resumes folder, see we have dropped 4 resumes, 2 pdf."
+        },
+        {
+            "start": 2386.08,
+            "end": 2410.42,
+            "text": "So what you will say is that my resume folder is my resumes. And because this resumes folder is inside your day 5, so it will understand where that folder is. Okay. Now make an array of all results. Because now there are 4 resumes, so you will get 4 types of results. So we have made an array of all results. Now let's start parsing it. So for file path in resume folder dot iterate directory."
+        },
+        {
+            "start": 2410.42,
+            "end": 2434.99,
+            "text": "Now what it will do is it will go to the resume folder, file path, so whatever new file path will be there in Abhay resume, we will show you the file path, copy path, see this file path will come, when you do this, then what will come in the file path, we will tell you, see this will come, see user Pratyush, read with Pratyush, Abhay resume, so this is its whole path, so this whole path will come in your file path."
+        },
+        {
+            "start": 2434.99,
+            "end": 2463.3,
+            "text": "It also checks here that if the suffix of file path is not pdf or docs, then continue. Don't do anything to this guy. Ignore him. He didn't do anything. I don't know that in image form, many people do image. Send a screenshot of resume. If you send a screenshot, then you can't expect that you will get a job. So, we have discarded it from here. It is a very good thing. Now, we will say process in so and so path. Okay. First of all, in resume text, in read resume, we have passed our file path."
+        },
+        {
+            "start": 2463.3,
+            "end": 2483.3,
+            "text": "Now what is in the resume text? The whole resume stack, means the whole resume of Abhay Pratap Singh is converted into a text. Now, parsed resume. We will pass this text file in the parseResume function. What is this? In the parsed resume, you will get a resume type JSON object. If we go to the parsed resume, then see here."
+        },
+        {
+            "start": 2483.3,
+            "end": 2505.89,
+            "text": "The work done in the job description will be in the parse resume. What will we call it? You are an expert resume parser. Extract information. Use different headings in different resumes. We will tell you this. Experience. Professional experience. Work history. Employment. Internship. All this means experience. So understand all this according to yourself. Okay. Skills B."
+        },
+        {
+            "start": 2505.89,
+            "end": 2534.56,
+            "text": "Skills can also be a skill section. It can be a skill in work experience. It can be a skill mentioned in the internship section. So, understand this according to yourself. And only valid JSON matching this schema. Which schema? Resume schema. Important rule. Do not invent information. If there is no information, return empty list. After that, what will you write in the user prompt? Parse the following resume. Which one? Whichever resume text you had passed it."
+        },
+        {
+            "start": 2534.56,
+            "end": 2564.27,
+            "text": "What will you get from this? You will get a resume from this. You will get a resume and you will get a json format type resume object. Okay? Did you understand this? The same thing happened in the job description. This is the same thing here. You are converting the text into a json format. Let's go. Now let's go back to where we called. Okay? Parse resume after this. Now see an interesting thing here. We have taken a sleep of 5 seconds here. Why have you taken this sleep? You must not have taken this sleep. Why have you taken it? Because"
+        },
+        {
+            "start": 2564.27,
+            "end": 2590.37,
+            "text": "you are handling 4 resumes. If you don't give this slip, you will get 4 calls. Is 4 okay? 40 resumes, 4 lakh resumes, when you do this, then what will happen is that your LLM has a rate limit. What is the rate limit? You can't call LLM very quickly. Why is this done? If we teach networking, we will tell you. What is done to prevent DOS attack? What is DOS attack? Denial of service. In that,"
+        },
+        {
+            "start": 2590.37,
+            "end": 2614.29,
+            "text": "why do websites say that you can't request immediately because a user will create an account on chatgpt and will take the API of chatgpt and will pay a lot of money to the chatgpt so that the token never ends now the user will start sending one request after another"
+        },
+        {
+            "start": 2614.29,
+            "end": 2632.75,
+            "text": "What will it do? It will start sending requests. Not 1, 2, 3. It will start sending millions of requests to ChatGPT. What will happen with this? The server of ChatGPT will be jammed. The server will be jammed. You understand this as there is a road, a main road. The entire city's car should go on the main road."
+        },
+        {
+            "start": 2632.75,
+            "end": 2650.4,
+            "text": "One man bought 1 crore vehicles from somewhere and told everyone to go to main road. Now what happened is that the 1 crore vehicles that got into the main road blocked the rest of the city. The whole city had to go on the road. If you take 1 crore vehicles and enter the main road then what will the whole city do?"
+        },
+        {
+            "start": 2650.4,
+            "end": 2677.47,
+            "text": "This is called DOS attack. Denial of service. What will happen with this? Because of you, you are a hacker, you are sending so many requests. Because of you, the legit user, like us and you are the legit user, we will not be able to access ChatGPT because ChatGPT has been jammed because of this user. On the main road, 1 crore car of a person has entered. So if we and you take our scooter out, then we will know that it is jammed and will come after 6 hours. This is called denial of service attack."
+        },
+        {
+            "start": 2677.47,
+            "end": 2695.28,
+            "text": "To stop this, rate limiting is implemented in today's software. What does it say? There is a main road. You have sent one car on the main road. Now it will say, listen, before sending the second car, wait for some time. Wait for 2 seconds to send the second car. You have sent the second car, then wait before sending the next car."
+        },
+        {
+            "start": 2695.28,
+            "end": 2725.23,
+            "text": "You will not be allowed to enter 1 crore cars at a time. This makes sure that you can't attack and jam the chat GPT. That's why we took a 5 second sleep here. Because parsed resume is calling your LLM. Call is done, wait for 5 seconds. Now, result is equal to final score. What will we pass in the final score? Job, which was the JSON of your job description. Parsed resume, which you have just made. What does final score do? Look, what does final score do? Final score."
+        },
+        {
+            "start": 2725.23,
+            "end": 2752.05,
+            "text": "Before the final score, we will make a match result. There are two types of things in it. Score and the details of the child. There will be personal details in the details and there will be a verdict as to why the child is failing. What is it? What is the strength of the child? What is the weakness? Everything will be there. What does the final score do? The final score first of all makes a match schema of the match result. And a prompt is written that you are an HR recruiter."
+        },
+        {
+            "start": 2752.05,
+            "end": 2776.37,
+            "text": "Compare the candidate's resume with the job description. In the job description, it gives the job. And in the candidate resume, it gives the resume json. Okay. After that, it tells us to give all these things. Give the name of the candidate, matching skills, missing important skills, experience requirement, met or not met, overall match percentage from 0 to 100, and a short final verdict."
+        },
+        {
+            "start": 2776.37,
+            "end": 2801.73,
+            "text": "Why? What is this kid? So that HR will just see this. What will HR see? It won't read all this. HR will just see the score of 0 to 100 and will see the verdict. He will think that his score is 85. And it is also in the verdict that he knows a lot of things. So it's good. LLM is working properly. It's a good thing. Prompt is done. Make a message of this. Put it in messages. Make the response format as JSON object. Take the response. Make it in JSON.loads."
+        },
+        {
+            "start": 2801.73,
+            "end": 2821.39,
+            "text": "and matchResultData means this result returns a JSON object to you. Come back. Now two things would have come in your result. A score would have come in your result and a details would have also come. Now we will do time sleep 5 seconds again. Why? Why did we do it here? We did it above. Why? Because"
+        },
+        {
+            "start": 2821.39,
+            "end": 2842.3,
+            "text": "you have two llm calls in this function the first llm call 1 is happening here which you use to convert the resume to parse and the second llm call is happening here in which you use the final score if you don't give time.slip here then what will happen is once it is parsed 5 seconds have passed very good but"
+        },
+        {
+            "start": 2842.3,
+            "end": 2863.44,
+            "text": "After that, the final score will come and this loop will come again in Parcel View. So, there will be no waiting. Again, the same issue will come. It will stop you. Not so fast. So, after both, we waited for 5 seconds. After both, we waited for 5 seconds. Now, we said that print the score. How? Print result.score and"
+        },
+        {
+            "start": 2863.44,
+            "end": 2890.98,
+            "text": "We will add all results in the result array. What will we add? We will add the name of the parse resume. We will add the score and details. This is over. When this function is over, we will say that all the results of the resume are stored. Where? It is stored in all results. Good thing. Start all results. From which? From the score. And reverse is equal to true means sort it in descending order. Now we will"
+        },
+        {
+            "start": 2890.98,
+            "end": 2920.06,
+            "text": "We will not do anything. It is a simple task. We will print the top two candidates whose score is the best and the worst two candidates whose score is the worst. This code is finished. See the output of this. Now see what it tells. Abhay Singh's score is 68. Okay. Anshit Verma's score is 45. Ashish Raj's score is 78 and Priyanshu Singh's score is 58. See the top two candidates. It says which is the top candidate. Ashish Raj has 78%."
+        },
+        {
+            "start": 2920.06,
+            "end": 2939.6,
+            "text": "Why? Let's read its verdict. This is the final verdict. It says that it is a strong technical fit. It has required skills. It has cloud or devops experience. But it has weakness as well. It has 78% but it has weakness as well. It lacks several preferred items such as DB knowledge and open source contribution."
+        },
+        {
+            "start": 2939.6,
+            "end": 2959.07,
+            "text": "overall a good match means because it is a fresher's job so he is saying that it is okay, what do you know about this, aws, ci, cd, github, docker, kubernetes, jenkins, everything is there so it is okay, it knows good things but db knowledge like it does not know sql, no sql but it is okay, it will be learned so he is saying that your Ashish Raj"
+        },
+        {
+            "start": 2959.07,
+            "end": 2988.86,
+            "text": "should be the first choice. In the same way, Abhay Pratap Singh is also saying that it is suitable for an entry-level position with mentorship. Why? Because it has solid fundamentals, it has a relevant internship, but it does not have the cloud or AI tool expertise, then it is okay. You can take it. That is why it has a little low score. The worst candidate is Anshit Verma. What does he say about Anshit Verma? Candidate meets basic language and degree requirements. Means he knows the language and he has a degree. He has a degree from somewhere. But"
+        },
+        {
+            "start": 2988.86,
+            "end": 3002.91,
+            "text": "lacks key technical and preferred skills, not a strong fit for the role. Now why is he saying this? Come, let's see the resume of both the people. First of all, let's see the resume of Ashish ji who said the best. What a good thing in Ashish ji. See what he knows."
+        },
+        {
+            "start": 3002.91,
+            "end": 3027.71,
+            "text": "They know programming languages, C++, Python, NLP, machine learning, deep learning, natural language processing, AI related information, DSA, cyber security, Kali Linux networking, DevOps, penetration testing, and if you see their internship, it is Gurgaon's police cyber security summer internship."
+        },
+        {
+            "start": 3027.71,
+            "end": 3056.22,
+            "text": "Here it is. What have they made in the project? Real world object detection direction movement control using YOLO 5 and OpenCV. It is a good project. CICD pipeline, Ansible play hook. It is good. That means they have full Jenkins' end-to-end deployment knowledge. So, and their educational qualification, NIT, if it is TALA or MTech, it is 8.78 CGPA. So, this resume, we are also feeling that it is a strong fit. Candidate knows some things. So, it is good. It is not wrong. Look at Anshit ji's resume. This is Anshit ji's resume."
+        },
+        {
+            "start": 3056.22,
+            "end": 3071.95,
+            "text": "I am not saying it is bad. I am just telling you. First of all, look at this resume. It looks very bad. If you would have looked at this resume, if you would have looked at this resume, and you came here, it looks very bad. We don't look at it. Anyway, there is nothing written in this resume. Let's see what it is."
+        },
+        {
+            "start": 3071.95,
+            "end": 3095.7,
+            "text": "Education is written by Guru Gahidas. That's why he said that the degree is being met. The degree is coming. In project, sentiment analysis. If we also see sentiment analysis, we will tear it up and throw it away. That 9 line code printed from somewhere on YouTube. That twitter tweets into all this positive and negative. As soon as we see sentiment, we will tear it up and throw it in the resume. LLM has also done the same. So we are very happy with this. He knows languages. Look, he has written them in skills."
+        },
+        {
+            "start": 3095.7,
+            "end": 3119.94,
+            "text": "Skills is written in CSS, Javascript, Bootstrap. Where is the project of Bootstrap? Where does Javascript come from? What have you done? Soft skills. What is leadership, event management, writing time? All this has no meaning. You have to show all this in the interview. There is no meaning in writing here. These things are fine in course work. Position. Team leader, Green campus. What is Green campus? They don't know where Green campus is. Green campus? They don't know."
+        },
+        {
+            "start": 3119.94,
+            "end": 3149.84,
+            "text": "Khelo Bharat was a university sports coordinator. So what can we do about this? You are applying for an SD job. What will HR do about this? Overall, if we had seen this resume, we would have rejected it. LLM also rejected it rightly. So this was an overview. So please go and do this. You will get the code on GitHub. And please go and make this. If possible, deploy it too. Yes, one thing we forgot. Many people had done this. Many people had done this. We want to show you that too."
+        },
+        {
+            "start": 3149.84,
+            "end": 3177.3,
+            "text": "Many people had made this in real life too. So, we will show you. Okay. I forgot that many people had made this. Let me show you one. Pratyush. He had just come on this video. This one. So, we will show you. Github would have sent us the work somewhere. Sort by newest. Where is it? Has it been deleted?"
+        },
+        {
+            "start": 3178.74,
+            "end": 3212.78,
+            "text": "It should not have been deleted. I had sent it to github. Oh! I should have taught you how to push on github. I have taught you. What are you teaching me? See how to push on github. Oh man! Where did it go? The project was made by that kid. His name was codex. Can't you see the comment? This is my latest video. Episode 5. That's it. Oh man!"
+        },
+        {
+            "start": 3213.84,
+            "end": 3220.43,
+            "text": "What can we do? Let's show it on LinkedIn. A kid showed it on LinkedIn. Sorry, bro, we saw your project. Okay, I don't have a login on LinkedIn."
+        },
+        {
+            "start": 3220.43,
+            "end": 3247.68,
+            "text": "we will try to upload it but we have made 2-3 kids we will mention them in the comments if we get time anyway we will try to mention them in the comments but we have seen your name it is not a publicity channel that you will get a marriage proposal but we have seen it we know your name we are telling you we have seen it don't know why we are not getting it so this was today's episode please go and make it and"
+        },
+        {
+            "start": 3247.68,
+            "end": 3255.4,
+            "text": "Learn from it. If there is any other improvement or error, let us know. We will try to solve it. See you in week 2."
+        }
+    ]
+}

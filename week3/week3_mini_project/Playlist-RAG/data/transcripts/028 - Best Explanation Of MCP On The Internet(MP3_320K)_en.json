@@ -1,0 +1,169 @@
+{
+    "audio_file": "028 - Best Explanation Of MCP On The Internet(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 750.325,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 23.12,
+            "text": "Once upon a time, there was a man whose name was Pratyush. What was the name of the man? Pratyush. Okay. Now, what we had to do was to hire help for the house. Help means, people had to hire to do my work. So, we needed a driver. So, once we asked in the market, listen, a driver. So, a company came. A company came. It said, sir, we have the best drivers available."
+        },
+        {
+            "start": 23.12,
+            "end": 43.18,
+            "text": "This girl is coming very fast. She drives everything from Nano to Ferrari. You can hire her. So we said, yes, we want to use this driver. So the company said, sir, we want to make a small request. So we said, what is the request? So he said, this girl, sir, all our drivers, basically, all of them speak French. So you do one thing, you learn French. Because you speak Hindi, you look like you don't know French."
+        },
+        {
+            "start": 43.18,
+            "end": 61.76,
+            "text": "Now learn french So learn french and use the driver So we thought it is a little difficult work But let's learn french for once So we learned french And this driver gave us this company It was going well Then we needed a cook to cook Then we got a shout that listen Is there any good cook? Another company came, right?"
+        },
+        {
+            "start": 61.76,
+            "end": 91.09,
+            "text": "The cook was from a different company. The company said, Sir, we have one cook. You take this man. He makes all the food. He makes everything. We said, good. Send this cook. He said, sir, we would like to request one thing. We said, what is the request? He said, sir, this cook actually speaks Japanese. So, you do one thing. Your face doesn't look like you know Japanese. You learn Japanese, sir. Otherwise, you won't be able to talk to the cook. So, we thought, he is learning French. He is speaking Japanese. We will learn a little bit. We learned Japanese. This man sent us his cook. Okay. Then we got one more."
+        },
+        {
+            "start": 91.09,
+            "end": 121.06,
+            "text": "I wanted a person to clean the house. Another company came and said that we have a person who cleans the house more than one. Hire this person. I said sell it. He said I want to request one thing. I said what? I understood. He said another language. I said do it. He said this person speaks German. Again you don't think that you know German. Then you learn some German. Then it will be easy for you. I thought what to do. I learned German too. This person came to me to clean the house. That's it."
+        },
+        {
+            "start": 121.06,
+            "end": 146.22,
+            "text": "Now suddenly this company, which was Japanese, one day came and said that sir, there is a mistake, there is an issue. What is the issue? This Japanese man is calling him back. Now we will send another man, now he knows Chinese. So you do one thing, you learn Chinese. If you learn Chinese, everything will start going well and everything will be your food. We said get out of here, keep doing this, this is the work. One after another language, we will learn different languages ​​for every person. At the same time, at the same time, an intelligent person came into the world. What?"
+        },
+        {
+            "start": 146.22,
+            "end": 159.31,
+            "text": "One intelligent person came and everyone was watching from a distance that this is happening. There was a lot of problem. We are also having a problem. The company is also having a problem. Everyone is having a problem. One intelligent person came and shouted and said, listen, listen, listen, don't do so much language. Let's catch one language."
+        },
+        {
+            "start": 159.31,
+            "end": 188.05,
+            "text": "Everyone in the world speaks English. Sir, you also learn English. All the people in the company said, do one thing. Teach your man English. Let the one who knows French come. Teach English too. So everyone said, after that this man asked if everyone is ready. Raise your hand and tell that everyone agrees for English. Everyone said, yes, we agree for English. Now what happened? Every man knew English. Every working man started knowing English. And we also learned English from somewhere. Now the work is easy. This."
+        },
+        {
+            "start": 188.05,
+            "end": 212.58,
+            "text": "This English language is called MCP, Model Context Protocol. And this intelligent person, who was this intelligent person? Anthropic, who made MCP. MCP is the same, we will explain further. But at its core, MCP is the same. English language and this man who made MCP. Anthropic company was made in 2024. What is MCP? MCP is called Model Context Protocol."
+        },
+        {
+            "start": 212.58,
+            "end": 242.4,
+            "text": "Now remember when we created our AI agent, AI agent means the access of LLM and tools. So what did we do? We made two types of tools. One was the web search tool of Tavili and the other was of Calculator. Now to make the search tool of Tavili, we had to write a function. We had to write a function. In this, we called the API of Tavili. Now there must be some syntax of Tavili API. It means there is a way to use API. You will use it with that syntax. You will pass so many arguments. You will do so many things."
+        },
+        {
+            "start": 242.4,
+            "end": 264.82,
+            "text": "So you should know this syntax. If tomorrow you switch from Tavili and want to search for Bravo or Bravo, then Bravo will have its own syntax. It's not like Tavili's API and other companies will have different syntax. That's a good thing. So we had made this in our local. But imagine when you use cloud or chat GPT,"
+        },
+        {
+            "start": 264.91,
+            "end": 293.73,
+            "text": "Now, Claude also needs a lot of tools. Claude means Claude.com website's Claude, right? He also needs a lot of tools, right? He might have GitHub, he might have GitHub access, Slack, Drive tool, a lot of tools. Claude might need n number of tools, okay. Now, let's assume that Claude's developers, if they start writing each function in their Python for all these tools, then the first problem in this is that how many such tools are there? There are a lot of them, means there are lakhs of tools."
+        },
+        {
+            "start": 293.73,
+            "end": 321.86,
+            "text": "Do you understand what tools mean? Everything that you do on the internet can become a tool. YouTube made a tool to analyze YouTube. Slack said that we are making our own tool. Gmail said that if you use my tool, you can send Gmail for free. That means your cloud can send Gmail. So there are lakhs of such tools. So the first problem will be that what we did, the developers of the cloud will have to write each and every function of all of them. So they will keep writing the function. So lakhs of tools, at least 10 lakh lines of code of the cloud have increased."
+        },
+        {
+            "start": 321.86,
+            "end": 341.9,
+            "text": "This is the biggest problem. Okay. What is the second problem? Now, suppose this Taveli suddenly changed his syntax one day. Now, Taveli is not like Claude's firm that it will work according to Claude. Taveli will work according to him. Taveli said that earlier we used to take three arguments. Now, we will take two arguments. So, what will Claude do? Claude will do something. Taveli said that nothing can be done. Now, this will happen."
+        },
+        {
+            "start": 341.9,
+            "end": 363.58,
+            "text": "so now what will cloud have to do? cloud will have to go back and change the code of the taveli function and will have to put the release of a cloud again i.e. suppose in opus 5.5 taveli was running well taveli changed its syntax and in opus 5.5 taveli running will stop at the same time because code is written in the cloud code is calling taveli in some other way"
+        },
+        {
+            "start": 363.58,
+            "end": 377.5,
+            "text": "They changed their tablis and now they have to bring a new one. Now they have to bring Opus 5.6 or they have to bring a different release. Then it will work. So there were two types of problems. That's why Anthropic, which is the company of Claude, said that listen brother,"
+        },
+        {
+            "start": 377.5,
+            "end": 400.3,
+            "text": "All the people in the world who are making their tools, all of them have one protocol. Protocol means rules. Do you listen to this and that? That we should follow the protocol of the college. If Mr. Modi goes somewhere, then what is his VIP protocol? Protocol means rules with which people interact. So Claude told the whole world to listen."
+        },
+        {
+            "start": 400.3,
+            "end": 416.83,
+            "text": "All the people who are making their tools, be it Gmail, Slack, Tavoli, Phaveli, whatever tool you are making, everyone should follow one language, one set of rules. What set of rules should you follow? It is called MCP server. What is it called? MCP server. It means, anytime."
+        },
+        {
+            "start": 416.83,
+            "end": 434.5,
+            "text": "TAVELY will create its own web search API and will put that tool in its own MCP server. Any LLM, be it cloud, chat GPT, Gemini, GROK, any LLM"
+        },
+        {
+            "start": 434.5,
+            "end": 457.2,
+            "text": "Suppose an LLM needs to use Taveli, that means we are the users and every user can have different tools. We need Gmail, you need Slack, a third person needs Taveli, a fourth person doesn't need Taveli, he needs anything. So what will Claude simply do? What will Claude or any LLM do? He will ask its MCP server, listen brother, which tools are available to you?"
+        },
+        {
+            "start": 457.2,
+            "end": 482.61,
+            "text": "MCP server will answer that we have two tools available in Tavely. First is the free search and second is the premium search. And along with this, it will also tell that the syntax to use free search is this. The syntax to use premium is this. This MCP server will tell the cloud. Using this, Tavely's API will not be written by itself. Cloud simply"
+        },
+        {
+            "start": 482.61,
+            "end": 506.59,
+            "text": "What will it pass? It will pass an argument that we want to use your free search. You asked for two arguments, here are the two arguments. Give us the result. MCP server will give it the result. Simple. Tomorrow, if Tavely changes something, suppose if you have added a new tool, changed the syntax of someone, simply MCP server will update Tavely itself."
+        },
+        {
+            "start": 506.59,
+            "end": 532.8,
+            "text": "Claude will not be affected by this. When Claude will ask him which tool he has, then Claude will get a new tool. Do you understand? This is the benefit of MCP. If there was no MCP, then Claude and Tavoli would have to work together. That means Claude should know that Tavoli's API is used in this way. When Tavoli changes the API, he calls Claude first and says that we are changing the API. You change your code. This problem would have started."
+        },
+        {
+            "start": 532.8,
+            "end": 554.03,
+            "text": "you can understand this in a way that MCP means the method of doing any work for example how many hotels are there in the world there are infinite number of hotels in the world every hotel is open in every place every hotel has a different menu it is not that the menu of KFC and Domino's is same it is not like that every hotel has a different menu"
+        },
+        {
+            "start": 554.03,
+            "end": 581.76,
+            "text": "Okay, all the dishes are different, right? So what does this mean? It should mean that if we are ordering in KFC, then if we know the system of KFC, then we will not be able to order in Domino's. No, this does not happen because the way to order is the same in every restaurant. The way to order is the same. Go to any restaurant, go to any hotel, what is the way to order? The first is"
+        },
+        {
+            "start": 581.76,
+            "end": 600.1,
+            "text": "Ask for the menu from him. Ask for the menu. This is what we do, right? If we go to any restaurant, we will ask for the menu from him. It's a good thing. Second, order the dish that you like. Simply tell him that we want this. Third, give him the money and go. Tell me about ordering. Is there any other way to go and eat anywhere?"
+        },
+        {
+            "start": 600.1,
+            "end": 629.44,
+            "text": "Is there any other way other than this? Is there any other way other than this? Is there any other way other than this? Is there any other way other than this? Is there any other way other than this? Is there any other way other than this? Is there any other way other than this?"
+        },
+        {
+            "start": 629.44,
+            "end": 653.86,
+            "text": "So you don't have to do any course to eat in Domino's. You can go and eat in the same way. Did you understand? This protocol, this protocol is the same MCP. This is what Anthropic made. Anthropic said, listen brother, whoever is making the tool, you all will follow these rules. What rules? You will put all your rules, all your tools in the MCP server. Any LLM, not just cloud, any LLM."
+        },
+        {
+            "start": 653.86,
+            "end": 683.34,
+            "text": "it will ask you one question which tools are available you have to reply that I have this and that tools available and the syntax of all is this after that whatever tool you want we will ask you to call this tool and call with these arguments you run that tool in your code and give us the final result just like it is happening in a hotel so whatever the tool is whether it is a Gmail tool now everyone has a different server"
+        },
+        {
+            "start": 683.34,
+            "end": 694.37,
+            "text": ". . . ."
+        },
+        {
+            "start": 694.37,
+            "end": 723.15,
+            "text": "The method will be the same. No one can say to Gmail tomorrow that we will not do this. No, no, no, no. If a hotel tells you that you have to come first and dance, then people will stop going there. So now it has become so popular that now every tool making company and every LLM making company now follows it together. Why does it follow? Because now agreement has been made. A protocol has been decided that now the work will be the same. You cannot change it."
+        },
+        {
+            "start": 723.15,
+            "end": 750.32,
+            "text": "This is called MCP and it makes it very easy. This does not mean that you have to use it. You can write it yourself. But as your scale increases, you will need MCP. So this was MCP. After this, there should be no confusion in your mind. We will see the code in the next video. But if someone asks you what MCP is, you understood what MCP is. You can go to the depth and explain that yes, MCP is this. So thank you very much. Let's meet tomorrow. Come to the next video."
+        }
+    ]
+}

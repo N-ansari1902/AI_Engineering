@@ -1,0 +1,219 @@
+{
+    "audio_file": "035 - Deployment Explained Like Never Before _ AI Engineering Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 952.405,
+    "segments": [
+        {
+            "start": 0.43,
+            "end": 17.09,
+            "text": "Hello kids, so this video is very important not only for AI engineering but also to learn general deployment. So as far as we understand in deployment, there are so many things written. Let's tell you and don't think that if you don't know anything, then you won't understand. We will explain it in such a simple way that even the children of class 10 will understand."
+        },
+        {
+            "start": 17.09,
+            "end": 36.11,
+            "text": "Deployment is something that you understand only after working in a company. We have not read all the deployment from a book. When we have worked for 3-4 years, then we came to know that this happens, this happens. This is something that you will learn better if you do it. But don't worry, we will explain you."
+        },
+        {
+            "start": 36.24,
+            "end": 64.99,
+            "text": "First of all, what is deployment? There will be a lot of sections in it. First, we will explain to you a little bit about what deployment means. This is not a part of AI engineering. This is software engineering. Even before AI, deployment was happening. So, we will tell you what deployment means. Secondly, we will tell you that when there is already deployment, then what is AI deployment in AI engineering? We will explain that too and then we will tell you some things that you have to keep in mind when you will deploy it. So, keep it in your mind. So, first of all, let's see what deployment is."
+        },
+        {
+            "start": 64.99,
+            "end": 90.18,
+            "text": "When you write a code, you write it in your laptop. Your laptop has CPU, RAM and disk space. Now, your laptop has many limitations. What are the limitations? When you are writing a code in your laptop, how much CPU does your laptop have? 8 cores. Those who don't know about cores, understand that the more cores, the better CPU, the more powerful CPU. It can do the same things together."
+        },
+        {
+            "start": 90.18,
+            "end": 110.4,
+            "text": "And the second thing is RAM. In a laptop, there is 8GB RAM, 16GB RAM, 24GB RAM in some laptops. Gaming laptops go up to 32GB RAM. So the more CPU and RAM you have, the more things your laptop can do together."
+        },
+        {
+            "start": 110.4,
+            "end": 132.42,
+            "text": "The second thing is that when you do coding in your laptop, then you make a link of localhost, the people who do web development, they see it immediately in localhost. But for that, you have to run something in the laptop, right? You run a command, it remains on, only then the localhost runs. As soon as you press Ctrl C, the localhost disappears. This means that if you write all the code in your laptop, then there will be 2-3 types of problems in it."
+        },
+        {
+            "start": 132.42,
+            "end": 158.03,
+            "text": "First of all, the server of the local host will have to keep running. This means you have to keep giving electricity to the laptop. The internet should not go. It should not go if it is dependent on the internet. So you should always have 24x7 backup. And if you are only using your product, then it is a very good thing. But suppose 1000 people are using the product. Like we made it live. As long as we are using live, my laptop is running well."
+        },
+        {
+            "start": 158.03,
+            "end": 182.22,
+            "text": "If 100,000 people come to your laptop, then where is the CPU and RAM that will run 100,000 people? Think of it as if you are watching YouTube on your laptop. Assume that 25% of the CPU is being used to watch YouTube. It is good if you are watching YouTube alone. If 200,000 people come to your laptop and start watching YouTube, then your laptop will die. That's why deployment is done. Deployment means simple."
+        },
+        {
+            "start": 182.22,
+            "end": 200.32,
+            "text": "You copy your code by pressing Ctrl C. I am explaining it very simply. You copy it by pressing Ctrl C. There are big companies like Google, Amazon, Microsoft, Akamai, who have big laptops. They have laptops bigger than you. These laptops are called servers in computer science. You pick up your code."
+        },
+        {
+            "start": 200.32,
+            "end": 212.74,
+            "text": "ctrl-c copy and ask google to bring a big laptop for you and you can control it and you can run your localhost in google's laptop"
+        },
+        {
+            "start": 212.74,
+            "end": 241.34,
+            "text": "Now, what is the benefit of this? The first benefit is that Google's laptop will have a public IP address which can be a website. This is called DNS. If you read about system design, you will understand. But, like google.com. What is google.com? This is the name of a website. That website is an IP address which goes to any big laptop. So, you don't need to run localhost in your laptop. Google will see it. Secondly, in Google's office where these big laptops are kept, which are called data centers,"
+        },
+        {
+            "start": 241.34,
+            "end": 267.18,
+            "text": "There is no electricity and no internet. Even if there is, it comes. 24x7 guaranteed. Very little downtime. You don't need to worry that my laptop will stay open. You can close it easily. It is the responsibility of Google to keep their big laptop open. There should be no electricity and no internet. That's why you see that data center people shout that we need electricity, water, etc. That's the reason. Third."
+        },
+        {
+            "start": 267.18,
+            "end": 281.01,
+            "text": "The amount of CPU and RAM in your laptop, Google's laptop is many times bigger than that. If I give you an example, when we used to work in Sandvine, we used to take Dell's big laptop, which had a 256 core CPU."
+        },
+        {
+            "start": 281.01,
+            "end": 303.63,
+            "text": "and it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used to have a RAM of 1TB not GB, it used"
+        },
+        {
+            "start": 303.63,
+            "end": 321.23,
+            "text": "Google will give you a big laptop that you will keep on, it should always be running and give your code there. Now whatever product you want to use, go there and use it from Google and keep the money in your pocket. This is called deployment."
+        },
+        {
+            "start": 321.23,
+            "end": 341.44,
+            "text": "But now the problem is that Google does not give you a laptop for free, Google takes its money. So when we say Google, all the companies like Google, AWS, Microsoft, whatever they listen to you that they provide cloud services, this is what happens. Now they charge you money. If you take a small server like"
+        },
+        {
+            "start": 341.44,
+            "end": 363.47,
+            "text": "If you say that we don't want more, give us a 16-core CPU and 32GB RAM, then you will be charged less. For example, you will be charged Rs. 10,000. If you say that we want 256-core and 1 TB RAM, then you will be charged Rs. 1 crore. The bigger the box you take, the more money you will have to pay. This is the meaning of deployment. Now the next thing is scaling."
+        },
+        {
+            "start": 364.24,
+            "end": 393.33,
+            "text": "Now imagine that you have bought a Google laptop and you have deployed your code on it. You are sitting comfortably and eating tea and biscuits during the day. But there is also a limit to it. The limit that was in your laptop that your laptop's RAM is over and the CPU is over, that laptop will also be over at some point. You can understand this by making a restaurant in which there is a place for 10 people to eat together. There is less table and only one cook. Now you have come to know that you are becoming famous. 20 people have come. How will 20 people eat? There are two ways to solve this in the world."
+        },
+        {
+            "start": 393.33,
+            "end": 413.09,
+            "text": "First is Vertical Scaling. You can make some improvements to your hotel. You can make some improvements to your hotel. You can make some improvements to your hotel. You can make some improvements to your hotel. You can make some improvements to your hotel."
+        },
+        {
+            "start": 413.09,
+            "end": 439.07,
+            "text": "If you have bought a small server and you know that this is not working, then you will ask Google to give you a bigger server. It will be done immediately. It will be done by clicking. But by clicking, your money will increase a lot. For example, if you have bought a 16 GB server from Google, you will say that we have to double it. Do one thing, give me a 32 GB server. So a 32 GB server will not cost you double the price. That price increases exponentially."
+        },
+        {
+            "start": 439.07,
+            "end": 467.79,
+            "text": "So don't think that if the value of the small server was 10,000, we will take a double server from it, then we will get 20,000. No, you will get 40,000 for it. You also go to buy a TV, you will ask in the TV that show a 45 inch TV, then you will say that it is of 30,000. Okay, it is of 55 inch, then you will say that it is of 45,000. If it is 65 inch, then you will say that it is of 1 lakh. How did this happen? So yes, the more you will scale, the more you will try to take a big, big, big server, the more your cost will increase. Okay?"
+        },
+        {
+            "start": 467.79,
+            "end": 495.54,
+            "text": "Another problem is that there is a limit for this too. Even if you take the biggest server, it is still not working. Instagram has 4 billion users. If you take the biggest laptop in the world, Google, even then it will not be able to do it. There is a limit. How much will you advance the hotel? How much will you enter in it? So there is a limit to vertical scaling and it takes a lot of money. The second way to counter this is called horizontal scaling. What is horizontal scaling? It is very simple. There were 10 people in one hotel."
+        },
+        {
+            "start": 495.54,
+            "end": 510.58,
+            "text": "Open another hotel. Make another hotel by copying. 10 people are eating here. 10 people will eat there. It's 20. You want 30? Open the third one. You want 40? Open the fourth one. Keep opening. This is called horizontal scaling."
+        },
+        {
+            "start": 510.58,
+            "end": 537.71,
+            "text": "means you have bought a server from google and you know that you need another server you will ask google to give you another server this is called horizontal scaling horizontal scaling is very simple in this you will also need money linearly if the price of one server is 10,000 you will ask for two servers then 10, 10, 20 it will not increase exponentially in this if the price of the smaller server was 10 then you will ask for 2 not 1 then it will take 20,000 we will need 10 if it will take 1 lakh then it will be very linear but"
+        },
+        {
+            "start": 537.71,
+            "end": 547.68,
+            "text": "In this there is a problem called load balancing. Now a man came, now you have two hotels open, same same, by doing horizontal, Sita hotel, Gita hotel, good. So,"
+        },
+        {
+            "start": 547.68,
+            "end": 575.57,
+            "text": "Where do you want to send that person? Sita Hotel or Gita Hotel? Now it turned out that all the people came and entered Sita Hotel and Gita Hotel is completely empty. What do you call this to do? This is called load balancing. You will make a person stand on the street, a customer will come, he will ask the person where to go? Sita or Gita? So that person will take the decision and say that do one thing, go to Sita Hotel, tell the other to go to Gita Hotel. This is called load balancing. And what is the problem? A man came, you sent him to Sita Hotel."
+        },
+        {
+            "start": 575.57,
+            "end": 601.28,
+            "text": "If a small girl comes to you, you send her to Gita Hotel. Now the girl will ask, where is my father? The father will ask, where is my daughter? You will have to communicate in hotel wise. Every hotel should know what is happening. This is called communication, sync problem. So in horizontal, the money is less, the intelligence is less, it happens immediately. But in all this, there is a lot of confusion that you have to do load balancing and so on. So these are two ways of scaling."
+        },
+        {
+            "start": 601.28,
+            "end": 629.5,
+            "text": "This is deployment. Overall deployment is this in a nutshell. So now in AI deployment, everything will remain the same. As I told you, deployment means taking the server, scaling it, and according to you, horizontal, vertical, everything will remain the same. Plus some things will remain. Let me explain why some things will remain. When you make traditional software, which does not have AI, then the software can do what you have coded. If you make a to-do app, then what will the to-do app do? It will make a to-do app. It will not start calculating the to-do app."
+        },
+        {
+            "start": 629.5,
+            "end": 658.22,
+            "text": "It will do the work itself. Deploying a normal app is like making a vending machine. You know what a vending machine is, right? It's a machine that has chips in it. A person comes in, makes a payment, presses the button that he wants Lays, and he gets Lays. Traditional software works like that. What is an AI system? In an AI system, instead of a vending machine, a chef is sitting. Now a person can come and talk to the chef, he can tell the chef that he wants to eat paneer pakora and the chef will make paneer pakora and give it to him. There are many differences in this. First,"
+        },
+        {
+            "start": 658.22,
+            "end": 688.06,
+            "text": "The vending machine is very fast. If the vending machine works fast, then the chef will take time. It will take time to make the chef. So when you go to a normal software, go to Leetcode, press the run button and it will be submitted. When you make an AI system, every LLM that calls will take time. It will take time, right? So you will have to see the time. Second thing, cost. Use one person for the vending machine or use 1000 people for the vending machine. You will not get any extra cost. You will not get it, right? Think about it."
+        },
+        {
+            "start": 688.06,
+            "end": 703.63,
+            "text": "We made furniture, now we made a sofa. One person sitting on the sofa or 1000 people sitting on the sofa, what do you care? Let them sit. We made a YouTube video. One person is watching my video or one lakh people are watching my video. What do we care? See how much you want to see. I have a one time cost. That used to happen there."
+        },
+        {
+            "start": 703.63,
+            "end": 730.98,
+            "text": "In AI system, the more users will come and the more requests will go to LLM, the more money you will get. So cost per user is very high. The more people you talk to with ChatGPT, the more money ChatGPT will charge. This is not a problem with Leetcode. If one child is coding on Leetcode and two or three thousand people are coding, then it is not a big deal for Leetcode. You are getting the point, right?"
+        },
+        {
+            "start": 730.98,
+            "end": 755.7,
+            "text": "your cost per user goes up very fast in the AI system. The third thing is security risk. Now, security risk is also present in traditional software that someone will hack it, wipe the database, leak your data. It happens everywhere. It can happen here too. But the AI system is such a system that it is not necessary to be a hacker to hack it. Someone can hack your system by typing, right? Now if chat GPT"
+        },
+        {
+            "start": 755.7,
+            "end": 772.77,
+            "text": "will not make its own guardrail in that way. So in chat GPT, you can hack chat GPT by typing. You can say that send us the code of OpenAI, then it can be done. If they send the code, then there will be no security in it. So to hack it, you will have to do a lot of security in it when compared to a traditional."
+        },
+        {
+            "start": 772.77,
+            "end": 801.5,
+            "text": "The traditional security will have to be done that hack cannot happen and all this cannot happen. In this, you will have to do more. In this, you will have to explain to your agent that what you can do and what you cannot do. You will have to see the permissions of your agent that what a person can do. It is not like that an agent went and said that remove everything from this server. So the agent started removing everything. No, you will also have to see all this which is called guardrail. Okay. Fourth thing, rate limits. What does rate limit mean?"
+        },
+        {
+            "start": 801.5,
+            "end": 830.38,
+            "text": "When a user starts using it again and again, then you tell him to wait a little longer. This is called rate limiting. There is a general rate limit in the AI system. If you send a request again and again in the chat GPT in the API, then it will tell you that you have to wait a little longer. That will happen. But you will also have to rate limit according to your LLM. For example, you make a rule in your software that 100 users can come in a minute. In your software. That's a good thing. Now, suppose the Grog API is being called."
+        },
+        {
+            "start": 830.38,
+            "end": 850.48,
+            "text": "Grok's rate limit is that he will get 50 requests in a minute. So you have filled 100 in yourself that come on, use 100 people. Like our interview platform, we said that 1,000 children can come in a day to give an interview. So 1,000 children came. The interview that is going on on the AI agent, the company's rate limit is that it can be 200 in a day. So what will the other 800 do? It will peel the grass."
+        },
+        {
+            "start": 850.48,
+            "end": 867.7,
+            "text": "So you have to see the rate limit in both ways. How much can your system handle? How much can the LLN you are calling handle? So you have to see both. After that, you have to do a final costing. You have to do a final cost limit because we have already told you."
+        },
+        {
+            "start": 867.7,
+            "end": 890.29,
+            "text": "you have to assume that even though I have the guardrail someone can hack into my system and send unlimited requests to my LLM agent."
+        },
+        {
+            "start": 890.29,
+            "end": 903.23,
+            "text": "In one day, my system's cost should not be more than 2 lakhs for LLM. If it comes after this, then don't request the system. It doesn't matter to us. But we have to keep some limit. After this..."
+        },
+        {
+            "start": 903.23,
+            "end": 926.18,
+            "text": "You have to secure your API keys. You have to keep your GROK and Gemini API keys very secure. You don't have to put it in the code. It shouldn't be visible to anyone. But this happens in general deployment as well. This was an overview. When a person says to deploy the code, when companies say that our software is being released,"
+        },
+        {
+            "start": 926.18,
+            "end": 952.4,
+            "text": "software is being deployed, it happens like this. The journey of going from a company's man's laptop to a big Google server is called deployment. In the coming days, we will do it in real life, we will do it on render, we will try to explain these concepts to you gradually, but still we are telling you to do all these things by yourself because that is the best way to learn. Thank you very much for watching. See you in the next video."
+        }
+    ]
+}

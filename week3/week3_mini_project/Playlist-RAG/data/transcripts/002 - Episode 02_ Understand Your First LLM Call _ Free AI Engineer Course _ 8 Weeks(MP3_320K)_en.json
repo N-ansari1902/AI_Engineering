@@ -1,0 +1,539 @@
+{
+    "audio_file": "002 - Episode 02_ Understand Your First LLM Call _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2622.541,
+    "segments": [
+        {
+            "start": 0.69,
+            "end": 27.47,
+            "text": "Welcome back guys. Today is day 2 of AI Engineer Track. My name is Pratyush Narayan. If you haven't seen day 1, then go and set up once and then come to day 2. In today's lecture, you will learn how your first LLM call is and its understanding response. There are many things to understand in it. One more thing we will tell you that how this whole series will run. The first part of the video will always be on my board where we will be explaining to you what is happening and how it is happening."
+        },
+        {
+            "start": 27.47,
+            "end": 49.92,
+            "text": "We will show you the second part by coding it and we will print its output. Your main focus should never be to skip the first part and go straight to the code part. Kids think that if we learn the code then we will learn everything. No. If we code in Python in the whole series then it will be a difficult 30-40 lines of code."
+        },
+        {
+            "start": 49.92,
+            "end": 78.61,
+            "text": "If you just remember the code of these 30-40 lines, listen to me. In any interview, you are not asked to write the code. You are asked to write the code. You are not asked. You are asked the internal questions. What is happening? What are you doing in that code? It is very important for you to understand that. That is my aim to make you understand. My aim is not to make you remember the code. I would have given you a PDF of the code. You will get it on ChatGPT. So listen to me very carefully."
+        },
+        {
+            "start": 78.61,
+            "end": 104.56,
+            "text": "We will learn from very real world examples. In today's lecture, you will get an idea of how it is going to happen. In today's lecture, we will explain 4-5 things very well. First of all, we will explain you VENV, Virtual Environment. Why will we explain this? This is not related to AI. This is a general software practice which is used in real companies. Now, no college teacher will tell you this. But it is important to learn this. What to learn? It is a matter of 1-2 lines. It is important to talk about it."
+        },
+        {
+            "start": 104.56,
+            "end": 124.45,
+            "text": "After that, we will teach you that when you call LLM, that is, when you go to ChatGPT's website, where you write in Ask Anything, that is called LLM call via API or via code. Same thing happens. But what are its internals? What do you give input in it?"
+        },
+        {
+            "start": 124.45,
+            "end": 137.33,
+            "text": "How do you give that input? Why do you give that input? And how do you get the output? We will explain these four things in detail in 10-20 minutes. Is it okay? Let's go."
+        },
+        {
+            "start": 137.33,
+            "end": 160.61,
+            "text": "And then we will also see its code end-to-end that how it works. So we will also recommend you that whenever you see this, then keep a rough copy or any copy. Whatever we are telling you, it should be written somewhere. You don't have to watch the video again and again that you know if someone asked in the interview that tell me what happens internally in LLM call, then you are watching the video again that what happened, you forgot. That's why we are telling you. So let's go."
+        },
+        {
+            "start": 160.61,
+            "end": 182.53,
+            "text": "First of all, let's come to VENV. Now, VENV is not an AI-related thing. What is the work of VENV? What is its full form? It is called virtual environment. Now, why is it called virtual environment? That's why it is called. You will see that whenever we will get you coded, when we will get you coded after 20 minutes, then we will do one thing, we call it VENV or scripts or"
+        },
+        {
+            "start": 182.53,
+            "end": 209.86,
+            "text": "We will activate it. We will write this line. So many people write this line like this. They say this line is written. No, it is not written. See what happens. For example, you have a laptop. You play games, right? Everyone must be playing games. Assume that you have two games in your laptop. You have GTA 5 in your laptop. And GTA 6 is about to come. Okay, it is about to come. It means it will come in November. You have two games in your laptop. Assume for some time. That the GTA 5. That your laptop has any particular."
+        },
+        {
+            "start": 209.86,
+            "end": 239.63,
+            "text": "There is a driver in the laptop, sound driver. Driver means a tool. Let's assume that GTA 5 uses the driver version 2.0 in your laptop. It can be any driver. It can be a headphone driver or a game driver. It can be any driver or a tool. So it uses the driver version 2.0. And since GTA 6 is a new game, what did the developer say in this? That you will have to use driver 4.0 in your laptop. Only then your GTA 6 will run."
+        },
+        {
+            "start": 239.63,
+            "end": 250.11,
+            "text": "So it's a good thing. GTA 5 was released 10 years ago. Now the driver version is also new. So GTA 6 said, do one thing, use the driver 4.0 so that you can play GTA 6."
+        },
+        {
+            "start": 250.11,
+            "end": 276.94,
+            "text": "So what happened is that your laptop had driver 2.0 installed. You didn't feel the need to upgrade because GTA was running. As soon as GTA 6 was released, you installed it on your laptop. You installed it. You clicked on play. Now when you clicked on play, it didn't run. Why didn't it run? Because your laptop has driver 2.0. What does it need? 4.0. So GTA 6 got stuck. Now what did GTA 6 tell you? Upgrade your driver to play this game."
+        },
+        {
+            "start": 276.94,
+            "end": 297.94,
+            "text": "So what were you playing? Were you excited to play GTA 6? You updated your driver. What did you do to your driver in your laptop? You updated it. Now what is the driver in your laptop? It is 4.0. Is it right? Now your GTA 6 is running. You played for 2 months. Is it right? Is everything fine till now? But after 2 months, after 2 months,"
+        },
+        {
+            "start": 297.94,
+            "end": 308.13,
+            "text": "If you are bored of GTA 6 and want to play GTA 5, then you can press play."
+        },
+        {
+            "start": 308.13,
+            "end": 331.89,
+            "text": "Now what will happen is that your GTA 5 will not work. Why will it not work? Because the time when GTA 5 was made, it needed a driver 2.0. For GTA 6, you updated the driver of your entire laptop and made it 4.0. Now your GTA 5 is stuck. So what was happening earlier? GTA 5 and GTA 6 needed a different version of the driver."
+        },
+        {
+            "start": 331.89,
+            "end": 349.28,
+            "text": "You have updated the driver of the whole laptop because of GTA 6 and GTA 6 somehow worked. Now when you came back, you came to know that GTA 5 is not working. To solve this thing, virtual environment. Now see this is not exactly technical, we are explaining to you that it should enter your mind."
+        },
+        {
+            "start": 349.28,
+            "end": 369.42,
+            "text": "To solve this, a virtual environment is created. What does this mean in real code? We will make two projects in Python. Suppose you make a project in week 1. We will do some work in week 1. Let's assume that in week 1, what happens in Python? Import is done."
+        },
+        {
+            "start": 369.62,
+            "end": 392.85,
+            "text": "Let's import some modules in Python. Suppose in week 1, you need some modules to import. When we go to week 2, now suppose it has to import some more modules here or the module that was imported here, it needs a newer version. It may happen that a newer version will come in a week. For example, if you are using Grog's API,"
+        },
+        {
+            "start": 392.85,
+            "end": 419.66,
+            "text": "In week 1, we might be using GROK's 2.0 API version. In week 2, GROK will update it. So, we will want to do 4.0 here. The same problem will happen. If you keep upgrading the version in your laptop, that GROK is 2.0. If you go to week 2, make it 4.0. Then when you come to week 1, if you run the week 1 program, then the week 1 program will get stuck. To solve this thing, VENV does nothing. What does VENV do?"
+        },
+        {
+            "start": 419.66,
+            "end": 440.7,
+            "text": "Suppose you have one Python in your computer. When you go to day1 or week1 and activate venv then it creates a separate room for it and puts this Python here. Now whatever work you do will happen in this separate room."
+        },
+        {
+            "start": 440.7,
+            "end": 463.31,
+            "text": "You can import any version, driver, tool, upgrade, anything. It will be in this room. It will not go to your laptop. When you go to week 2, go to week 2 and make a virtual environment again. This will also make its own room. And it will also have its own Python."
+        },
+        {
+            "start": 463.31,
+            "end": 479.71,
+            "text": "Whatever activity you want to do in week 2, its effect will be only on this room and not on this room. So what does this mean? GTA 4, GTA 5 has its own driver and GTA 6 has its own driver."
+        },
+        {
+            "start": 479.71,
+            "end": 509.33,
+            "text": "The upgrade and downgrade that you have to do, GTS 6 and GTS 5 have to be different from each other. That's why VENV is used. Even if you don't use it, there is no problem. But there can be a problem and it is a very good practice. In any company, VENV is used for the same reason. So I have to tell you this so that there is no doubt in your mind that what is this Activate, Activate, what did you write? There was no need for this. This is the need. Now let's go to the real LLM. We will explain to you what is an LLM call. Let's go ahead."
+        },
+        {
+            "start": 509.71,
+            "end": 539.31,
+            "text": "Now let's talk about what is end-to-end in an LLM call. When you call an LLM API, what does it mean? To call an LLM, you need some things first. The first thing you need is your API key. Do you remember the API key that was made on the website of Grok and kept somewhere in ENV? Yes, you need the same API key. API key is a kind of password. If you don't make an API key on its website, then you can't use it."
+        },
+        {
+            "start": 539.31,
+            "end": 567.42,
+            "text": "API key is free and also paid. API key is just like a password. For example, if you want to ask a question on cloud, you have to create an account on cloud. You have to take a pro subscription. You have to create an account. Similarly, if you want to call an API, you have to create an API key. It is simple. API key is created. After API key, you create a client. Who is this client? You. You are the client."
+        },
+        {
+            "start": 567.42,
+            "end": 595.65,
+            "text": "In this, we are using GROK because GROK is free and the rest is paid. And Ulama will not work in your laptop, so we are using GROK. What is GROK? GROK is your server and you are a client. By using API key, you register yourself as a client. Is it correct? Do you have an API key? What does your code say to GROK? This is my API key. I am your client. Now we will ask you a question."
+        },
+        {
+            "start": 595.65,
+            "end": 624.82,
+            "text": "After doing this, effectively you have opened a chat GPT website where it is written that ask anything. You are ready to ask questions. So what does this whole process mean? You have opened a chat GPT website and logged in to it. And here your ask me anything has come. It is saying that type and we are ready to answer your question. There is not much problem in this. Next thing, you will have to choose a model. What will you have to choose next?"
+        },
+        {
+            "start": 624.82,
+            "end": 640.7,
+            "text": "You will have to choose a model. There are many models like ChatGPT, 4.0, GPT-5.5, GPT-6, and every week in cloud, Opus, Pupus, Sub. In the same way, GROP will also have its own model. You will have to choose a model and you will have to"
+        },
+        {
+            "start": 640.7,
+            "end": 660.67,
+            "text": "You need an exact name. What do you need? You need an exact name or an exact name. For example, if you are using the API of Cloud, then you might need an exact Opus 4.8. If there is an error in this, if you write the spelling of Opus on top, it won't work, okay? So what does model mean? Effectively."
+        },
+        {
+            "start": 660.67,
+            "end": 680.82,
+            "text": "You are selecting a model from the drop-down of ChatGPT on the website. Which model? Do you want to do 4.0 or 5.0 or 5.5? So you need a model. Is it correct? Okay. Next thing, you need a message. Message means whatever you want to ask. Meaning, what is..."
+        },
+        {
+            "start": 680.82,
+            "end": 710.03,
+            "text": "AI. What is AI? Anything. Message means general. The message that you type on ChatGPT, we call it messages in code. Messages or whatever you want to call it, you can call it. It's a good thing. I can understand till here. No problem. Again, you need API key. You need model name. After API key, you have to register in client. By writing one line. By writing one line of code. After that, you need model name. Which model you want to use. After that, messages. Means, what you want to ask in messages. Now, now, now, very important thing is,"
+        },
+        {
+            "start": 710.03,
+            "end": 739.12,
+            "text": "Messages. Now you will think that we will just write our question in messages. No. Messages have two things. The first is role and then comes your content. What? Role and content. Now what is this whole role? You cannot ask a message without role. What does role mean? There are three types of roles in API call. First, user. Second, assistant."
+        },
+        {
+            "start": 740.11,
+            "end": 768.3,
+            "text": "And the third one is the system. You have to give a certain role in your messages. Why do you have to give it? Why can't you talk without it? That's why you can't talk. Because the human conversation is context related. Imagine one thing. We will explain it with a very good example. What is a role? You open a chat GPT. You open a chat GPT website. Open a new chat for the first time. Open a new chat. That's a good thing. Nothing has been done yet."
+        },
+        {
+            "start": 768.3,
+            "end": 797.47,
+            "text": "You ask the first question. Who is Virat Kohli? Now you ask who is Virat Kohli? Okay. This is the first message. Who has sent this message? This is from you to ChatGPT. Meaning you are starting a conversation with ChatGPT. This is of a user role. You are the user of ChatGPT. ChatGPT is your assistant. You are its user. This is the message of the user. Who is Virat Kohli? Imagine. It gives you the answer."
+        },
+        {
+            "start": 797.47,
+            "end": 824.53,
+            "text": "Virat Kohli is an Indian cricketer. Is it correct? Where did this response come from? Did this response come from you? No, this response came from ChatGPT. This is also a message of this message. What is conversation? Conversation is a message. You messaged ChatGPT, ChatGPT messaged you. You messaged ChatGPT, who is Virat Kohli?"
+        },
+        {
+            "start": 824.53,
+            "end": 845.15,
+            "text": "What is the role of that message? Who has sent that message? By you? By the user? What did you get the answer? Virat Kohli is an Indian cricketer. Who has sent that message? By ChatGPT. This is an assistant role. ChatGPT is your assistant. His role is assistant. Is it correct? But why is it needed?"
+        },
+        {
+            "start": 845.15,
+            "end": 874.86,
+            "text": "It is necessary. Now you read the answer. Virat Kohli is an Indian cricketer. You ask him again. You ask him again what question he asks. What is his age? See this question. What is his age? Now you imagine a scenario. If you were walking on the road. If someone met you for the first time. He would ask you exactly this question. What question would he ask? What is his age? What would be your answer?"
+        },
+        {
+            "start": 874.86,
+            "end": 900.06,
+            "text": "Whose age? Whose age? This is a bad question. This is a vague question. What does this question mean? What is his age? Whose age? Who are you talking about? So if ChatGPT will not remember the above things, then do you think you will get Virat Kohli's age from this? No. If ChatGPT had forgotten all the above messages, if every message was independent, that we are asking the message, give the answer."
+        },
+        {
+            "start": 900.06,
+            "end": 921.7,
+            "text": "What kind of answer do you get for this message? You get a useless answer for this message when you say whose age is it? They tell you Akshay Kumar's age. That's why chat GPT remembers all the messages. This is called context. Conversation, when a person talks, when a person talks, context is involved in it. For example, right now you"
+        },
+        {
+            "start": 921.7,
+            "end": 942.43,
+            "text": "The next line is dependent on what we have said in the last 14 minutes. If you jump directly at this point, will you understand the next line? No, you won't. That's why this is called conversation context. All this will come later. I am just telling you so that you have an intro."
+        },
+        {
+            "start": 942.43,
+            "end": 969.52,
+            "text": "Does it happen or not? That's why it's important for ChatGPT to remember everything. And remember everyone's role. The first question was, who is Virat Kohli? What was his role? It came through the user. What was my answer? Virat Kohli is an Indian cricketer. This assistant went through me. Now, one more question has come. What is his age? It again came through the user."
+        },
+        {
+            "start": 969.52,
+            "end": 991.9,
+            "text": "That's why, now ChatGPT can analyze old roles and messages and tell you that Virat Kohli's age is 40 or 38 or whatever. That's why in any API call, role and message are both important. Role and content are both important. If you are making a ChatGPT type of software, then you will have to remember your message as well."
+        },
+        {
+            "start": 991.9,
+            "end": 1021.68,
+            "text": "You will have to put a message in the response that it was sent by the assistant and you will have to send it again. Do you understand this or not? Why is the role important? If the role is not important, then chat GPT does not understand which message we should send and which message you should send. You must have seen chat GPT many times. Suppose someone asks you to give us a code. Give us a DP code. Chat GPT gave you a DP code. Now what do you call it? Code you gave. Code?"
+        },
+        {
+            "start": 1021.68,
+            "end": 1044.32,
+            "text": "You gave is wrong. Code you gave is wrong. Chat GPT immediately gets to know which code is being talked about. He immediately gets to know that this is being talked about. How? How? Because you are telling him that the code you gave is wrong. It means, it is possible that you have also given a code. It is possible that he has also given a code. But the code that came from the assistant role is wrong. So he will check his code. He will not check your code."
+        },
+        {
+            "start": 1044.32,
+            "end": 1072.29,
+            "text": "If there is no role, then you also send a code. He sent another code. Now you are saying that the code is wrong. Your code is wrong. How will ChatGPT know which code is whose? You will have to remember in some way. That's why in any message, you need both role and content. Now this, we have only talked about two roles. About whom? User and Assistant. What is the system? What is the system? If you are given an interview with the help of ChatGPT."
+        },
+        {
+            "start": 1072.29,
+            "end": 1099.97,
+            "text": "I am giving an interview give every answer in one line give every answer in one line"
+        },
+        {
+            "start": 1099.97,
+            "end": 1121.87,
+            "text": "To mitigate that, what do we say? Listen, we are giving an interview. Whatever you ask, give a crisp, point-to-point answer. Don't talk too much. What is this thing called? It is called a system role. If you call it a system role, then ChatGPT will behave like this for that chat. Many people say this, right? Many people say to ChatGPT that"
+        },
+        {
+            "start": 1121.87,
+            "end": 1146.27,
+            "text": "Act like a content creation specialist and tell me what is wrong. So all these prompts are a system level. That you are this, we are already setting you that you behave like this in the whole chat. These types of things are called system role. System role is not necessary but user and assistant role is going to be useful in the future. So keep these two things in mind. So what is this? Complete messages. What are the two things in messages?"
+        },
+        {
+            "start": 1146.27,
+            "end": 1158.54,
+            "text": "The first one is the role. We will send one message and you will be the user. And the second one is the content. Content means you can ask whatever you want to ask. Let's move ahead."
+        },
+        {
+            "start": 1159.41,
+            "end": 1184.38,
+            "text": "The next and final thing is response. When you do this with Ramayana, you ask him a message, you ask him everything, then you get a response. Now a lot of people think that response means only that answer, which you are called chat GPT, Virat Kohli, Indian cricketer, only that line will come. No. In response, a world-class thing comes. But the two things that are important to understand, that you are asked that when LLM response comes, what comes in it?"
+        },
+        {
+            "start": 1184.38,
+            "end": 1197.58,
+            "text": "There are two main things. First of all, there is a thing called choices. This is your main answer. What is this? This is your main answer. But why isn't it called answer? Why is it called choices?"
+        },
+        {
+            "start": 1197.62,
+            "end": 1223.3,
+            "text": "Because any LLM is configured to give you multiple answers. Sometimes when you use ChatGPT, suddenly two columns are formed. And what happens is that it shows you two answers of ChatGPT. And it tells you to choose which answer you like. Does it happen or not? Does it happen with everyone? Or if we are making a YouTube video, we tell it to suggest a title for YouTube. So especially Claude, what does Claude do in this?"
+        },
+        {
+            "start": 1223.3,
+            "end": 1247.22,
+            "text": "It suggests five types of title. It says, choose whatever you want. That's why no LLM will give you only one answer. By default, people don't use it by default. But if you want, you can also tell LLM that whatever question we are asking, give us five answers for that. So what are choices? Consider it an array of answers. What do you understand? Consider it an array of answers."
+        },
+        {
+            "start": 1247.22,
+            "end": 1266.93,
+            "text": "For now, by default, you will get only one answer. So, you will get your answer by accessing the zero of the choices. This was the answer, the main answer of the choices. Second, usage. What is usage? Now, we don't want to go too deep in this, but usage means,"
+        },
+        {
+            "start": 1266.93,
+            "end": 1295.65,
+            "text": "To handle this message, how much token did it take? You must have heard this a lot that token, token, token usage is done, money is deducted from the token. How much token did it take? Now what is token in deep? We will discuss this further in a lecture. But you understand that for now, we don't want to go that deep because we don't want to overload you that much that we will teach everything in one day. No, we will discuss about token in detail. Tokenizing is a very interesting thing."
+        },
+        {
+            "start": 1295.65,
+            "end": 1322.85,
+            "text": "What is a token? For now, you understand that every message that you send, tokens are spent on it. What is a token? Let's say we say, take one word or four characters or four letters and take one token. Generally, it depends on what is their algorithm and what is their internal."
+        },
+        {
+            "start": 1322.85,
+            "end": 1347.84,
+            "text": "Hold 4 tokens, i, love, you. What will it do? It will hold i and make 1 token. Hold love and make 2 tokens. Hold you and make 3 tokens. The bigger the paragraph you write, the more the token will be spent in general. So in token, you get its usage. What do we get? Usage. We think we will be able to talk about the token tomorrow or the day after tomorrow."
+        },
+        {
+            "start": 1347.84,
+            "end": 1374.91,
+            "text": "Now let me tell you how many tokens you have used. Now why is it important to understand the token? Because GROK is free. GROK is free and it has a good limit. Many of you say that if you use 1 million tokens, then we will charge you $2. Maybe this is the price of ChatGPT or OpenAI or API. If you use 1 million tokens, then we will"
+        },
+        {
+            "start": 1374.91,
+            "end": 1396.13,
+            "text": "$2 will be charged. So it is paid. Grog has a very good limit. Grog says you use it, it is not that big. So that's why we will charge you $2. So that's why it is important to understand the token. We will understand it later. So this was in detail what happens and what is the part. Whatever we will write the code of 30 lines, this whole discussion is only to understand the code of 30 lines."
+        },
+        {
+            "start": 1396.13,
+            "end": 1421.01,
+            "text": "Now we will show you the code, we will show you the code here also and we will also see it in the laptop and we will also show you the line by line by printing that what is everything and you can also go and run it. Come, we will quickly write the code for this. You don't have to do anything for its code, now we are just writing the code here that you have to set up VENV or whatever else you have to do, we will see that in the laptop. See for the code, first of all you have to write the Python code, there is a code of 30 lines."
+        },
+        {
+            "start": 1421.04,
+            "end": 1452.37,
+            "text": "First of all, import OS. What is import OS? It tells Python how to connect to your laptop. How to access the path of your laptop, whether it is a desktop or a download. So it installs from OS. And from pathlib. From pathlib. Import path. This is generally used to access paths. After that, from. One thing is dot env. Import."
+        },
+        {
+            "start": 1453.01,
+            "end": 1482.66,
+            "text": "load.env what is this? this is the environment variable file in which grok api key and quadrant was written it loads it in a way we told you that api key is a secret so you can't write api key directly in your program that grok api key and double inverted comma is written and all is printed there by this if someone sees your code then he will know your api key that's why we hide it in a .env environment variable file and load it this is just syntax"
+        },
+        {
+            "start": 1482.66,
+            "end": 1511.5,
+            "text": "Now you will think that what is he writing? We also don't know that much. You will learn the syntax by yourself while writing the syntax. Don't worry about it that we won't remember this. We will remember everything. Everything is remembered after 2 weeks. There is no such thing in the world that cannot be remembered. After that, because we are using grok, we will import from grok. We are using grok. If we are using openai, then we will import from openai. Right? After that, first of all,"
+        },
+        {
+            "start": 1512.24,
+            "end": 1544.53,
+            "text": "Load.env. Fuck. Load.env. Do this. What happened after doing this is that whatever things were written in your environment variable, what was written in it? Remember. Grok API key, quadrant API key, quadrant URL, everything. Everything came in your program. Now you can use it in everything. Now we will make our API key. How do we make API key? We will make a variable. API key is equal to os."
+        },
+        {
+            "start": 1544.69,
+            "end": 1573.97,
+            "text": "Get environment. And what was the name of that API key in your environment variable? I think it was this name. G-R-O-Q underscore API underscore key. This was the name. Now what happened to you? In your API key, that exact key came. The Y-X, C-X, whatever long string was there, that came in your API key. If you want to take anything in the future, if you want to take anything from the API key, you can do it in this way."
+        },
+        {
+            "start": 1573.97,
+            "end": 1603.5,
+            "text": "We will take it. What happens to me? Does it get spoiled? If you want to do anything further, then you will load the API key in this way. For example, if you want a quadrant, then you come here and write it. Quadrant API key. Whatever name you have given in the environment variable, now whatever name you have given, you can give its name as grokpratyush. Write grokpratyush here. It means that whatever is there, it has come in your API key. It is a variable of API. After that, first of all, it will be checked that if"
+        },
+        {
+            "start": 1603.95,
+            "end": 1633.62,
+            "text": "If you don't know Python, we will recommend you to check out the DSA basics playlist. If not API key, you can return something here. We will do a raise value error."
+        },
+        {
+            "start": 1633.9,
+            "end": 1664.37,
+            "text": "API error. Your program will not work because you don't have API key. If someone delete API key from your environment then you will not be able to run it. If your API key is wrong and you have edited it from your environment then also your program will not work. You will not be able to do anything without API key. Now API key work is done. Next we will talk about how to register as a client. The syntax of how to register as a client is"
+        },
+        {
+            "start": 1664.56,
+            "end": 1695.65,
+            "text": "is equal to grok grok api key is equal to api key. This is the syntax of client register. For simplicity, make this my api key. You will think that both are api keys. What will you do? Make this my api key. And here also we make this my api key. So what does grok say?"
+        },
+        {
+            "start": 1695.65,
+            "end": 1721.94,
+            "text": "that we want to join as a client in grok and grok asks you that where is your API key so you say that my API key is in my API key variable after doing this you are registered as a client means you have opened a chat GPT page now you can start chatting now what you have to make now you have to make a message what you have to make? you have to make a message now we will show you how to make it"
+        },
+        {
+            "start": 1722.96,
+            "end": 1750.93,
+            "text": "Now do your main work. API work is done. What did we say next? You will have to choose a model. So what will you have to choose? You will have to say that take my model. Do you want the name of the exact model in the model? Exact model. So if we talk about a model in Grog. Double L A Lama. What is its name? 3.3 70 billion versatile. This is the exact name of a model."
+        },
+        {
+            "start": 1750.93,
+            "end": 1778.7,
+            "text": "Now, if you do any letter here and there, it becomes wrong. It won't work. Okay? From where will you get the model? You will get it from Grok's website. If you search Grok model, you will get a list of models. One interesting thing is that 70B means 70 billion. In some models, 7 billion, 8 billion, 12 billion. The more it increases, the more powerful it will be. 70 billion is more powerful than 7 billion."
+        },
+        {
+            "start": 1778.7,
+            "end": 1808.18,
+            "text": "Why? Again, because of tokens. We will understand further. Let's just tell you. Model is made. Role? What role? Now we will ask just one message. We will say that we are users. We are very simple people. This is my message. Okay. Prompt. Prompt. Prompt means what exactly do you want to ask? What exactly do you want to ask? So let's ask in prompt. Do you know Pratyush Narayan? Do you know?"
+        },
+        {
+            "start": 1808.18,
+            "end": 1838.51,
+            "text": "Now you have to make a message. To make a message, you have to make a dictionary in Python. How do you make a dictionary? Message is equal to, give a curly brace. Now message only needs two things. Message needs a role. What will you give in the role? Whatever role you make. This one. This role and this role came here. Next thing it needs is,"
+        },
+        {
+            "start": 1838.67,
+            "end": 1861.46,
+            "text": "Prompt. The next thing it needs is prompt. Which prompt is this? Whatever prompt we have made. This prompt. This prompt. Close its curly brace. It is finished. What is this message? This message. Is this a dictionary? Dictionary means key value pairs. When I taught DSM basics, I told you that dictionary means key value pairs. But,"
+        },
+        {
+            "start": 1861.46,
+            "end": 1881.25,
+            "text": "Grog does not need one message. He needs a list of messages. He needs an array of messages. Grog tells you to ask whatever you want to ask. Even though you want to ask only one message. Here you have to ask only one thing. Do you know Pratyush Narayan? You will say let's ask this only. Why make a list? List means?"
+        },
+        {
+            "start": 1881.25,
+            "end": 1907.23,
+            "text": "What do you mean by a lot of messages? Role and prompt, role and prompt, role and prompt. So the client tells you that if you want to ask even one message, then you have to make a list and send it. We don't answer one message. If you want to send even one, you have to make an array of it. So make an array of it. What will be the name of the array? Messages is equal to, open it and put this message here."
+        },
+        {
+            "start": 1907.23,
+            "end": 1930.98,
+            "text": "What is this? What are the messages? List of this kind of message. You might have a lot of messages. You are asking one user, who is Pratyush Narayan? One user is asking, who is Carry Binati? One user is asking something else. So you can put all three here. But you are asking one, right? Pick one and put here. That's it. Now you have to call API and take response. How to take response? What is the syntax of response? Response."
+        },
+        {
+            "start": 1930.98,
+            "end": 1951.5,
+            "text": "This is the response. In this response, you will not only get the answer. As I told you earlier, there are many things in response. But you need two things. You need its content and you need its usage. So now let's take the full response and see what comes in the full response. So response is equal to client. Which is this client?"
+        },
+        {
+            "start": 1951.5,
+            "end": 1977.98,
+            "text": "This is the client that you have made here. If spelling is wrong, then this is a variable. This is not a syntax, this is a variable. You could have named this client as Pratyuj. So, you will have to do Pratyuj. Okay. I have written client. client.chat.completions.completions.create After this, model."
+        },
+        {
+            "start": 1977.98,
+            "end": 2008.5,
+            "text": "is equal to the model you had made here. This model. Model is equal to your model. And messages. Messages is equal to the list you had made. This one. The list you had made. Put that here. Yes. Yes. Yes. And close this. See this. This is the syntax. Now how will we know this syntax? We will not know this syntax with magic. No problem. We already know it. Okay. So syntax is good."
+        },
+        {
+            "start": 2008.5,
+            "end": 2031.95,
+            "text": "The syntax of every language is the same, right? The syntax is not remembered by anyone from day one. It will be done slowly. We will write it 2-3 times and it will be done by itself. Okay? So again, once again, now we can print the response. You can skip the response from your side. We will show you that in the laptop. But once again, see what happens. Import these 4 things."
+        },
+        {
+            "start": 2031.95,
+            "end": 2054.0,
+            "text": "Load.env means the environment file is here. My API key is equal to whatever your API key was. If it is not API key, then it is an error. How to make a client? Grok API key is equal to my API key. Client is created. Model is created. Role is created. Prompt is created. Message is created. There will be two things in this."
+        },
+        {
+            "start": 2054.0,
+            "end": 2082.1,
+            "text": "One will be role and one will be prompt. Both of them. Messages means a list of messages. Put it like this. If you had two messages, then you would have put a message 1 and message 2 in it. Response is equal to client.chat.completions.create. You have to pass two things in it. Model is equal to the model you want to use. Message is equal to the list of messages you have made. After this, your response will be stored in this variable. Let's show you what will happen in the laptop."
+        },
+        {
+            "start": 2082.58,
+            "end": 2112.0,
+            "text": "So let's start in the laptop. Come to the laptop. Let's hope that you can see everything. As you can see, I have a week 1 folder which I had made for you. And I also have an env file. Forget syllabus.mp. First of all, what you have to do is uvinit. If you don't know how to open the terminal, then click on the terminal and open the new terminal and come here. Where will you reach from CD? You will reach to your week 1 folder. Now we will make a device folder in this. First of all, you don't have to make a device folder by yourself. You have to use uvinit."
+        },
+        {
+            "start": 2112.0,
+            "end": 2129.58,
+            "text": "What will it do? It will create a folder named day1. You can see it is created. There are many things in it. Forget them for now. Now we will do our venv work. Go straight to day1. After that what you have to do? uv venv"
+        },
+        {
+            "start": 2129.58,
+            "end": 2155.18,
+            "text": "After venv, you have to use dash dash python and 3.11 because we downloaded the same python the other day. As soon as you do it here, you will know that the virtual environment has been created. And you have to activate it with this command. See this exact command. Dot slash dot venv script activate. Just don't stop at activate. Activate dot ps1. What do you have to do with activate dot? ps1. Now,"
+        },
+        {
+            "start": 2155.18,
+            "end": 2177.2,
+            "text": "you will see that day 1 will come before this if you deactivate then you will come out so you are seeing that day 1 is written on the left side of the PS if you press this command then you will come there so you don't have to press VEN again and again remember to activate this command from activate inside deactivate from outside activate from inside deactivate from outside and once you check your version of python then you will know that python is ready"
+        },
+        {
+            "start": 2177.2,
+            "end": 2198.82,
+            "text": "That's it. Now you are in a virtual environment. Now create a new file which will be called hello-llm.file. How will you create it? Code hello-llm.file. As soon as you create it, you will see that a file of hello-llm.py has been created. Now write your code here slowly and start. Whatever code we had written, we write it here. First of all, import os is done."
+        },
+        {
+            "start": 2198.82,
+            "end": 2222.51,
+            "text": "from path, from pathlib, you have to do import path, write that, and many more things, so we are writing this, so you also write slowly with me, or without me, write and see, whatever you want to do, pause the video, whatever you want to do, so try to write all these codes, write now, what can we do now, we are making a video, we will have to cut time as much as possible, so whatever code we had written on the iPad, the same code is also written here,"
+        },
+        {
+            "start": 2222.8,
+            "end": 2250.96,
+            "text": "We forgot to tell you one more thing. You will have to install the GROK module here. How will you install it? What will you write on your terminal? uv add grok python dash dot env This is the module of GROK. Without this, you will not be able to import GROK from GROK. You will not be able to use GROK. Write one line and it will be downloaded. Now you can write it easily. From GROK to import GROK. So now whatever code was there in the tablet, we will write the same code here too. So keep writing slowly."
+        },
+        {
+            "start": 2250.96,
+            "end": 2269.63,
+            "text": "Once done, the first thing you have to do is to load your API key. How will you do it? You will do load.env and your ENV variable will be imported. Keep one more thing in mind. What you have to keep in mind is that your .env file should be copied to your day1 folder."
+        },
+        {
+            "start": 2269.63,
+            "end": 2289.25,
+            "text": "If you don't do it, you will have to resolve some path. We don't want to overload it now. We will learn it later. For now, copy the .env file and paste it in the day1 folder. You will not have to worry about the path. It will pick it up from there. If you don't do it, you will get an error here. Listen carefully. So do that."
+        },
+        {
+            "start": 2289.25,
+            "end": 2318.37,
+            "text": "It is not necessary to do that. It is not that you have to put ENV in every day's folder. But you have to do something for that. For that, you have to do something. So we are not going to tell you that now. We will tell you what to do for now. You have to pick up .env. You have to copy it. You have to paste it in day1. So that it will be in day1's program. Because where is hello llm? It is in day1. So day1 will find it immediately. After that, keep doing your work. Make a client of grok. Register as a client. And do that."
+        },
+        {
+            "start": 2318.37,
+            "end": 2341.94,
+            "text": "Write your next things, whatever is the model. Now there is going to be an error in this. We will also show you how to read an error, how to resolve an error. If there is any error in writing a code, then don't worry about it. If there is an error, then it is a thief. Error will come. It will come to us. It will come to you too. We also don't know that much Python. Error will definitely come. Sometimes you will do something wrong. Sometimes you will do something."
+        },
+        {
+            "start": 2341.97,
+            "end": 2369.2,
+            "text": "Things will be wrong, many things will be wrong with us. If there is an error, don't be afraid, you will see that the program will not work. Let it be typed now, you also type with me slowly. Now see what error comes. I also made a mistake that I did not remember the term of the term. So the model is done, the role is done. We are writing the prompt, what is the prompt? Do you know Pratyush? Let's see what Pratyush tells us. So let's see whether the channel is famous or not."
+        },
+        {
+            "start": 2369.2,
+            "end": 2396.72,
+            "text": "After that, make your message dictionary. How do you make a dictionary? A dictionary is basically a key-value pair. Just like a hash map. So, what used to happen in a hash map in C++? Key-value pair was used. So, you can also understand a dictionary as a key-value pair. So, you give a role and write a prompt. After that, because you don't need one message, you need more messages, means you need a list of messages, right? So, you make a list of messages. Messages is equal to, you make a bracket and put a message in the square bracket. Now, you are ready to do your response."
+        },
+        {
+            "start": 2396.72,
+            "end": 2425.66,
+            "text": "Now how do you do the response? client.chat.completions client.chat.completions.create Slowly you will remember. I am saying again and again that don't take tension in the code that you don't remember the code. No one will ask you the code. Listen to me. If we don't take the interview ourselves then what will we ask the code? Now see the error is going to come. Program is done. The program was the same in iPad. Print response is also done. Now see what will happen. Now how to execute it? Simple. Python hello lm.py. See what happened."
+        },
+        {
+            "start": 2425.66,
+            "end": 2454.13,
+            "text": "Now try to read this error and try to solve this error. See what happens. First of all, if you don't understand the error, then try to triangulate the error. In which line did the error come? Was everything fine before this line? See that. Now we will comment line number 24 and line number 25. So we will see that Python runs line by line. If it runs after commenting 24 and 25, it means that there is some error in my response."
+        },
+        {
+            "start": 2454.13,
+            "end": 2479.44,
+            "text": "Or else there will be some other problem. So what we will do is we will comment these two. Run it again by typing python hello lm.py and now it will work. Now it will work means there is some error here. Means there is some error in sending it. What is the error? You can do a lot of things for that. For that the simplest thing is to pick up the error message and give it to chat GPT. As a fresher we will not tell you to do that. We will not recommend it. You should have the ability to debug yourself."
+        },
+        {
+            "start": 2479.44,
+            "end": 2509.09,
+            "text": "Time is different, but when you are learning, you should learn from your mistakes. As soon as you uncomment line number 24, there is an error again. What is the problem now? We have written prompt. I also had this in my mind because we were explaining chart GPT. Message does not have role and prompt. It has role and content. What is it? Content. Not prompt. Content. Content of your message. This is not my name. This is not my decision. This is API's decision that we will not say prompt."
+        },
+        {
+            "start": 2509.09,
+            "end": 2538.58,
+            "text": "We will say content. So what you have to do is change the prompt to content. How did you get to know? Read it on Grog's website, ask ChatGBD, ask Claude, do anything. So you don't have to add prompt. What do you have to add? You have to add content. What do you have to add? Content. Remember, we don't change the line number 16 variable. Line number 16 is my variable. The message dictionary needs content. The key value. The key needs content."
+        },
+        {
+            "start": 2538.58,
+            "end": 2557.82,
+            "text": "You can write anything on the top. You can write anything on the top instead of prompt. Nothing. So, you need role and content in the message. Okay? Now, if we do this, we can do print response. Everything will be fine. See, what will come in print response? In print response, some very magical, useless thing. We had said that a very big message comes. You must be thinking that only the answer comes. No, only the answer does not come."
+        },
+        {
+            "start": 2557.82,
+            "end": 2577.97,
+            "text": "But there are two important things in this Ramayan. One is your choices and the other is your usage. So you will see in this paragraph that you will not be able to see both the things. Your main answer, the answer you want to print, how will you get that? Choices. What did we say? What is choices? Choices means a list of choices. You have a lot of choices."
+        },
+        {
+            "start": 2577.97,
+            "end": 2593.82,
+            "text": "So let's see how we get our answer. And in this, your co-pilot will also help you. You will install VS Code and your co-pilot will tell you. So my main answer is, see, response.choices is 0. The first answer. Because the first one is the same answer. .message.content."
+        },
+        {
+            "start": 2593.82,
+            "end": 2621.84,
+            "text": "This is your main answer. This is the answer given by Pratyush, educational YouTube. It is a little wrong. See, IIT JEE is saying NEET because it is not a good model. He doesn't know. So, Pratyush, the creator of the channel, makes this concept similar and has given things like this. So, this is it. So, how do we get the answer? Response.choice0.messages.content. So, let's get it out like this. Do run it and see you in the next lecture. Thank you."
+        }
+    ]
+}

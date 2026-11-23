@@ -1,0 +1,419 @@
+{
+    "audio_file": "020 - Our First AI Agent _ AI Engineer Course(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2063.077,
+    "segments": [
+        {
+            "start": 0.43,
+            "end": 28.94,
+            "text": "Hello children, today we will teach you how to make your first AI agent and this lecture is going to be an introduction when we will learn Lang graph. It is very important that you watch this introduction lecture because Lang graph is like a management system. If you make a system where AI agents are working a lot"
+        },
+        {
+            "start": 28.94,
+            "end": 54.62,
+            "text": "If there is more than one AI agent, then the line graph manages them. But before learning this, you will have to see how to make it by yourself. How to make it by yourself without using the line graph. We will teach you that in this lecture. And don't worry about the code. Today we will teach you how to write code from a live prompt. What does this mean? Today we will not write a line of code in front of you by ourselves. Whatever we have understood about cloud or chat GPT,"
+        },
+        {
+            "start": 54.62,
+            "end": 81.26,
+            "text": "We will explain it in English and see how Claude makes your AI agent. So we will show you that too. But it is very important to understand some things before we go into the code. What is an agent? At the very simple core, in the previous video, we told you that LLM cannot do Maths. It is very important to watch that video, go and watch it. But in the simplest possible language, what is an agent? When people say that we are making an AI agent, then what is it?"
+        },
+        {
+            "start": 81.26,
+            "end": 111.17,
+            "text": "AI agent is nothing, which is a normal LLM plus if you give it some functions or API access, when these two things are found, they are called an agent. What does this mean? Let's explain. What is LLM? First of all, what is LLM? ChatGPT is an LLM. What is it? ChatGPT is an LLM. It is a large language model. You ask a question in English from ChatGPT, the answer comes in English. But,"
+        },
+        {
+            "start": 111.17,
+            "end": 130.53,
+            "text": "As we saw in the previous lecture that ChatGPT cannot do Maths by itself. Maths means multiplication. If you give a very big multiplication to ChatGPT, then it cannot do it by itself. What does it mean that it cannot do it by itself?"
+        },
+        {
+            "start": 130.53,
+            "end": 157.17,
+            "text": "Did we have to use Python's interpreter? Call it Python's interpreter or call it Python's calculator. Chat GPT has to use Python's calculator to do what? To do multiplication. Multiplication. We showed you this in the previous lecture and explained why this happens. So what happened in this case? What is chat GPT itself? At the very core, chat GPT is LLM."
+        },
+        {
+            "start": 157.17,
+            "end": 182.72,
+            "text": "If you give this LLM the access of a calculator, then it can be said that it is an AI agent which can do calculations. This is what an AI agent is. When you give a function or API access to an LLM, then it is called an AI agent. For example,"
+        },
+        {
+            "start": 182.72,
+            "end": 198.53,
+            "text": "You must have heard that many people have made an AI agent for flight ticket booking. There are a lot of videos. What does it mean? It means that there is an LLM running in your core, in your Python program."
+        },
+        {
+            "start": 198.53,
+            "end": 227.07,
+            "text": "Now, how do we book flight tickets? Where do we book flight tickets? Let's say we book a flight ticket on Paytm. What happens on Paytm? You see which flight is to go from Bangalore to Delhi. Now, what will you give to LLM? You will give Paytm's API to LLM. What is API? Paytm's API is called a man. Paytm's API means Paytm has set up a man."
+        },
+        {
+            "start": 227.07,
+            "end": 253.12,
+            "text": "If someone asks that person which flight to go from Bangalore to Delhi, then that person answers him. This is the meaning of API. So if you make your LLM and give LLM the access of Paytm API so that it can find out whether the flight is there or not, can find out the price of the flight and can book the flight on your behalf by giving your details and payment access."
+        },
+        {
+            "start": 253.12,
+            "end": 280.96,
+            "text": "Then what do we call this whole thing? This is a flight booking agent. What is it? It is a flight booking agent. Because how will LLM book a flight alone? Flight is booked where the flight company is. If you want to book a hotel stay or if you want to watch a movie, then to watch a movie, you have to book on BookMyShow. How will ChatGPT book a movie ticket for you alone? For this, you have to give ChatGPT access to the API of BookMyShow."
+        },
+        {
+            "start": 280.96,
+            "end": 305.79,
+            "text": "let's say a person from bookmyshow is standing then chatgpt will ask him that we want to see toxic tonight, how much is the ticket, what is the ticket above, book the ticket above, here we have given the payment so whenever you give the function or API access to LLM like calculator, if LLM has access to a calculator so that it can do multiplication then it is called agent now in our language this is a function"
+        },
+        {
+            "start": 305.79,
+            "end": 333.95,
+            "text": "In the language of agent, these functions are called tools. What are they called? They are called tools. This LLM is tools available for you. What happens in simple language? We stay on the function. Now suppose we want to make an agent who has two tasks. We want to make an agent who has two tasks. One, he comes to do maths. Maths means basic calculations. Addition, subtraction, multiplication, division. He knows all the basic calculations. And"
+        },
+        {
+            "start": 333.95,
+            "end": 349.54,
+            "text": "His second job is to search the web. What to do? To search the web means, if we are asking a recent question like what is the name of the Prime Minister of India, how will we know? By searching the web, who is the Prime Minister of India, how will we know? If we..."
+        },
+        {
+            "start": 349.54,
+            "end": 366.26,
+            "text": "you want to make a function agent that you should have two tasks you know how to do calculation and you know how to do web search means if we ask a question then you search on internet and answer us so what you will do you will write different functions for both you will write one function CALCULATE"
+        },
+        {
+            "start": 366.38,
+            "end": 383.31,
+            "text": "We will write a function and what does this function mean? This is a general Python function in Python. What is this general? It is Python functions. What is it? It is general Python functions. Okay. You will write calculate. What will calculate input take? Any expression. What is the meaning of expression?"
+        },
+        {
+            "start": 383.31,
+            "end": 408.35,
+            "text": "Expression means 2 plus 2. 2 plus 2 is an expression. 2 plus 2 is an expression. The only function of this calculate function is to return the answer of 2 plus 2. So we will write a function called calculate. For web search, there is an API. Like BookMyShow's API, like Paytm's API. For web search also. The name of that company is Tavili. What is the name of that company? Tavili."
+        },
+        {
+            "start": 408.35,
+            "end": 437.66,
+            "text": "Tavili gives you an API that whatever you want to search, you don't need to open Google. You don't need to open Google. Now what to do? By using Tavili's API, whatever query you want to ask, means whatever query search result you want, you can ask from Tavili. Tavili will search and give you the answer. Tavili will search and give you the answer. So by using Tavili, what can we make another function? Web search. What can we make? Web search. Okay. What will web search take in input?"
+        },
+        {
+            "start": 437.66,
+            "end": 458.88,
+            "text": "it will take a query, suppose we are asking who is Pratyush Narayan, then it will take a query which we want to search on the internet and we get the answer. What will web search do? It will call taveli and taveli will give you its answer and you will return this answer. You will return this answer, whatever answer comes from who is Pratyush Narayan on the internet, you will return it."
+        },
+        {
+            "start": 458.88,
+            "end": 477.76,
+            "text": "So how many functions have you made? Two functions have been made. One is the calculator function which is done here and one is the websearch. Now we call these functions LLMs or AI agent calls them tools. Now how will LLM know what tools are available to him?"
+        },
+        {
+            "start": 477.76,
+            "end": 505.87,
+            "text": "LLM will know, LLM will tell you what tools are available and how will LLM know that the query you are asking to LLM, suppose you ask two queries to LLM. You ask the first query, give me answer of 10 into 21. This is the first query. Who did you ask? You asked LLM, your GROK LLM, give me answer of 10 into 21. Okay. And the second query you asked,"
+        },
+        {
+            "start": 505.87,
+            "end": 531.97,
+            "text": "Who is Pratyush Narayan? Who is Pratyush Narayan? Now see, who have these two queries gone to? To LLM or to our Grok. Now tell me one thing, how will Grok understand which tool to use for which query? How many tools do our LLM have? Two. One is calculator. One is calculator. And the other is"
+        },
+        {
+            "start": 531.97,
+            "end": 554.56,
+            "text": "One is web search and the other is web search. What is this? These are its tools. But for this query, which tool do you think will be more beneficial? 10x21 will be easier to answer by searching on Google or 10x21 will be easier to answer by searching on the calculator? It is easier to answer by using the calculator. Who is Pratyush Narayan? Which tool should you use?"
+        },
+        {
+            "start": 554.56,
+            "end": 583.84,
+            "text": "Who is Pratyush Narayan should type in the calculator then you will get the answer or who is Pratyush Narayan should ask in Google, Internet search or Tavely then you will get a better answer. You will get a better answer by searching in the web. So this is what we and you are getting to know by reading the question. LLM should also know the way to know which tool to use for which query. So you have to write this additional thing there which you don't have to write. All this will be written by Claude but you should understand what to write and how to write."
+        },
+        {
+            "start": 583.84,
+            "end": 601.81,
+            "text": "So now you have understood what is an AI agent. What is an AI agent? You are using an LLM of Grok. You give Grok access to some tools. That tool can be anything. That tool can be a Python function. That tool can be a C++ function. That tool can be the API access of any company. Anything can happen."
+        },
+        {
+            "start": 601.81,
+            "end": 630.53,
+            "text": "But once you give the LLM access to the tools, then the next problem arises that you will talk to the LLM, you will not talk to the tool. You will never call the calculator yourself. The LLM will call the calculator or web search itself. But how will the LLM read your query and understand that you have to call a tool for this query? You will have to explain it to him. How to explain it? Let's tell you now. Now, there are many steps in this. It is a multi-step process. Whose?"
+        },
+        {
+            "start": 630.53,
+            "end": 655.76,
+            "text": "from making a tool to explaining LLM, what all things you have to do. So, the first step is to write the function. Let's assume that all our tools are Python functions. Write the function. For example, if you want to make a tool which takes two numbers and returns the sum, then write the definition of sum."
+        },
+        {
+            "start": 655.95,
+            "end": 676.14,
+            "text": "and whatever is this and that and whatever is its expression like return a plus whatever you want to write whatever function works if you want to do web search then you will write definition of web search and after that you will write something like response is equal to and whatever is the end point of your table this query will take"
+        },
+        {
+            "start": 676.24,
+            "end": 697.26,
+            "text": "in the argument and you will ask tably to give the answer and whatever the function does whatever the function you want to write that something should go in it, some output should come in it, write that first of all write both the functions after that what you have to do after that you have to make an available tools what you have to make available oh man what is this"
+        },
+        {
+            "start": 697.26,
+            "end": 722.35,
+            "text": "After that you have to make available tools. What is available tools? You have to tell LLM that you have these tools available. Now you have to tell LLM that you have web search available for web search which we have written in the function that you have and you have for calculate"
+        },
+        {
+            "start": 722.86,
+            "end": 751.84,
+            "text": "Calculate function is available. So, we have written that these are the available tools. What does this LLM tell us? I have two tools available. When we need to search the web, then we have the web search function available. And when we have to do any calculation, then I have the calculate tool available. It's a good thing that I told you. But that problem has not been solved yet. For which query? For which query? Which tool? For which query? Which tool? How will LLM understand this?"
+        },
+        {
+            "start": 751.84,
+            "end": 771.39,
+            "text": "And how to use these tools? Suppose this web search is taking a query. So you have to tell that this function is used in this way. For example, if you write a function in Python, you write a function of sum. Now suppose two parameters should go in it. And what was your sum doing? Return"
+        },
+        {
+            "start": 771.39,
+            "end": 791.01,
+            "text": "A plus B. This was the answer. So, you have to tell the person who is going to use this function how to use it. Now, suppose someone calls sum of 10. This is wrong. Give any other number. If you give 10 comma 20, then we will return 10 plus 20 to you 30. No. You have to tell. Listen. Whenever you use sum."
+        },
+        {
+            "start": 791.01,
+            "end": 818.7,
+            "text": "Pass two numbers. Pass 10 and some other number. Now if you don't tell, how will you understand what the definition of sum is? It's a good thing. Now what do you have to return? You are also returning a number. That too you have to tell that listen, the answer that comes from sum is a number. Now if you don't tell, you understand that the answer that comes from sum is a string. Then it will be a mistake. So you have to teach how to use that function. So for this, we will..."
+        },
+        {
+            "start": 818.7,
+            "end": 846.69,
+            "text": "You will get a big JSON, but all these things are available on top of it. After that, what do you do? After that, you make a big list of tools or JSON object type. What happens in it? First of all, you tell LLM that what is the type of my tools? What is the type of tools? It is a function. It means it is a normal Python function. LLM understands that whatever tools are available to me, it is a normal Python function. Good thing."
+        },
+        {
+            "start": 846.69,
+            "end": 873.6,
+            "text": "Now let's talk about this function. What is the name of this function on the first tool? Suppose the name of the function is websearch. We will do the same thing for calculation. First of all, what is the type of the first tool? It is a Python function."
+        },
+        {
+            "start": 873.6,
+            "end": 900.59,
+            "text": "What is the name? A function named websearch. Okay. Now what do you tell? Description. Description. Description tells LLM when to use it. When to use it. When to use it. Here you can write something like this. Search. Search the web for."
+        },
+        {
+            "start": 900.59,
+            "end": 929.95,
+            "text": "current information means when a person uses web search when we have to search for current information when we have to search for current affairs then only we use web search when we generally use it for this purpose or if you have to search for recent events or if you have to search for the price of something or if you have to search for statistics or generally facts that may have changed that may have"
+        },
+        {
+            "start": 929.95,
+            "end": 951.26,
+            "text": "changed. What happened is that you told your LLM the description that listen, use this time for this web search. What does this mean? Because LLM, training of LLM is done once. For example, the recent model of chat GPT, suppose its training is done now. What is today's date? 3rd September."
+        },
+        {
+            "start": 951.26,
+            "end": 978.06,
+            "text": "ChatGPT's training was done on 3rd September. Now, if you are asking ChatGPT on 4th September that how much is the price of the flight ticket from Bangalore to Delhi? How will he tell you? It didn't happen. The training was stopped. It ended. The training was done. He knows that much knowledge. Now, on 4th September, how much is the price of the flight from Bangalore to Delhi? This is a current event. This is a current event. It can change. It can change in an hour."
+        },
+        {
+            "start": 978.06,
+            "end": 1001.46,
+            "text": "then it will change. So this is a constantly changing fact. In this case, web search should be used. So here you tell it when to use it, in which case, what is the purpose of this function, so that it understands by looking at your query that yes, we should use this. After that, what do you tell it? Parameters, parameters, whatever we tell you."
+        },
+        {
+            "start": 1001.46,
+            "end": 1029.89,
+            "text": "Your sum function takes two numbers. What do you call these two numbers? Arguments or parameters. You will have to tell what it takes in the parameter. Okay. After that, you will tell what websearch takes. So, websearch takes a query. So, you will tell it that listen, it will take a query as an input. It will take a query which will be of string type. Who is Pratyush Narayan? It is a query. So, this query"
+        },
+        {
+            "start": 1029.89,
+            "end": 1050.22,
+            "text": "will take input. And what will happen? And the description of this parameter, what is this query? You can say that this is a string query. This is a string concise web search query. Concise web search query."
+        },
+        {
+            "start": 1050.22,
+            "end": 1069.55,
+            "text": "It is a web search query. Now your work is done. So see what you have done in this. Don't worry about how to write its code. You have to tell all these things to cloud or chat GPT that we need this. It will write automatically. See how beautifully it is written. But if you do not understand all these things, then you will not be able to tell it, then it will write wrong."
+        },
+        {
+            "start": 1069.55,
+            "end": 1088.9,
+            "text": "First of all, write your tool, write your function. Okay, put it in the available tools. Put two tools in the available tools. Now, for each tool, you have to tell some things. First of all, its type is Python function. Name, web search. Description means its purpose or when to use this tool."
+        },
+        {
+            "start": 1088.9,
+            "end": 1114.5,
+            "text": "So, we have to use in for such and such work. Okay. After that, what is its parameter? What input does it take? What output does it give? Can it work even without input? You tell me, in the web search function, if no input is passed, then how will it work? On what will it be searched? It will not work. So, you will have to tell what input it takes and how it works. You have to do the same work for calculate. What will change in calculate?"
+        },
+        {
+            "start": 1114.5,
+            "end": 1144.46,
+            "text": "Type is a function, calculator is also a function. Okay, calculator will come in name. In description, what does this calculator do? So, suppose here we will write perform mathematical calculation. Perform mathematical calculation such as addition and subtraction. After that, in its parameters, what will it take in parameters? It will take an expression. In string form, in string form, as an example,"
+        },
+        {
+            "start": 1144.46,
+            "end": 1170.42,
+            "text": "25 x 15 this is an expression so it will work like this so you have to write this to your tools once you have written your tools after that the next step is to give instructions to your agent give clear instructions to your agent by system prompt by system prompt"
+        },
+        {
+            "start": 1170.64,
+            "end": 1199.97,
+            "text": "The interesting thing in this is that your LLM is very smart. So if you give him a good system prompt and if you explain the story of this tool, then he will choose all the tools himself. What do we do for this? First of all, let's write a system prompt. Let's explain to him that you are an AI agent etc. etc. and use tools."
+        },
+        {
+            "start": 1199.97,
+            "end": 1228.29,
+            "text": "use tools for this and explain in one or two lines use web search use web search for changing information changing or current information and use calculator use calculator for use calculator for mathematical calculations explain this in two or three lines in system prompt now what will happen? everything will remain same you send one query to LLM"
+        },
+        {
+            "start": 1228.29,
+            "end": 1252.93,
+            "text": "How did we get the answer? We used to write grok.chat.completions.completions.create After that we used to send a lot of things. There used to be a message written in it. After that we used to choose our model. If you add two more lines in this, tools is equal to tools."
+        },
+        {
+            "start": 1252.93,
+            "end": 1282.06,
+            "text": "What is this? What is this? This is what you have made big on top. Look at this. This is the big structure you have made on top in which type is written, name is written, description is written, parameter is written, query description. Give this to it. It understands what tools are. It remembers. It knows what its structure is. It will understand it after reading it. And you have to write one more thing. Tools choice. Tools choice is equal to auto. Tools choice is equal to"
+        },
+        {
+            "start": 1282.06,
+            "end": 1308.77,
+            "text": "Auto. The game is over. Now what will happen? Whatever query you ask to the client, if you are asking who is Pratyush Narayan? Who is Pratyush Narayan? Now your client has access to these tools. He has read that we have two tools available. One is for web search. Its description is like this. One is for calculator. Its description is like this. Now after reading this query,"
+        },
+        {
+            "start": 1308.77,
+            "end": 1329.87,
+            "text": "Your GROK will decide which tool should be used for who is Pratyush Narayan. Which tool should be used? And it will give you the answer. This is what an AI agent is. Instead of a calculator, if you had given it to a flight paytm taxi,"
+        },
+        {
+            "start": 1329.87,
+            "end": 1351.26,
+            "text": "If you book a flight ticket from Bangalore to Delhi, it will book your flight ticket. It is understood that you have to use that API for this. To book a flight ticket, there is no need for web search, there is no need for calculation to book a flight ticket. To book a flight ticket, we have to use the Paytm API. So the more tools you give, the more advanced your agent will be. You must have heard that"
+        },
+        {
+            "start": 1351.26,
+            "end": 1376.11,
+            "text": "There is an agent who books calls, messages on telegrams, and sends mails. How is this possible? He gives access to everything. He gives access to telegrams, mails, and calls. He will decide what to do. So, did you understand? The theory is enough. Now let's go to the code and we will show you how to write the code using Cloud."
+        },
+        {
+            "start": 1376.78,
+            "end": 1398.1,
+            "text": "First of all, you have to come to Tavoli and take your API key. Just like we took our API key from grok, take it from Tavoli as well. As soon as you create an account on Tavoli, you will come to the home page and see this. This will be your key. Copy it and paste your Tavoli API key in your env file where you had pasted the grok key."
+        },
+        {
+            "start": 1398.16,
+            "end": 1419.17,
+            "text": "Now see what we do. Now we will explain to Claude line by line what we need. So see this is myagent.py. We have written this ourselves. Same work is done with Claude. First of all, let's make a new file. code claudeagent. We also want you to see how it works."
+        },
+        {
+            "start": 1419.17,
+            "end": 1448.38,
+            "text": "It doesn't work like this, that you are telling Claude to make this. No, we have to explain him. For this, what we will do is, I have Claude, you have Gemini, use Gemini. If you have ChatGPT's codex, use whatever you have. Now, we will start telling Claude. Let's see what we write. Let's start telling that I am making an AI agent using Grok LLM."
+        },
+        {
+            "start": 1448.38,
+            "end": 1478.75,
+            "text": "which can do two things two things concept two things web search and maths calculations for basic operations i want to define two tools for this one one will be web search which uh which will use"
+        },
+        {
+            "start": 1478.75,
+            "end": 1510.13,
+            "text": "I have the Tavili API key in my ENV file as Tavili API key. Okay. It should take a query and return the answer by web searching."
+        },
+        {
+            "start": 1510.13,
+            "end": 1539.9,
+            "text": "calculate spelling mistake function which takes a string expression like 2 into 2 and gives a answer both the tools will be python functions for llm i will be using grok"
+        },
+        {
+            "start": 1539.9,
+            "end": 1571.09,
+            "text": "and the model I will be using is let's copy the model model this one openai don't do lama because lama is decommissioned openai something like that ok now what will we say to it that the tool choice should be auto and we should have a tools object which"
+        },
+        {
+            "start": 1571.09,
+            "end": 1598.02,
+            "text": "contains both my tools it should have it in the standard format which is type name type name description description parameters etc"
+        },
+        {
+            "start": 1598.02,
+            "end": 1627.22,
+            "text": "Write all the code in this current file and make sure it is in one file. The final input I want to give is a string which can be anything. The LLM should get that query."
+        },
+        {
+            "start": 1627.22,
+            "end": 1654.99,
+            "text": "then it should decide then it should decide which tool to call and and then it should give me an answer for API keys I am using python dot ENV"
+        },
+        {
+            "start": 1654.99,
+            "end": 1683.74,
+            "text": "and the command I was using was like how to extract API key if you don't tell it then it will do it but till now we were doing like this so till now we were doing like this see we tell it that till now we were doing like this keep it in this because don't change it much done see this is such a big prompt there is something left in it we are making a KIAJIT something like this ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok"
+        },
+        {
+            "start": 1683.74,
+            "end": 1710.3,
+            "text": "This is how prompt is written. Prompt is not written in such a way that you can make it. What is that? I mean, tell him that it is like this. Let's see what he will do. Looking, looking, looking. So in today's date, when we work in the office, this is the work. You have to understand something and tell it to him. If you don't understand, you won't be able to tell him. Then you will keep doing the same thing that you make it, then you make it and it is not working. Then you are sitting and watching."
+        },
+        {
+            "start": 1710.3,
+            "end": 1739.36,
+            "text": "This cloud's output is Gemini, boulder is not working, give it here, anything. See, writing the agent now. See, I have written everything. I have written the cloud, now see. It searches the web, calculates, let's see if it works or not. Then we will see what is written. Then we will evaluate what is written. Okay, the work is done. Let's run it and see. Let's see python cloud agent.py."
+        },
+        {
+            "start": 1739.36,
+            "end": 1773.17,
+            "text": "First of all, we will ask who is Pratyush Narayan? Pratyush Narayan is a mid-level so-and-so. Let's see which tool has been called. Iteration 1, Iteration 3. We forgot to tell you what Iteration means. If you give a task which is not in one tool, for example,"
+        },
+        {
+            "start": 1773.17,
+            "end": 1791.38,
+            "text": "a big task, a layered task that you have to achieve this big goal. It is possible that the task is not done in one usage of the tool. It is possible that you have to use that tool again and again. For example, you gave it a task that listen, first of all, find out who is Pratyush Narayan. After that,"
+        },
+        {
+            "start": 1791.38,
+            "end": 1819.46,
+            "text": "If you get to know about it, then go to its YouTube page and tell us how many videos are there. So this is a layered work. You have to do it one by one. First of all, you have to see who is Pratyush Narayan. Then you have to see what is the name of his YouTube channel. Then you have to see how many subscribers are there on Pratyush's YouTube channel. So these are three tasks. So you have to use the tool three times. You can't do it in one go. Web search doesn't work like this."
+        },
+        {
+            "start": 1819.46,
+            "end": 1847.97,
+            "text": "Who is Pratyush Narayan? If he has a YouTube channel, give the YouTube channel. If there is a YouTube channel, give... No, it doesn't work like that. You have to do it one by one. For this, we define iteration. That how much iteration is allowed. Now why do we define iteration? Why don't we leave it to do it? Because if you are given an impossible task. For example, you tell it to give an impossible task. That make it GTS 7. This is an impossible task. In this way, it is possible that your LLM will use the tool. It will have two tasks."
+        },
+        {
+            "start": 1847.97,
+            "end": 1876.43,
+            "text": "LLM's token will also get burned and you are also burning tools. Tavili also gets a free credit of Rs.1000 but it will be over. So, iteration means that if the work is not done in 3 times, then you have to stop. You don't have to do it after 3 times. Now, if you ask him to write a research paper so that we get a job in Google, then it is impossible because you are an old man. So, if you say this, then he will keep doing it. So, you have to bring a limit to it. Listen, iteration is 3. There are 3 chances to use a tool. It is not happening in 3 times."
+        },
+        {
+            "start": 1876.43,
+            "end": 1907.57,
+            "text": "Tell them that we are not able to do it. So see this. You have sent this. Let's do one more and ask them to calculate. What is 3 into 90? 3 into 90 is equal to 270. So how did this come? Now see what is written in the code. Whatever we have told you, let's see what is written in it. First of all, we took out the key, modeled it. See this. This is a web search function. Who is it using? It is using Tavoli. What is this? Whatever your query is, it goes to Tavoli and Tavoli gives you the answer. Okay."
+        },
+        {
+            "start": 1908.02,
+            "end": 1931.46,
+            "text": "After that, what is evalNode? It is written for LLM. Calculate. What is calculate? It will calculate whatever expression you give. AST.parse is written for this. What is evalNode? It is written for this because now you are giving expression in calculator. Expression can be anything. 2 plus 2 is equal to 5 into 2 is equal to 5 by 2. It can be anything. You can't say 2 numbers in it."
+        },
+        {
+            "start": 1931.46,
+            "end": 1957.98,
+            "text": "It can be more than 2. 2 plus 2 plus 2. Expression can be anything. So what does it do? It is a simple calculator. Whatever expression you write in it, it will give you the answer in maths. Now see, these tools are the most important. Now in this, it writes all the things. So see, first of all, it writes what is the type? Function. What is the name of the function? Web search. What is the description? Search the web for up-to-date information. Parameters. What is in it? Object."
+        },
+        {
+            "start": 1957.98,
+            "end": 1978.78,
+            "text": "query should go in string required query should be there then only it will work second function is calculator evaluate a basic math expression etc etc etc do all these things available functions or available tools you can call it web search for web search calculate for calculate after that run agent what i said in run agent keep all the work same"
+        },
+        {
+            "start": 1978.78,
+            "end": 1997.26,
+            "text": "in tools, give tools, in tool choice, give auto rest will be same after that, what it does? for tool call, now it calls the tool whatever your query is, it extracts things from it and calls your actual function, llm not you, you don't have any meaning your work is just to ask questions, you will get the answer"
+        },
+        {
+            "start": 1997.26,
+            "end": 2022.05,
+            "text": "all the work like how python function is calling and how it is passing and returning from there all the work will be done by LLM itself we had read this thing when we were reading react loop we had done this work by ourselves but react loop is written in LLM rest you just ask your query in answer it will put your query in run agent it will make a whole khichdi in run agent and will give you the answer in the end what is this whole thing"
+        },
+        {
+            "start": 2022.05,
+            "end": 2041.28,
+            "text": "This is an AI agent. You can make it as complex as you want. You can make it as complex as you want. You can add as many complex functions as you want. Your AI agent will become as complex as you want. The land graph is made on top of this. Now you can see that this is a very tedious task. Because if you make two functions,"
+        },
+        {
+            "start": 2041.28,
+            "end": 2063.08,
+            "text": "You had to write so much code, you had to explain so much to Claude. Now you have added a lot of agents to this. Every agent has 20 functions. So now you will keep writing this all day. For this, a land graph is made to orchestrate it, how to manage it. Now when they go to the land graph, they will study there. For now, do this. Be sure to see it, understand it, experiment and let's meet in the next lecture."
+        }
+    ]
+}

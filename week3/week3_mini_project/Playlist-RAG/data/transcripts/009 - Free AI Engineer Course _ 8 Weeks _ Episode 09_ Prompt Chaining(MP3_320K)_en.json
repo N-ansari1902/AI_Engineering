@@ -1,0 +1,484 @@
+{
+    "audio_file": "009 - Free AI Engineer Course _ 8 Weeks _ Episode 09_ Prompt Chaining(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 2459.125,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 29.87,
+            "text": "Hello guys, welcome to episode 9, whose name is prompt chaining. Before starting prompt chaining, there were some comments on the last video. We think we should reply to them, so let's reply to them quickly. The comments that the series is very good, thank you, we can't reply to them one by one. We need a good project resume, I want a rag project. So yes, when the rag will come, it will be made. Yes, there was a very good doubt that someone had a problem. What is react? I mean, I didn't understand react, LLM."
+        },
+        {
+            "start": 29.87,
+            "end": 54.77,
+            "text": "There was a similar doubt that LLM is using the tool itself. LLM is using the tool itself. So what is react? What is react? React is not implemented anywhere. So you don't have to implement react. React is the same concept. What is the full form of react? Reasoning and action. So react is the name of the same concept. React doesn't need to be implemented anywhere. What LLM decides."
+        },
+        {
+            "start": 54.77,
+            "end": 76.06,
+            "text": "This AI agent works on its own. How does it know what to do and how to do on the basis of your prompt? Which of the available tools to use? Where to use? When to use? This is called react. So react was taught to explain to you. No need for implementation. LLM is right. If you write tool and prompt, then LLM was thinking on its own."
+        },
+        {
+            "start": 76.06,
+            "end": 102.26,
+            "text": "react is a small concept that how is this happening? how does it understand? so react is the name of this concept. do you understand? so react will not ask you in the interview that implement react. no no that is Betu's question. it will ask you that what is react? then you have to understand that react is something in which LLM decides by itself that what we have to do next and it becomes the base of the AI agent by going to react. did you understand? let's go."
+        },
+        {
+            "start": 102.48,
+            "end": 113.2,
+            "text": "One more problem was that the code you are telling seems a bit complex. So how to do it by yourself? How to practice by yourself? And what to do in this? You will have to give time to practice by yourself."
+        },
+        {
+            "start": 113.2,
+            "end": 139.44,
+            "text": "Watch my video and print my code as it is. This is another reason why we don't give you notes. We get a lot of comments that we should upload the notes of the iPad. If we also upload the notes, what will you do? Will you stand up and watch the video? This is not a film. Make the notes yourself. Write it in copy, write it on the iPad, write it on the table. Don't copy the code as it is. Once you watch the video, you will understand what to do."
+        },
+        {
+            "start": 139.44,
+            "end": 163.01,
+            "text": "Start writing code line by line from the beginning. If you don't get stuck. First of all, you have to see the playlists of Python Basic. If you get stuck while writing code, the basic code will be there till now. The basic code of AI as far as you make the API of Grog. If you are stuck in writing code that we want to write this function. We are not getting the syntax of this function."
+        },
+        {
+            "start": 163.01,
+            "end": 181.26,
+            "text": "Go and check it out from ChatGPT. ChatGPT will explain it to you. Come back and type it. You don't even have to do Ctrl C from ChatGPT. So until you don't give time, you won't be able to write code. Even we don't know Python completely. My primary language is not Python. My primary language is C or C++. We are also learning Python slowly."
+        },
+        {
+            "start": 181.26,
+            "end": 205.52,
+            "text": "You have to give time for this. There is no substitute for this. There is no trick for this. We will give you some medicine that you will understand the code from that day. So to learn syntax, there is only one way to learn syntax in the world. You have to give time. You will get syntax with time. Okay? Any other good comment? Bro, one of mine was that Grog's API is showing zero credit. You don't know this. Let's see in the next part of the video."
+        },
+        {
+            "start": 205.52,
+            "end": 234.64,
+            "text": "Another way is to understand the syntax of the code in a complex way. So you have to give time to understand the syntax of the code. Write it yourself. Write for 1-2 hours. You will understand it by yourself. We have not taught such a syntax which is out of the box and you are not able to understand it. Nothing like that has happened till now. The questions that you ask, you have to do it yourself. We have told you to modify it. My prompt will be something else. Your prompt will be something else. Make it complex. See if there is any mistake in it or not. If you are not able to understand it, then ask in the chat or in the comments. Did you understand?"
+        },
+        {
+            "start": 234.64,
+            "end": 263.97,
+            "text": "So these are the comments and we think that we have answered them. Now let's move on to today's topic. Prompt chaining. What is the difference between prompt chaining and react? Yesterday we were teaching react and today we are teaching prompt chaining. What is prompt chaining? Till now whatever work we were doing, whatever we were reading in the episode, in that generally what we used to do is we used to make a prompt according to ourselves. We used to make a prompt according to ourselves. We used to give it to LLM."
+        },
+        {
+            "start": 263.97,
+            "end": 291.31,
+            "text": "LLM would give you the output. Now, how did you make the prompt? It depends on what we were studying that day. If we were studying role and output format, then we made a prompt for that. If we were studying resume parser, then we made two prompts for that. If we were studying react, then we made a different prompt for react. So, what we were studying, we were making a prompt for that. And you would pass the prompt to LLM. LLM would give you the output. This is a very good thing. What is prompt chaining?"
+        },
+        {
+            "start": 291.31,
+            "end": 317.81,
+            "text": "that when you will go to any company or work in any production environment, you will do some AI development there. Your task will be very complex. Your task will not be that Raju has 100 rupees, he ate mango for 50 rupees, so how much money he has left. This is a simple task. Your task will be a complex task. You will have to do a lot of things in it. You will have to do a lot of things in it."
+        },
+        {
+            "start": 318.03,
+            "end": 347.39,
+            "text": "Take the example of resume parser. We had shown you a mini project called resume parser. What were we doing in that? If we see this, it is a little complex task. It was a little complex, but there were many things involved in it. First of all, you had to extract skills from it, match it with JD, then you had to get a score, etc. So this can be said to be a good complex task. So when you go to a company, you will get a complex task like this, which you will have to do with LLM."
+        },
+        {
+            "start": 347.39,
+            "end": 371.81,
+            "text": "What is prompt chaining? You have two methods to solve it. The first method is to write a big prompt of all the tasks that you are able to understand. For example, if you have to make a house, if you have to make a house and deliver it. So one method is that all the steps required to make a house."
+        },
+        {
+            "start": 371.81,
+            "end": 395.2,
+            "text": "Write it all in your prompt. First of all, go and buy the land. Then make a map of its architecture. Then pass its permission. Then dig it. Then make a room. Then painting. Write all the steps in your mind in one prompt. And give this prompt to an LLM. This is one way to do a task. But..."
+        },
+        {
+            "start": 395.2,
+            "end": 420.4,
+            "text": "There will be some problems or issues about which we will talk. What will be the second way to build a house? Break it down into tasks. Break it down into sub-tasks. What steps are involved in building a house? For example, one is that you have to buy land. So this is one task. The second is that you have to make a map of it. This is the second task. The third is that you have to"
+        },
+        {
+            "start": 420.4,
+            "end": 435.89,
+            "text": "I don't know how to build a house. I have to do it myself. Whatever I have to do to build a house, I have to do it. After that, what will happen? Provide an LLM for every task. Provide an LLM by making a prompt for every task."
+        },
+        {
+            "start": 435.89,
+            "end": 465.33,
+            "text": "The first task's LLM will give some answer. For example, if your prompt is to buy some land. It is possible that the LLM bought the land from somewhere. And he said that your land is something x into y coordinate. We have bought such a big land for you. Provide its output in the map. Give it a prompt in a different LLM. It will give you a different answer. It will give you a map. You can give that map to your engineer. And what does it mean to say it in a different way?"
+        },
+        {
+            "start": 465.33,
+            "end": 494.22,
+            "text": "One is to write a very heavy prompt and give it in one go and expect that you will get the answer in the final house. This is a good thing to do. The second way is to break your task into sub-tasks or sub-prompts. Send every prompt to LLM and use the answer of LLM in a different prompt. Now this is what we are saying here. This is called prompt chaining. What does it mean? What does prompt chaining mean? Chain means to make a chain."
+        },
+        {
+            "start": 494.22,
+            "end": 523.97,
+            "text": "One prompt will do one thing. One prompt will always do one thing. We will use its answer in the next prompt. But why do we have to do this? What is the need for this? What will we do? And how is this different from React? Some people will think that how is this different from React? This was happening in React too. We were using tools again and again. The answer of one tool used to go to another tool. So why is this different from React? So these two questions should come to your mind. So the introduction of prompt training is that instead of writing a big prompt,"
+        },
+        {
+            "start": 523.97,
+            "end": 544.14,
+            "text": "We will write small prompts where each prompt will do one simple task. One simple task will be completed. We will send the answer to the next prompt. From there, the answer will be sent to the next prompt. While doing this, you have to reach the final answer. Now, we will tackle why these two things are different from prompts and how they are different from reacts in the next part. Come."
+        },
+        {
+            "start": 544.14,
+            "end": 571.89,
+            "text": "So the first part is that why do we do prompt chaining? Why do we need to learn it? And why do we need to divide our work into small prompts when it will be done in one big prompt? So let me explain it to you with an example of the same resume. What was your job in the resume project? You had to take a resume of a child. You used to get a job description. You had to compare both of them and return a final score. This was your entire work. So if you want, you can write the whole thing in one big prompt."
+        },
+        {
+            "start": 571.89,
+            "end": 600.54,
+            "text": "The resume of the child is in this path of PDF. I am giving you this job description. Do one thing. Read the resume of the child. We have written the function in PDF reader. Read it from PDF reader or doc reader. You will get the text of that. Then you take out the skill of the child. After that, what you have to do is match the skill of the child and the skill in the job description. After that, what you have to do is give us a score. After that, what you have to do is give us a verdict that whether we should select it or not."
+        },
+        {
+            "start": 600.54,
+            "end": 618.54,
+            "text": "If you want, you can do this. If you want, you can break it in small parts. How can you break it? You can do one thing. First of all, you will have a resume of some person. Assume that it is in simple text form. We will not put you in PDF. Assume that it is in simple text form. So you can have one."
+        },
+        {
+            "start": 618.58,
+            "end": 641.89,
+            "text": "What does prompt 1 say? Do one thing, read this resume and extract the skills of this kid. Just do one thing, read this resume and extract the skills of this kid. What all does he know? DSA, Docker, web development, AWS, whatever. Just skills, don't pay attention to anything else."
+        },
+        {
+            "start": 641.89,
+            "end": 659.34,
+            "text": "Just extract skills. This will be your LLM call 1. What will you get from here in the answer? A child's skill. Suppose you ask to return a list. What list does he know? Suppose LLM call 1 returns you 10 skills. This is prompt 1."
+        },
+        {
+            "start": 659.34,
+            "end": 686.21,
+            "text": "Now you will write prompt 2. What will be prompt 2? In prompt 2, you will tell it JD. You will tell job description. And you will say match both skills. Match. Or there can be one more thing. It can be prompt 2. Extract JD skills. Extract JD skills means the requirement of skills in job description. Job description is a very big paragraph. You will say read a big paragraph."
+        },
+        {
+            "start": 686.21,
+            "end": 716.1,
+            "text": "and extract all the skills in the bigger paragraph. All the skills that are necessary, preferred, whatever. This will be your LLM call 2. LLM call 2. Done. Now you have two. Okay. After that, your prompt 3 can be, in prompt 3, you pass the list of the child's skills and the list of JD's skills. You pass both the answers of LLM. And you can say in simple, match the skills. Match the skills and"
+        },
+        {
+            "start": 716.1,
+            "end": 746.03,
+            "text": "Generate a score Generate a score Where did you send it? You sent it in LLM call 3 Ok very good Step by step skill analysis is going on After that what can you write? Prompt 4 Prompt 4 After this what can you write? Now the LLM call 3 will return you a score between 1 to 100 Now you can do something conditional in it You can say that if Score is greater than 60"
+        },
+        {
+            "start": 746.03,
+            "end": 765.06,
+            "text": "then call HR then call HR take this kid's interview else else else reject else send the rejection email to the kid send the rejection email to the kid it may happen that the LLM call goes to 4 ok so let me tell you again what are you trying to do here"
+        },
+        {
+            "start": 765.06,
+            "end": 785.78,
+            "text": "You had to pass a resume. You broke it in parts. Your first LLM call comes from prompt 1. Take out the skill of the child from the resume. First call. Take out the skill of JD from the job description. Second call. Match both the skills and generate a score. Third call. After that, you put if-else in the fourth call."
+        },
+        {
+            "start": 785.78,
+            "end": 812.96,
+            "text": "If the score is more than 60, then call HR and interview the child. If the score is less than 60, then send a rejection email to the child. This is called LLM call for. This is called prompt chaining. Now let's come to the question, why? What is needed? Let's write it in one. You already know that we have to do all this work. Let's write it all in one prompt. Now let me tell you why it is used."
+        },
+        {
+            "start": 812.96,
+            "end": 837.76,
+            "text": "Why is it used? You will have to use it in any company. You will not be able to survive without it. Why is it used? Come, why is it used? First, debugging, first debugging. The program you make, the program you make, you are not such a big hero that the program you make will always run properly. At some point, whatever your program will be, whatever your system, whatever software will be, at some point, there will be an error in it."
+        },
+        {
+            "start": 837.76,
+            "end": 859.26,
+            "text": "Assume that you did not do all these things. You did not care about chain win. You wrote a big prompt of 100 pages and gave it to him. It is a good thing. Now what is the meaning of debugging? Assume that Pratyush Narayan's resume went and the score of Pratyush Narayan's resume came 30. The score of Pratyush Narayan's resume came 30."
+        },
+        {
+            "start": 859.26,
+            "end": 888.96,
+            "text": "HR will get to know the empty score, you will also get to know the empty score. If you write such a big prompt, then what will you get to know in the end? That Pratyush Narayan's score is 30 out of 100 and he will get a rejection email. Now, Pratyush Narayan called HR and said that my resume was good, my job description was matching, then why did my score come 30? I mean, we should have had an interview call. HR came running to you and said that what have you made of that useless project? Pratyush Narayan's T-score is coming. Now tell us, Pratyush Narayan's T-score has come."
+        },
+        {
+            "start": 888.96,
+            "end": 904.5,
+            "text": "You got to know that this is a wrong behavior. It should not have happened. Its score should have come at least 80, 90 or 95. How much? 30. So this is a wrong behavior. Okay. Now HR will tell you to fix it. How will we fix it? Now tell me that its score should not be 30."
+        },
+        {
+            "start": 904.5,
+            "end": 932.61,
+            "text": "There can be multiple reasons. Which step is wrong? It is possible that Pratyush's skill has not been extracted. There must be a problem in the PDF. There can be any problem anywhere. The skill has not been extracted. The first problem can be this. JD's skill has not been properly extracted. It is possible that GIT is written in JD. You have extracted GIT. Anything can happen in LLM. Anything can happen in LLM's computer science. So it is possible that JD's skill has not been properly extracted. Okay. It is possible that there is a problem in your matching."
+        },
+        {
+            "start": 932.61,
+            "end": 955.17,
+            "text": "And after matching, if there is a problem in your scoring algorithm, it is possible that if there is a bug in the match, then the score should have been 90 and now it is 30. It is possible that there is a bug here. It is possible that you have written the opposite here that if the score is more than 60, then send a rejection email and if it is less than 60, then give it an interview. What does it mean to say? There can be a mistake in any step."
+        },
+        {
+            "start": 955.17,
+            "end": 963.01,
+            "text": "The final answer is wrong. The final answer is confirmed by HR that your final answer is wrong. Your model is not working properly. Whatever software you have."
+        },
+        {
+            "start": 963.01,
+            "end": 988.14,
+            "text": "It is not working properly. The child's score should have been 30. Now how will you debug this? There can be a mistake in any step. You had written a big prompt. Now you will have to read the entire output of AI from the beginning. Now you will ask AI to leave the G-score and everything. Show us the entire output. What are you doing? After that, what is your job? That you read the entire output and debug it. But, but, but."
+        },
+        {
+            "start": 988.34,
+            "end": 1006.18,
+            "text": "If you do prompt chaining, then you don't need to read it completely. You can see the output of every step in a modular way. You can check every step. First of all, you will check the extraction. Did its skin size get extracted properly?"
+        },
+        {
+            "start": 1006.18,
+            "end": 1028.62,
+            "text": "if you think that the skill was extracted correctly then you don't have to worry about this next step if you think that the JD was extracted correctly then you don't have to worry about this next step you will come to the third step and you might come to know that there is a bug in the matching so what you will do is simply go and"
+        },
+        {
+            "start": 1028.62,
+            "end": 1054.69,
+            "text": "will fix this prompt or fix this particular code. So this was the first benefit that debugging became easy. If you write a big prompt, take the example of making a house. If you make a house and it is very empty, then who was at fault in making a very empty house? The land was made wrong, the architecture, the architect map was made wrong, the engineer map was not read properly, the laborer did not work properly, the landlord gave money to someone, who is at fault?"
+        },
+        {
+            "start": 1054.69,
+            "end": 1063.5,
+            "text": "So if you don't do step-by-step work, in the example of making a house, you can understand that only one person did everything in the prompt chaining."
+        },
+        {
+            "start": 1063.5,
+            "end": 1092.96,
+            "text": "One person bought the land, made a map, did engineering, made it and even worked as a laborer. Now a wrong house has been built. Now if you will scold that person, then on what will you scold? What did you do wrong? Now you will have to make him sit down and ask him to tell you what you did to us. Step by step. The modular process of step by step is already happening here. You have the prompt of step by step. You can check which step is wrong. The step that is wrong, only tease that. So the first step is debugging and when you go to any company,"
+        },
+        {
+            "start": 1092.96,
+            "end": 1120.22,
+            "text": "It is more important than writing the code whether you can debug it or not. Secondly, in this point, modularity, if you get to know that there is a mistake in step number 3, then will you need to change the entire code? No, you just need to fix the matching function of step 3. Maybe there is a different function for scoring, just fix it."
+        },
+        {
+            "start": 1120.22,
+            "end": 1143.18,
+            "text": "If there is a problem in extraction, it is possible that there is a bug in your PDF reader, go and fix it. So modularity means that if a bug comes, you will not have to do the whole code here and there. If you change a small part, your work will be finished. Okay. Third function, different models. Yes, different models. Look, if you are using a free model now, it is very fun. It does not cost money."
+        },
+        {
+            "start": 1143.18,
+            "end": 1165.26,
+            "text": "The model used by the company requires real money. Now tell me one thing, whatever work you do, suppose there are 4 steps in total. Out of those, 2 steps are complex. What are 2 steps? Complex. Yes, 2 steps are complex. And 2 steps are very simple. Take it in this task."
+        },
+        {
+            "start": 1165.36,
+            "end": 1194.22,
+            "text": "In my opinion, by reading the skill extraction resume, these two are a little complex work that you have to read the resume and get the skill out of it. But the next work is to match, just match two tables to see how much it matched. This is an easy work. If the score is less than 60, if it is more than 60, then you have to send an email. This is also a simple work. Now tell me one thing, if you did all the work from the same model, suppose you did all the work from Claude's Fable. From Claude's what? From Fable."
+        },
+        {
+            "start": 1194.35,
+            "end": 1210.32,
+            "text": "Now, Claude's Fable, which is such a strong model, is doing your complex work as well as your simple work. But tell me one thing, is Claude's Fable made for a simple task in which it takes a lot of money to use Claude's Fable?"
+        },
+        {
+            "start": 1210.32,
+            "end": 1234.45,
+            "text": "he doesn't understand whether you are sending an email or you are doing quantum mechanics with it. It will cost as much as the token you are using. So tell me one thing, do you need cloud fable to send an email? No, email will send chatgpt free. Do you need cloud fable to match two lists? No, chatgpt free will also do it. So this is another benefit that for your complex task,"
+        },
+        {
+            "start": 1234.45,
+            "end": 1252.0,
+            "text": "you can use an expensive LLM for that you can use an expensive LLM for your simple task for that you can use a cheap or free LLM so this one will really save you money you are understanding the thing right there are two kids in the class one is a very fast kid and the other is a very old kid so whatever you"
+        },
+        {
+            "start": 1252.0,
+            "end": 1274.62,
+            "text": "If you want to ask a good question, you can ask a complex question to Tej. Because he doesn't have much time. If you want to ask where you get the best golgappa from outside the college, you can ask the old man. For him, why are you disturbing Tej? So this is one more. Okay? After that, there is one more thing that you can say in this that you can do retry steps. You can do retry steps in that you can do every step."
+        },
+        {
+            "start": 1274.62,
+            "end": 1303.76,
+            "text": "You can debug it as many times as you want. Suppose the extraction is not working properly, then you can do the extraction again and again. And until it is perfect, you can keep changing your prompt. So this is the point that why should you use it? You should use it for these things and you will have to use it for these things. The second thing comes that it looks like React. It looks like React. No, there is a different thing in this. In React,"
+        },
+        {
+            "start": 1303.76,
+            "end": 1333.44,
+            "text": "you used to make tools or functions. We didn't tell LLM what to do. LLM used to decide what to do. It used to decide what tool to use. In prompt chaining, you decide, you or the developer, we or the developer, we decide what step to take."
+        },
+        {
+            "start": 1333.44,
+            "end": 1362.85,
+            "text": "We have decided these 4 steps in 4 steps of resume work. In react, you used to write tools. Do you know what react means? React means that you write the function of pdf reader. Write the function of taking out the score. Write the function of extraction. Write the function of emailing. And you give a big prompt to LLM. LLM thinks that what do we have to do now? First we have to do extraction. How will we do emailing first? First we do extraction. After that we take out the score."
+        },
+        {
+            "start": 1362.85,
+            "end": 1382.5,
+            "text": "then we will do email if it was like that then it would have been react but here we are deciding that first step you have to extract then you have to extract JD then you have to match and in the end you have to send email or make a call so we are deciding so in prompt chaining you or we"
+        },
+        {
+            "start": 1382.5,
+            "end": 1411.79,
+            "text": "We decide which step will be executed and what should happen after which step. We decide this. In react, you just give him a tool. You just give him a lot of tools. And you tell him to build a house. Now what should happen in building a house? Where should it be? That is on his prerogative. Now he is not understanding it. So first he will make a map and then he will go and build the land. Or first he will call the laborers and then he will go and make the map. So that is his work. He will think about it."
+        },
+        {
+            "start": 1411.79,
+            "end": 1434.69,
+            "text": "In prompt chaining, we say, no, listen, you do one thing today, sit here, go and buy the land, do this much work. He will buy the land, then he will say, go and do one thing, get the map made. So we are saying this. So this is the difference between react and prompt chaining. Do you understand or not? So what is this in total? We call it prompt chaining. Now come to the code. You will understand more. Let's see the code. Come, let's code. Let's code with you, okay?"
+        },
+        {
+            "start": 1434.69,
+            "end": 1464.98,
+            "text": "So in week 2, make a folder of day 8 using uv and there is nothing here, we have printed hello llm, now we have closed it. We have made a python program whose name is chain.py. Now let's start writing our resume. So first of all, let's make jd. This is called job description. Let's make this jd. And we have kept jd copied from somewhere. So we write this here. We will keep jd from somewhere. We will keep simple text, we will not make it too much."
+        },
+        {
+            "start": 1464.98,
+            "end": 1490.78,
+            "text": "Now we will make this a resume. To do this, 1, 2, 3. Now see, we are coding with you, so don't say that you didn't do this or that. Let's do it together. So we also made a resume from somewhere. Do this. Rahul Sharma is the name of this person. He has 3 years of experience. And this is his work. Now let's write one function which will be"
+        },
+        {
+            "start": 1490.78,
+            "end": 1520.53,
+            "text": "of LLM means the one we will use for LLM call we will use it only for call we will call it askLLM what will we call it? askLLM in this we will pass two things one we will pass system prompt one we will pass user prompt that's it so what will happen is a general function will happen in this you can pass whatever you want do you understand? ok so first of all make a system message system message is equal oh man a sys message is equal to"
+        },
+        {
+            "start": 1520.66,
+            "end": 1549.7,
+            "text": "What did we write? role, it used to be system and content used to be system prompt. Very good thing. And one is user message. So see, we told autocomplete. If your autocomplete also tells you, then congratulations to you a lot. Okay. And let's make one message. Let's make one message in which we will give sys message and user message. Very good. See, you can understand it. Let's get its response. Response is equal to client.chat.completions.create model model. Absolutely right thing."
+        },
+        {
+            "start": 1549.7,
+            "end": 1579.12,
+            "text": "return answer. See how beautiful it is. So today's LLM is according to you. You pass system user in this and you will get the answer. Just pass whatever you want in this. Very good. Now what do we do? Let's start writing the steps one by one. So first we will write our step one. Resume extraction. What? Resume extract. Okay. We will pass the resume in this. Come on, don't pass it in that. Everyone will know. These two are called global variables. You understand, right?"
+        },
+        {
+            "start": 1579.12,
+            "end": 1610.13,
+            "text": "What do we call this resume and this JD? Global Variable. Meaning, whatever function you write below this, everyone will know what a resume is. Do you understand this? You must have read Global Variable somewhere. So let's go. You don't even need to pass this. Let's go. Step 1. Resume extract. What will be its work? Extract skills from resume. What will we do? We will make a system prompt tag. 1, 2, 3. Okay? Always take care of indentation. Okay? Let's go."
+        },
+        {
+            "start": 1610.13,
+            "end": 1650.58,
+            "text": "System prompt, what is this? Autoskill extracts. System prompt, 1, 2, 3. Okay, let's go. What is happening? It is bothering me. Won't it let me write? What is system prompt doing? Okay, let's see the syntax error later. If it happens, we will correct it. What will happen in system prompt? URA."
+        },
+        {
+            "start": 1650.58,
+            "end": 1680.64,
+            "text": "You are a professional HR assistant. Extract the skills from the candidates resume provided. Only return the skills, no other information or"
+        },
+        {
+            "start": 1680.64,
+            "end": 1708.45,
+            "text": "We will tell it that do not invent any skills by yourself. Is it a good thing? Okay. The system prompt is done. Now we will write in the user prompt that look at Rahul Sharma's user. And tell us what is Rahul Sharma's Aati. So what will we say in the user prompt? Extract the skills from this resume. And what will we pass in this?"
+        },
+        {
+            "start": 1708.45,
+            "end": 1736.29,
+            "text": "We will take the resume and pass it to Rahul Sharma. Is the user prompt done? Okay. Now what will we do? Return ask llm. In this, system prompt. Take this. What did system prompt say? No, there is no need to do it. It will happen by itself. Just pass the user prompt in this. Let's go. Return ask llm. So step 1 is over. What will step 1 tell you? It will extract it from the resume."
+        },
+        {
+            "start": 1736.29,
+            "end": 1765.73,
+            "text": "Exactly same, we will write for our JD as well. Exactly same, for whom will we write? We will write for JD, whose name will be step 2. And JD extract. JD, extract the skill from the job description provided. Is it over? Is it done? Only other skills? Okay. Extract the skill from this JD. And what will we give here? We will give JD. Is it over? We have written the second function too. We have written two functions. What was the third function? Match the skills. So let's write def."
+        },
+        {
+            "start": 1765.73,
+            "end": 1797.15,
+            "text": "Step 3. Match. Okay. What will we write in match? What will we write? We will pass candidate and JD. Now let's tell why we will pass. And let's write one more system prompt here. Let's write system prompt. You are a professional HR assistant. Yes. Compare the skills of candidate and the skills."
+        },
+        {
+            "start": 1797.15,
+            "end": 1828.67,
+            "text": "require in the JD and produce a final score between between 1 and 100 1 and 100 also produce a short verdict also produce a short verdict whether the candidate is a good fit for the role"
+        },
+        {
+            "start": 1828.67,
+            "end": 1860.26,
+            "text": "exactly what will you do? paste the user prompt also paste the user prompt now what will we say? now we will say compare and match the skills for jd we will say that this is your jd this is the jd variable that you had passed and candidate spelling mistake what will you do? it works"
+        },
+        {
+            "start": 1860.26,
+            "end": 1888.74,
+            "text": "It will work, it will bear the LLM spelling mistake. But you try to make it minimum. We will do a little, my typing is a bit wrong. Okay, no problem. After that, what will we call it? In today's LLM, we will pass both of them. Who will pass whom? System prompter, user prompter. Your step 3 is also completed. Is it correct that there is no problem so far? There is no problem. Now come, let's execute all three and see. So first of all, what will you have to execute? First of all,"
+        },
+        {
+            "start": 1888.74,
+            "end": 1919.36,
+            "text": "we have to extract the candidate's skill so first of all candidate is equal to step 1 step 1 resume extract ok after that jd is equal to step 3 score is equal to and here we will print score and whenever there is more than one llm call do one sleep import time and give a small sleep we will give sleep of 2 seconds here also we will give sleep of 2 seconds"
+        },
+        {
+            "start": 1919.36,
+            "end": 1964.4,
+            "text": "we don't need to give it here as well we think it will work, we don't see any error here let's see python that'sala ok, will it be from import? from time import sleep let's see what happened? hmmm now see, something is wrong, see something is wrong, right? ok, we wrote something wrong in the code, something is wrong now let's see what is wrong now let's see, we think it is a global variable, we don't understand it"
+        },
+        {
+            "start": 1964.78,
+            "end": 1993.84,
+            "text": "we think that global variable is not working now we will see how we can debug it suppose you are writing the code and it is not working in the company now we will see what is wrong in the step print step1 let's see what is going on let's clear it now see this is what we wanted to explain to you if you would have written a very big prompt then also it would have been wrong"
+        },
+        {
+            "start": 1993.84,
+            "end": 2021.38,
+            "text": "After that, where do we start checking? But we know that first of all, step 1 will be called. Let's start checking from here and see what is not working. Step 1 is working. System prompt is working. Let's see what is there. Okay. Okay. Now let's see if step 2 is working or not. Print. Step 2. Okay. Step 1. Something happened. Step 2 is also working. Step 2 is also working. Okay. Okay."
+        },
+        {
+            "start": 2021.38,
+            "end": 2051.02,
+            "text": "Now, let's compare the output of both. Step 3 must be working. You think that the error is coming in step 3. It is coming in step 3. Let's see. Okay, it worked. Step 3 worked. Okay. Step 3. Yes, it worked. I don't know. Okay, it didn't work. It is saying to provide a comparison and score, I'll need the actual job description."
+        },
+        {
+            "start": 2051.02,
+            "end": 2080.7,
+            "text": "And the candidate details. Okay, there is some problem with our prompt. What prompt have we given in step 3? What prompt have we written in step 3? That you are a professional. Compare the skills of the candidate and the skills required in the JD and produce a final score. Okay. Compare the skills. Okay. Now let's see what is the output of this. Let's print the candidate here."
+        },
+        {
+            "start": 2080.7,
+            "end": 2109.17,
+            "text": "What is this guy returning? What we have said that tell us his skill. So let's see what he is returning. Okay, it is in step 1 that there is no resume provided. He didn't understand resume. Okay, pass the resume to him. I thought global variable happens. Isn't there a global variable in Python? Okay, let's see. Let's see, let's work and see the resume. In step 1,"
+        },
+        {
+            "start": 2109.26,
+            "end": 2145.95,
+            "text": "Resume has been passed and in step 2 JD has been passed. Here is the content of the resume. Let's see, let's see. Then it won't run globally. Okay. Oh, he is saying again that it is not there. Step 1 has passed the resume. He doesn't understand. User resume system. User prompt. Extract the skills from this resume. He has already done the resume here. What will we pass here?"
+        },
+        {
+            "start": 2145.95,
+            "end": 2168.61,
+            "text": "user user user take a system message user message user prompt extract the skills from this resume"
+        },
+        {
+            "start": 2168.61,
+            "end": 2198.99,
+            "text": "F string has to be used in Python. That's why it wasn't reading. It wasn't taking the resume. You know, when we didn't use F, the user prompt was, extract the string from this resume and resume. Resume is not content. Only resume. In the form of string. Now it will read. Now it will read. Again, wherever you are using, write there. Where else is it being used? Here it is being used. See, everything will be fine. Now everything will be fine. See. I think. Oh, okay. It didn't save. It didn't save. It didn't save. It didn't save. It didn't save. It didn't save. It didn't save."
+        },
+        {
+            "start": 2199.66,
+            "end": 2231.9,
+            "text": "It's not saved. It's saved. Yes, see, it's done. It's working fine, right? It's working fine, yes. The output of step 2 hasn't come yet. Yes, see this. Now it's here. Let's read its output. Let's read its output from the internet. So, see, again, it was very important that we show you this debug live. Don't talk nonsense. It's like this, it's like that. Okay, let's go. First of all, it said that in step 1, this is its skill. Okay. Required skills in JD. There are such and such skills."
+        },
+        {
+            "start": 2231.9,
+            "end": 2260.78,
+            "text": "Python, FastAPI, Django, PostgreSQL, Docker. It should have been selected. Why didn't it happen? Let's see why it didn't happen. Let's go. Candidate skills. This is it. Matching skills. Python, FastAPI, Docker, REST API. In non-matching skills, Django, PostgreSQL, AWS, Git. Doesn't it know this? Doesn't this kid know Django? No, he doesn't know Django. And this kid knows PostgreSQL, AWS, Git."
+        },
+        {
+            "start": 2261.36,
+            "end": 2290.86,
+            "text": "Git does come. Where is the non-matching? There is no non-matching. So see, something is wrong. It is possible that we will try to do a little more of LLM. It is possible that the story that is being printed here and there is making a mistake in it. Let's do the JD one. Only do not invent any other skills by yourself. Let's tell it an output format."
+        },
+        {
+            "start": 2290.93,
+            "end": 2322.13,
+            "text": "Output format skills should be separated by commas. Just return comma separated skills. Do not return any other filler information."
+        },
+        {
+            "start": 2322.13,
+            "end": 2357.5,
+            "text": "So, I will give this to it. Here, where? In system prompt only. See this, in output format. Because we have read the output format. We want to use it. Let's see what it says. Yes, now we will print step 2 also. Let's print step 2 also. The jd is here. Print jd. Okay. Okay, okay, come. Now, I think there should be some change. Python, FastAPI, MySQL. Okay, very good, very good. Yes, now see, 60 has come. Very good."
+        },
+        {
+            "start": 2357.5,
+            "end": 2387.02,
+            "text": "Now let's see what he said. He did something. Compare the skills, select breakdown, Python. Both are match. Fast API is match. Django is in JD. Candidate doesn't have it. It is mismatch. PostgreSQL is mismatch. Candidate knows MySQL. PostgreSQL doesn't know. No problem. Docker. Docker is match. AWS is required but mismatch. Kid doesn't know it. REST API is match. And Git. Git is an additional skill. Kid knows it but not required."
+        },
+        {
+            "start": 2387.02,
+            "end": 2416.45,
+            "text": "Out of the 7 skills, 4 matches, 3 doesn't match but has an additional skill, Git. Scoring, did something, used your own algorithm. You can make your own algorithm if you want, as per your faith. Considering the candidate's additional skill, Git, which is valuable but not required, we might add a few points. So by doing this, it says that your final score is 60 and the verdict says that the candidate is a fair-fit, strong foundation. And whatever it is, it has it. So see this."
+        },
+        {
+            "start": 2416.45,
+            "end": 2428.5,
+            "text": "So in this whole exercise, you will understand why prompt chaining is required. Because it is not possible to debug this much if we send it all in one prompt. If you don't understand where it is wrong, then you will..."
+        },
+        {
+            "start": 2428.5,
+            "end": 2454.96,
+            "text": "Then you have to do it step by step. Here you can change function by function, prompt by prompt. Meaning, was there a mistake in the prompt of step 3? No, there was a mistake in the prompt of step 2. Who did you have to refine? The prompt of step 2 and step 1, not step 3. So this is called prompt chaining. So go and do it and try to implement it. If possible, make it more complex. If possible, add it to your resume project. Do whatever you want."
+        },
+        {
+            "start": 2454.96,
+            "end": 2458.83,
+            "text": "See you in the next lecture where we will explain one more project idea."
+        }
+    ]
+}

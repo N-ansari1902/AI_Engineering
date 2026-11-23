@@ -1,0 +1,239 @@
+{
+    "audio_file": "015 - Ep 14 _ Build Your First RAG SYSTEM_ _ Free AI Engineer Course _ 8 Weeks(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1198.213,
+    "segments": [
+        {
+            "start": 0.3,
+            "end": 25.54,
+            "text": "Hello guys, so see what happened in the last two days. When week 3 started, what was made? The intro of rag was made. The rag was complete. There was only one problem in this that the retrieval of the rag was very stupid. What used to happen? He used to search the exact keyword that if the age is available, then give it. Now the spelling of age is wrong. Your rag is ruined. What happened the next day? The next day we learned embedding that how a string is converted into an array. What is the benefit of that?"
+        },
+        {
+            "start": 25.54,
+            "end": 53.5,
+            "text": "2 strings means it is similar. It is not exact, but it is similar. So you will also know that its score is good. Today we will combine these two and make a complete rag. What does complete rag mean? We will use this embedding in the retrieval of the r in the rag. And the rest of the rag is running. After that, what will happen? In the rag intro, this context used to go to LLM. What used to go? This context used to go. What will go instead of this context?"
+        },
+        {
+            "start": 53.5,
+            "end": 82.66,
+            "text": "The information that is most similar to your knowledge base will go here and LLM will read it and give you the answer. So it is very simple. It is a work of copy paste. Come, we will tell you. First of all, come in week 3. Make a folder of day 13. Oh, I made a mistake. Okay. Don't give space in day 13. Make a folder of day 13 and keep it. Come here after doing CD in this. Establish your VNV. Okay. We will show you this once from the beginning. You must have forgotten a little. Okay, no problem."
+        },
+        {
+            "start": 82.66,
+            "end": 88.46,
+            "text": "Make your VENV. After that, enter your VENV like this. How?"
+        },
+        {
+            "start": 88.46,
+            "end": 114.37,
+            "text": "activate.ts1 and enter. Now what you have to do is import all the libraries that you want. So what do we want? We want all that. We want grok, python.env and we also want sentence transformer. For those who have come for the first time, you will not understand anything. First tell me, the whole air will be blown away, nothing will come. First see at least the week 3, okay? Why do we need sentence transformer? For embedding. Why do we need numpy? For array. Numpy is used in cosine similarity. So quickly add everything to yourself."
+        },
+        {
+            "start": 114.37,
+            "end": 141.01,
+            "text": "It will take some time as my internet is fast. If your internet is slow then it may take more time. So let it be. I am also taking more time. It is done. Make a code file. We will call it fullrack.py. What will we call it? Fullrack. End-to-end rack. It means there will be no doubt that the rack is working or not. It will work perfectly. So fullrack.py is made. Very good. Now start. First of all, copy all this. Let's import it here."
+        },
+        {
+            "start": 141.01,
+            "end": 169.07,
+            "text": "This is how you run the GROK model. To run the embedding, these two things are required. Copy these too. Now, first of all, let's make our embedding model. What is this? This is your model. Make the GROK model too. Give the name of the GROK model differently. Don't call both models. These two are different models. What is this model? This model is your embedding model. It is mini-LLM model. Let's name it GROK-LLM."
+        },
+        {
+            "start": 169.07,
+            "end": 191.04,
+            "text": "GROK model. Yes. GROK model. Your GROK model is made. Okay. What are you doing? GROK model. By doing this, okay. Very good. After that, what you have to do is, do your load env. And make your client. Do this too. Do this too. Do it here. Okay. Everything is done. Let's do one thing. Let's do it here."
+        },
+        {
+            "start": 191.04,
+            "end": 218.16,
+            "text": "Okay, now everything is set. Now let's make our knowledge base. Just like we made a knowledge base in rag intro. Similarly, we will make a knowledge base here too. In knowledge base, we will do the company's work. We will make documents. What will we make? Documents. So see, these are your documents. Read these documents. This is your knowledge base. What is written in it? This is the knowledge base of an office. Employee gets a 24-day holiday. And he can do work from home by doing this and that."
+        },
+        {
+            "start": 218.16,
+            "end": 240.53,
+            "text": "and you will get 3000 per month and so and so document is written here. Now what will we do? We will make the embedding of all the documents. Means we will make the array of all the documents. How will we make it? It is simple. By embedding the model. So what will we say? Document embeddings is equal to model.encode document. What will happen with this? There are 1, 2, 3, 4, 5, 6 lines in this document."
+        },
+        {
+            "start": 240.53,
+            "end": 267.98,
+            "text": "an array of every line has been made. What has been made of every line? An array has been made. Okay. After this, we need something to calculate the score. How similar is it? For that, we had already written cosine yesterday. We have to pick cosine as it is and copy it here. We have to pick cosine as it is and copy it here. Okay. Now, let's see what will happen. The array of all the documents has been made. The array of all the documents has been made. It means 6 types of arrays have been made. Now, you will get a query. You have to make an array of your query as well."
+        },
+        {
+            "start": 267.98,
+            "end": 297.38,
+            "text": "You will have to make an area of your query only then you will be able to compare. So what we do is, we write our query down here. We write our query. Now see, we will write query interesting. Look at this. What is the query? How much vacation do I get? Now think of a thing. Vacation. Vacation means holiday. Now after reading these 5 lines, what do you understand about this answer? How much vacation? So we understand that employees receive 24 days of paid leave per year. So how much vacation did you get?"
+        },
+        {
+            "start": 297.38,
+            "end": 325.49,
+            "text": "24 vacations. But, is vacation as a keyword in your knowledge base? No, it is not. So, if we would have run this RAC program, would it have worked? No, it wouldn't have. Because vacation is not written anywhere in your knowledge base. It is written in a little mold that paid leave. Paid leave is vacation only, right? So, you and I are understanding that it is 24 days. How will the computer understand that it is 24 days? It has to find vacation. Vacation is not available anywhere. What will we do for this?"
+        },
+        {
+            "start": 325.52,
+            "end": 353.18,
+            "text": "First of all, we will make an embedding of our query. How will we make an embedding of query? It is simple. How will we make an embedding of query? It has become simple. Let's make an embedding of query and show you. Let's make an actual query embedding. Q embedding. Q embedding is equal to model.encode query. Now an array of your query has also been made. What is its name? Q embedding. Now see, you have a lot of arrays. All the different arrays of knowledge base, also an array of query."
+        },
+        {
+            "start": 353.18,
+            "end": 376.58,
+            "text": "Now, if we start scoring the array of this query with the array of every document, and if we remove the line of the highest score of the document line, then it will become your context. Like what used to happen in rag intro, you used to match your query with every line. Where it used to match, it used to become your context. What we will do here is,"
+        },
+        {
+            "start": 376.58,
+            "end": 402.83,
+            "text": "that we will match our query array with every document array which is written in document embeddings. Whoever has the highest score will be our context. So what do we do for this? We write a function for this. What do we do for this? We write a function. What will be the name of this function? Definition retrieve. Definition retrieve. What is the spelling of retrieve? Retrieve. Yes. What will we pass in this?"
+        },
+        {
+            "start": 402.83,
+            "end": 431.06,
+            "text": "Q embedding. What will we pass? Q embedding. Okay. What is the work of this? Match everyone from everywhere and return the highest score. We do one thing that we make a list named scores. What do we make? We make a list named scores. After that, we will see what we will do. For, for, I in, for I and, document, document in, document embeddings. Yes."
+        },
+        {
+            "start": 431.06,
+            "end": 459.42,
+            "text": "Look at this. What is happening here? For i and document embedding in, document embedding. It has all the arrays. They are going one by one to every array. Now, what is your first task? Your first task is to get the score. What is your first task? To get the score. How will you get the score? With cosine similarity. What is the name of this function? Cosine similarity. Yes. What does cosine similarity need? It needs two arrays. Which two arrays will we pass in this? First, we will pass our Q embedding. Our Q embedding, which is the array of your query."
+        },
+        {
+            "start": 459.42,
+            "end": 487.09,
+            "text": "We will pass that. What else will we pass? We will pass your document embedding. What will we pass? Document embedding. Now in this score, any score will come. 0.1, 0.4, we have told you. 1 means highest match. Minus means lowest match. Anything will come. What will we do? We will append this in scores. Not only the score, but also the document. We will tell you why. See, we will tell you why. We have embedded the score. We have also embedded the document. We have also embedded the document."
+        },
+        {
+            "start": 487.09,
+            "end": 506.7,
+            "text": "What happened with this is that your scores, what came in this? Such things came in this. In this, 0.4 score came. Of which document? Of this document. After that, 0.2 score came. Of which document? Of this document. After that, what will we do? We will sort this score."
+        },
+        {
+            "start": 506.7,
+            "end": 536.02,
+            "text": "we will sort this score. We will sort this score and we will do reverse is equal to true. Reverse is equal to true. What will happen with this? This whole score will be sorted according to the score. And the one whose score is the largest will go to the top. And what will we do? We will simply return scores of 0. What will we simply return? Scores of 0. Meaning, the highest score of any line, it will return something like its score is 0.9."
+        },
+        {
+            "start": 536.02,
+            "end": 563.79,
+            "text": "document line will return any one line. This will return it. Now let's use this. Now we will remove context is equal to context is equal to we will call this. But it returns two things. First it will return score and then it will return line. So what we will do is we will take both things somewhere. We will do score"
+        },
+        {
+            "start": 563.79,
+            "end": 592.54,
+            "text": "context is equal to score context is equal to retrieve call and we will pass this thing in it. Which thing? Our queue embedding. Our queue embedding. Now see. Now your thing must have come here. We will print these two and show you. We will print these two and show you. And we will run this. We will run this. See what will happen. What is your query? How much vacation do I get? According to you and me, which line is matching the most? This line. 24 days of paid leave."
+        },
+        {
+            "start": 592.54,
+            "end": 620.46,
+            "text": "We haven't told it anything. Let's see if the embedding works or not and if it finds out by itself or not. It will find out that the work is done. It will pass its LLM if this work is done. So let it go, it takes some time. This transformer takes some time. Let it go, let it go, let it go. So till now we are hoping that you have understood everything. The hard thing is not written. Everything is going on here and there. So just the retrieve function to find the context."
+        },
+        {
+            "start": 620.46,
+            "end": 652.34,
+            "text": "We have changed that. We will not match the keyword. We will match it by removing the score from embedding. And we will do the highest score. What happened? IDocument. What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What? What?"
+        },
+        {
+            "start": 652.53,
+            "end": 683.73,
+            "text": "Enumerate it. So what does i mean by this? i is its index and document is its actual line. Because we both need it. That's why we are doing this. If we didn't do it, it would have been done. Okay, if we didn't do it, it would have been done. We think. Wait. If we didn't do it, it would have been done. Wait. Score is equal to cosine similarity. We have passed both. After that, in scores.append, what happened? Score document. Okay, okay, okay. We have done this. Right?"
+        },
+        {
+            "start": 685.33,
+            "end": 727.39,
+            "text": "Do this. Document. Document and I. Now it works. Score, document, I. Score, document, I. Did it come or not? I printed the same thing. Documents, I. Documents. Okay, okay, okay. Documents, I. What do we need? We need both context and score. Okay, let's see. Look at this. It's here."
+        },
+        {
+            "start": 727.39,
+            "end": 754.24,
+            "text": "What is its score? 0.43 and employees received for 24 days. Where did this come from? This is the context. What does embedding think? Which line is the most similar to your query? This line. So embedding is working. Now write your LLM. Now write your simple LLM. See, this LLM function was written. Pick it up as it is and copy paste it. Pick it up as it is and copy paste it up here. See this."
+        },
+        {
+            "start": 754.24,
+            "end": 770.83,
+            "text": "Now there is a change. It was taking out the context from retrieve info function. But we have already taken out the context. Pass this context. And remove this line. The game is over. Now what will we do?"
+        },
+        {
+            "start": 770.83,
+            "end": 797.52,
+            "text": "We will not print these two. We will take out our answer. Ask LLM. Ask LLM will pass a query. Not query embedding. Query embedding was passed for that. Query. Simple query. And we will pass your context. And we will print answer. Now see what it does. Now I think. Oh, one mistake happened. One mistake happened. One mistake happened. See. Model is used in Ask LLM. Our model's name is Grok model. Our model's name is not Sif model. Now it should go. See."
+        },
+        {
+            "start": 799.31,
+            "end": 828.32,
+            "text": "I think it should work. There is only one change in DEF LLM that we are sending the context from embedding. That retrieve info is not happening. We have already retrieved it with the help of embedding. We are not doing it with keyword matching. Look at this. You received 24 days of paid leave. Where did this come from? It came from LLM. Who did it come from? From LLM. How did LLM find out which line is the context? From embedding. How did embedding find out? By taking out the score of every error. So this is a complete rag system. Any rag system"
+        },
+        {
+            "start": 828.32,
+            "end": 852.96,
+            "text": "At its core, what happens? Retrieval. What does retrieval mean? To extract the best data from your knowledge base. Use of embedding. Augmented generation. To read the context that has been retrieved. Whose job is it to read it and answer it? LLM's. That's why it is called RAG. Now. Now the thing is that this is RAG. But when someone says RAG, then definitely say VectorDB. Now what is VectorDB?"
+        },
+        {
+            "start": 852.96,
+            "end": 882.99,
+            "text": "This is what rag is. There will be no change in rag. Now when we made an account in quadrant yesterday. Now here you have 6 lines. We will show you one more thing. Here you have 6 lines and you are making an array of 6 lines. We think that if we do one more thing. Size is not allowed."
+        },
+        {
+            "start": 882.99,
+            "end": 912.27,
+            "text": "What does size mean? It's not slice, it's sizeof. What does size mean in Python? Let's find out what size means in Python. Let me check. No, not this. We need the size of the object, not the length of the array."
+        },
+        {
+            "start": 912.27,
+            "end": 943.41,
+            "text": "sys.getsizeof. Okay. Let's do this. sys.getsizeof. We want to show you something. That's why we are adding it. Okay. What is this? sys.getsizeof. Object of. Object. getsizeof. x. Okay. In this it is like this. x. In this we will pass our document embedding. Pass document embedding in this. This whole thing."
+        },
+        {
+            "start": 943.41,
+            "end": 975.44,
+            "text": "Empty it and write it in your print statement. Now it should work. Let's do import sys. It will work. I just want to show you one thing. I want to tell you what is the importance of vector db. You won't understand because the rack is done. The rack is finished. This is what the rack is. But why vector db? Why do we have to do this? Let's just run it like this. Look at this. 7808. What is 7808? It is bytes. What is 780? It is bytes. Now look. How many lines did you have?"
+        },
+        {
+            "start": 975.44,
+            "end": 1001.95,
+            "text": "was the total knowledge base of 6 lines. To store that, in this document embedding, for those 6 arrays, how much did you get? 7808 means 7 KB. Means you got a space of 7 KB. Now tell me one thing, does any company have a knowledge base of only 6 lines? No, there is no knowledge base of 6 lines in any line. Assume this line is more than 6, how much will it be?"
+        },
+        {
+            "start": 1001.95,
+            "end": 1024.38,
+            "text": "6 lakh line which is very small. It is not big. You think it is 6 lakh. No. A lot of PDF will be easily 6 lakh line. Now do one thing. This 7 KB is multiplied by 1 lakh. Because size has increased by 1 lakh. So this will also automatically increase by 1 lakh. How much? This is your 7 KB multiplied by"
+        },
+        {
+            "start": 1024.38,
+            "end": 1049.54,
+            "text": "10 to the power 5 into 10 to the power 5. 1 lakh means 10 to the power 5. What does kb mean? 10 to the power 3 bytes. Add both. How much is it? 7 into 10 to the power 8 bytes. That means 70 MB. So your embedding size was 70 MB from 7 kb. If you increase one more line number of total..."
+        },
+        {
+            "start": 1049.54,
+            "end": 1073.22,
+            "text": "For example, now this transformer is being trained in a big company. In that 600,000 line, how much will it be? It will be 700 MB. Increase it one more time. 6 crore line, how much will it be? It will be 7 GB. This means that to run this program, you need 7 GB of memory. How much total RAM is available in your laptop?"
+        },
+        {
+            "start": 1073.22,
+            "end": 1094.34,
+            "text": "8 GB. So will this work? Is this thing scalable? No. This system only works when you are dealing with a very limited knowledge base. So this happens. So this happens. Vector DB is a database of these vectors. Vector DB means vector database. What does vector DB mean? That all the vectors"
+        },
+        {
+            "start": 1094.34,
+            "end": 1123.63,
+            "text": "He will efficiently store them in one place in the database. You can store a lot of data there. And this is the searching. How did we do this searching? Which one has the highest score? We took out the score of each line one by one. We took out the score of each line and scored it. And then sorted it. Do you think this is scalable? This is a linear method, right? If there were 6 lines, then you took out the score of each line. There will be 60 lakh lines. So what will you do on every LLM? You will take out the score of 60 lakh."
+        },
+        {
+            "start": 1123.63,
+            "end": 1138.38,
+            "text": "No, this is not scalable. VectorDB solves this too. This searching, which line matches the best, VectorDB solves this too. Now you understand what the two problems are. The biggest problem is space. No, I don't have a 7GB RAM. Okay."
+        },
+        {
+            "start": 1138.38,
+            "end": 1162.29,
+            "text": "And searching, for every query, we will get 600,000 scores. Now tell me one thing, it took time for this program to run. You see, it took 10 seconds. If you do 600,000 into 10 seconds, then for every query, the program will be running for 3-4 hours. Will the person run it? Will the person get trapped in this that how many scores he got, he will keep looking at it. VectorDB solves these two problems. That we will see tomorrow, what happens with quadrant. Till then, you make all this."
+        },
+        {
+            "start": 1162.29,
+            "end": 1191.6,
+            "text": "Deploy it, experiment with it, try typing different queries to see if it works or not, how much score does it get, try typing a completely different query to see if the score is less or not, and do all this work. You can also put a threshold in it. Suppose you asked a completely useless query, but according to this program, you will get at least one line because you are giving the highest line. It is possible that the highest matching line is also in minus. So put a threshold that if the minus score is coming, then this thing is not available in our knowledge base."
+        },
+        {
+            "start": 1191.6,
+            "end": 1198.21,
+            "text": "We don't have to give an answer. We have to pass a none in the context. So these are all small things. Try it. Let's meet tomorrow. Tomorrow we will do quadrant."
+        }
+    ]
+}

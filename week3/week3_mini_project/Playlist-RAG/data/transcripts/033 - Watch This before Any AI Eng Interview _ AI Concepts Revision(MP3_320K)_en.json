@@ -1,0 +1,399 @@
+{
+    "audio_file": "033 - Watch This before Any AI Eng Interview _ AI Concepts Revision(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1796.149,
+    "segments": [
+        {
+            "start": 0.37,
+            "end": 29.9,
+            "text": "Before giving any AI engineering interview, watch this video once. Let's do a full revision in half an hour. We have already read all this in this AI series. So those who have read it, your revision will be done. Those who have not read it, please read it and join your hands. Let's just watch the revision video. We don't watch the main video. So this revision will be very important. Even if you have an interview tomorrow, you don't have to do anything. We will not make you code in this. Put on earphones. Keep it on YouTube side. Lie down on the pillow and listen to what we are going to say. Let's start. We don't waste much time."
+        },
+        {
+            "start": 29.9,
+            "end": 48.91,
+            "text": "Let's start quickly. First of all, what is LLM? LLM means Large Language Model. LLM is nothing. We give a lot of data to LLM and it reads your sentence and predicts your next thing. If you ask what is a dog, then LLM predicts what should come after what is a dog."
+        },
+        {
+            "start": 48.91,
+            "end": 78.74,
+            "text": "When someone asks on the internet what is a dog, someone will say dog is an animal. So LLM predicts that it can be an answer. LLM is not a truth machine. LLM doesn't know the truth and lies. LLM predicts. What is the probability of 2 plus 2 is 4? It is 90%. What is the probability of 30 plus 50 is 80? It is 90%. So LLM always gives you a predicted answer. That's why the more you train it, the better it will predict."
+        },
+        {
+            "start": 78.74,
+            "end": 93.78,
+            "text": "after that what we did? first LLM call plus more so what we did for first LLM call? we used grok's LLM and we called it and saw the syntax of request. something like that that you call LLM and automatically"
+        },
+        {
+            "start": 93.78,
+            "end": 120.14,
+            "text": "In the message, just like you write prompts in chat GPT, the same way you used to give it a prompt. So you used to get the answer from there. You could also control this answer that how big we want the answer, how small we want the answer, we want the answer within 50 words or we want the answer in 550 words. You could control all of that here. After that, what came? Roles. So when you send a message to any LLM, there used to be a role for the message. One role is user role. The prompt you are sending is your user role."
+        },
+        {
+            "start": 120.14,
+            "end": 142.22,
+            "text": "One is system role. In system role, you used to tell LLM in the beginning what you are, who you are, what you have to do. Which you want LLM to remember in the whole conversation. For example, if you are telling LLM to take an HR interview, then you used to tell him in system role that listen, you will act like an experienced HR. Not just this time."
+        },
+        {
+            "start": 142.22,
+            "end": 156.7,
+            "text": "till the time we continue this conversation you will act like a senior interviewer and you will talk to us in the same way you will not talk to us in the opposite way so that was the system and one more thing was assistant prompt whenever you send a message to LLM"
+        },
+        {
+            "start": 156.7,
+            "end": 186.26,
+            "text": "If you send one message to LLM, the answer will come from there. But if you send another message to LLM, which is dependent on it, then LLM will have to remember it completely. This is called an assistant prompt. For example, you ask what is a dog? You ask first, what is a dog? So, it will tell you that dog is an animal. Now, you ask a similar question to it. You say, name one famous dog. These two questions are related. These two questions are not independent. You ask someone, what is time?"
+        },
+        {
+            "start": 186.26,
+            "end": 192.59,
+            "text": "Sorry, you ask someone what is today's date? They say it is 26th October. Now you say, okay, what happened on this day?"
+        },
+        {
+            "start": 192.59,
+            "end": 217.39,
+            "text": "What day was it? On 26th October. So, he will have to remember it. If you randomly ask on the road of some place, what happened on this day? Then you will ask, what day are you talking about? But if the conversation is over, you have asked what is today's date? 26th October. What happened on this day? Something happened on this day. On this day, Pratyush Bhai had made a video of revision, historical. So, he will have to remember the whole conversation. This is called context. You must have heard that,"
+        },
+        {
+            "start": 217.46,
+            "end": 246.98,
+            "text": "Opus 5.5's context window is of 1 million which means you can remember that conversation up to 1 million tokens. Sometimes it will happen that when you make the conversation very long then it will start forgetting the back end. You must have noticed this. So what do we call this? We call this roles. System role means in the beginning tell the LLM who you are. User means the one you are sending the prompt to. Assistant means the one who is remembering the previous message and is giving himself that these are the first things that have happened. That is called assistant."
+        },
+        {
+            "start": 246.98,
+            "end": 274.43,
+            "text": "The second one was temperature. LLM's answer is unpredictable. If you keep the temperature at 0, you will get a normal answer. If you keep it at 1 or 2, you will get an unpredictable answer. For example, we suggested the name of a restaurant. Temperature is equal to 0, it will suggest a normal name. Sing Dhaba."
+        },
+        {
+            "start": 274.43,
+            "end": 293.36,
+            "text": "Khan Dhaba, Mahesh Dhaba, something like that. When we did T is equal to 1, 2, then we suggested a name called Ataranga. Take Zomato. Zomato is so Ataranga. Does anyone know that Zomato is a restaurant? No one knows. So Zomato is an Ataranga name. How will it come? By increasing the temperature. So when you want us to..."
+        },
+        {
+            "start": 293.36,
+            "end": 306.91,
+            "text": "If you get some weird answers, Introduce randomness in the answer. You want something unpredictable. You don't want something that is in the main. You want something different. You want something different. Then you increase the temperature. If you think that no."
+        },
+        {
+            "start": 306.91,
+            "end": 330.16,
+            "text": "What is absolutely right, what is absolutely normal, that is what we need. For example, we took one more example. We are making an AI agent for a doctor. He has to write a medicine. Now creativity is not required to write a medicine. Instead of paracetamol, you told him crocin, then the child will get sick. Whatever is written there, whatever is understandable, the most normal answer has to be given. So there we used to keep the temperature zero."
+        },
+        {
+            "start": 330.19,
+            "end": 358.13,
+            "text": "what is tokens? tokens again you talk about LLM in english or in hindi or in human language now in english you write word i am a boy 4 words LLM doesn't understand 4 words LLM understands token what is token? what is token? what is token? what is token? what is token? what is token? what is token? what is token? what is token?"
+        },
+        {
+            "start": 358.13,
+            "end": 379.33,
+            "text": "One token will be PRAT and one token will be USH. Generally, it is said that 3 by 4th word is equal to 1 token. You can consider token as a symbol for LLM because at the end, LLM understands numbers. What is LLM? It is a computer, right? Chat, GPT and Cloud. It is not a human, right?"
+        },
+        {
+            "start": 379.33,
+            "end": 406.83,
+            "text": "Now speak English, that is a good thing. But at the end, he will have to convert English into number and finally number into binary. It is written in his mathematics algorithm. To convert this, he first converts your text into what? He converts it into token. Token is then converted into number. We talked about embeddings and all. So what does token mean? It converts a word or a sentence or a prompt"
+        },
+        {
+            "start": 406.83,
+            "end": 429.62,
+            "text": "is broken into many tokens. This token can be of 3 letters, this token can be of 5 letters. Generally, what is it? 3 by 4th of a word is equal to 1 token. This is generally considered. It can be different too. Okay. After that, what did we see? Pydantic plus JSON. Now, when you ask LLM questions in English, then he gives you the answer in English in the paragraph."
+        },
+        {
+            "start": 429.62,
+            "end": 459.54,
+            "text": "For example, if you write an essay on the cow, it will give you money. But if you are writing a program, if you are writing a program, if you are analyzing a child's resume, you want my answer to be in JSON format. What is JSON format? JSON format is a dictionary of key value pairs. For example, if my resume is being analyzed, then if you convert that resume to JSON, then it will look like this. Name Pratyush. What will it look like?"
+        },
+        {
+            "start": 459.54,
+            "end": 486.54,
+            "text": "Pratyush. Occupation. Software engineer. 2. Experience. 3 years. By doing this, what is called? It is called JSON format. One is key and one is value. And there are many like this. This whole format was called JSON format. But why was JSON format needed? Because if your LLM output, if your LLM output, if someone is reading human,"
+        },
+        {
+            "start": 486.54,
+            "end": 501.01,
+            "text": "then it is fine, human can also read English and human can also read paragraphs but if your LLM output is reading some other code file for example you have written another Python code or Java code or C++ code"
+        },
+        {
+            "start": 501.01,
+            "end": 525.42,
+            "text": "who is reading it, then it will be more beneficial and more accurate for him to return it in JSON. Why are we saying this? For example, if you analyze the resume and a court has to find out what is the experience of this person, then for this it may be possible that if you have returned in paragraph that Pratyush is a very good software engineer, he is working in Akamai, he has an experience of three years, etc. etc. etc."
+        },
+        {
+            "start": 525.42,
+            "end": 554.85,
+            "text": "then that code will have to find the experience and then it will have to extract what is the experience here and there. This is a big software challenge in itself. That's why instead of this, the important things that we have extracted, we give them in JSON so that the code can understand. If the code now has to find out what is its experience, then it will directly fetch JSON.fetch or something and fetch the experience. It will get 3 answers directly because it is stored in JSON format. That's why JSON is used very widely. Okay?"
+        },
+        {
+            "start": 554.85,
+            "end": 581.49,
+            "text": "Next was prompt engineering. This was a very fake work. What does prompt engineering mean? When you are explaining something to LLM, then explain it in detail. What was in it? There were six steps. When we talk about any perfect prompt, there are six steps in it. There were a lot of things in it. What is your requirement? In which format do you want the answer? You are giving an example answer to it."
+        },
+        {
+            "start": 581.49,
+            "end": 610.8,
+            "text": "In failure cases, we have seen that if you write these 5-6 things in your prompt, then your prompt becomes full proof. You will get almost perfect answers in every case. But if you don't write your prompt properly, if you have written anything that you got a bug and you want to solve this problem, then no. If you are writing a research paper and you want to write a research paper, then this is a cheap prompt. You will have to tell them that we are writing this research paper in IEEE. Write according to that format."
+        },
+        {
+            "start": 610.8,
+            "end": 635.97,
+            "text": "Look, this is the example research paper. If you don't understand anything, then do this. Etc. Etc. Etc. The better you explain LLM, the better LLM will answer you. Like we are your teachers, the simpler and the more detailed you tell things, the better you will tell in the interview. So if you don't ask properly from LLM, then you won't get the answer properly. Whose core was this? Prompt engineering. Okay."
+        },
+        {
+            "start": 635.97,
+            "end": 663.18,
+            "text": "In React Intro, AI agent also comes. What was this? React intro or AI agent is the same thing. It means reasoning and action. What does AI agent mean? Whenever you give some tools to an LLM, it is called an AI agent. What is called AI agent? This is not rocket science. What is the use of LLM? LLM can't do anything. LLM can only answer your questions. That's all."
+        },
+        {
+            "start": 663.18,
+            "end": 686.53,
+            "text": "But when you give NLM access to tools, tools can be anything. Calculator is a tool, flight booking is a tool, API access is a tool, code editor is a tool, everything is a tool. NLM's work is just English in and English out. Whatever you are doing in, you are getting out. If you give NLM access to tools, then its capability increases. For example,"
+        },
+        {
+            "start": 686.53,
+            "end": 716.08,
+            "text": "If you want to book a flight, you will not give access to the tools. So if you ask LLM what is the flight from Delhi to Mumbai, then he can tell you that yes, this is the flight from Delhi to Mumbai. But if you give LLM access to Google search, we have seen the Tavoli web search, then give access to it, give access to the calculator, give access to your bank account, that my bank account has 20,000 rupees. You give LLM access to Paytm's flight booking API. Now what can he do? Now as soon as you say that book a flight from Delhi to Mumbai,"
+        },
+        {
+            "start": 716.08,
+            "end": 739.9,
+            "text": "search how much is the flight, see how much is your bank account, do some calculation using calculator, go to Paytm API, do payment and book your flight. So agent's job is to solve the task completely. LLM's job is to generate output on input. This is React or AI agent. AI agent is nothing but LLM which has access to certain tools. These tools are very simple."
+        },
+        {
+            "start": 739.9,
+            "end": 748.69,
+            "text": "It can be very complex. This tool can be 1, this tool can be 5, this tool can be 10, even 10,000. It depends on you how complex system you make. Okay?"
+        },
+        {
+            "start": 748.69,
+            "end": 778.24,
+            "text": "Next is streaming. When you ask chat GPT the answer starts generating line by line. This is called streaming. For example, if you ask chat GPT to write an essay of 500 pages. Now this is a very big essay. So chat GPT can do two things. Either he starts writing 500 pages. It will take time to write. Generation also takes time. It takes only one second."
+        },
+        {
+            "start": 778.24,
+            "end": 790.96,
+            "text": "ChatGPT could have done two things. Write a full 500 pages and give it to you instantly. What will be the problem in this? Your waiting time will increase. What will increase? Waiting time and idle waiting time. What will increase? Idle waiting time."
+        },
+        {
+            "start": 790.96,
+            "end": 816.72,
+            "text": "People don't like idle waiting time. For example, it takes 10 seconds to write 500 pages in ChatGPT. What will you do in that 10 seconds? You will get irritated. This is what happens at the airport. Those who have gone to the airport, you will notice that when you get off the flight, the walk from your terminal to the luggage area is very long. There is no need to make it long. This is not an operational reason. No."
+        },
+        {
+            "start": 816.72,
+            "end": 840.24,
+            "text": "Earlier, when people used to get down, the luggage belt used to be there. So, people used to get down and immediately move forward on the luggage belt. But it takes time to get down. So, what happened earlier? People are standing there for 8-10 minutes and making noise. And they write in the feedback that it's a very dirty and slow airport. So, the airport person thought that it's good to work. People don't like idle waiting time. They don't like to stand in one place."
+        },
+        {
+            "start": 840.24,
+            "end": 849.65,
+            "text": "Do one thing, from their terminal, make the walk of the luggage belt of 10 minutes. If you walk for 10 minutes, then the luggage belt will come."
+        },
+        {
+            "start": 849.65,
+            "end": 878.22,
+            "text": "Now what happened? People got down at the terminal, walked for 10 minutes and reached the luggage bed. They reached there in 10 minutes. You didn't have to wait. Now what's the feedback? It's a very good airport. It's a very beautiful airport. We didn't see such a good and convincing airport anywhere. The work is very efficient. We are very happy. Jai Shri Ram. What happened? The time to get the luggage was reduced. No, the luggage used to get down in 8 minutes. It's still getting down in 8 minutes. The time increased. We didn't have to wait. We didn't have to idle waiting."
+        },
+        {
+            "start": 878.22,
+            "end": 906.43,
+            "text": "If it works, that's fine. That's why ChatGPT doesn't make you wait to read 500 pages. As soon as you write a page, it will give you a lot of time to read it. That's what you see, it generates a lot of time. It keeps your mind busy. It generates a lot of time to read a lot of things. It's fun. It takes as much time as 500 pages. But now, if there is one page, give it. If there is another page, give it. Don't wait. We will give it when it reaches 500 pages. This is streaming. Okay?"
+        },
+        {
+            "start": 906.43,
+            "end": 923.78,
+            "text": "Next is RAG which is very important. We have read it a lot. What is RAG? Retrieval Automation Generation. Why did we need RAG? Because ChatGPT is trained on internet data. Now you are working in Amazon. If there is a bug in Amazon,"
+        },
+        {
+            "start": 923.78,
+            "end": 953.07,
+            "text": "If you ask ChatGPT how to solve this bug of Amazon, ChatGPT does not know because it is an internal document of Amazon. If you work in a company and you say that today I had a fight with a person, see the policy of HR and tell me what will happen? ChatGPT will not be able to answer this. It will also give a wrong answer. Why? Because your company's HR policy is not trained on ChatGPT. It means that ChatGPT does not have access to it. To solve this, we have to use our internal documents or our knowledge base, which is called knowledge base."
+        },
+        {
+            "start": 953.07,
+            "end": 957.49,
+            "text": "You can train your model on this and ask him about it. He will say that it is very good."
+        },
+        {
+            "start": 957.49,
+            "end": 985.66,
+            "text": "So what was there for that? First of all, you make your knowledge base. This knowledge base can be anything. This knowledge base can be code, documentation, guide, pdf, word, anything can be done. Okay. After that, knowledge base is very big. Each pdf is of 2 MB. You have 10 lakh pdf. From where will the knowledge base be stored? So what happened? Knowledge base is converted into vectors. Vector means array. Array means"
+        },
+        {
+            "start": 985.66,
+            "end": 1005.71,
+            "text": "I am a boy. Assume this is your string. Convert this into an array which has a lot of parameters. We had talked about this in detail. Once we have a lot of such vectors, we take them and push them into a vector database. What did we study? How to push them into a quadrant. It is a very good thing. Once it is done,"
+        },
+        {
+            "start": 1005.71,
+            "end": 1035.07,
+            "text": "Now, when LLM will get a query, what will LLM do? What will Quadrant do? Quadrant will say, listen, the vectors related to this query, the arrays related to this query, give them to us. Do one thing, give us top 3. For example, you ask that we are having a stomach ache, we will not go to office, will the money be deducted? So, he will ask, okay, what knowledge do I have similar to this? Someone will say similar to this, this is knowledge of 5 pages. Okay? Give that knowledge of 5 pages to LLM. Now, LLM will read that knowledge of 5 pages and give you the answer."
+        },
+        {
+            "start": 1035.07,
+            "end": 1055.81,
+            "text": "So what is the whole process? Retrieval, Augmented, Generation. Make your knowledge base and convert it into a vector. Push everyone into a vector database like Quadrant, Pinecone. When you get a query, first convert the query into a vector. Now see what knowledge do I get from this query? You will get to know the top 10 knowledge."
+        },
+        {
+            "start": 1055.81,
+            "end": 1084.93,
+            "text": "10 lines, 10 pages, 10 code files. Now, the 10 pages you have pulled, give it to LLM. LLM will read it and give you the answer. This is what happens. This is RAG. Did you understand? If there was no RAG, then what would have happened? Knowledge base can't be uploaded in the entire ChatGPT. There is a limit of ChatGPT. You must have seen that please upload files less than 10 MB. You made the knowledge base of 20 GB. From where will it read the ChatGPT? It will end up doing that. That's why RAG was needed. Next, RAG evaluation. RAG was made."
+        },
+        {
+            "start": 1084.93,
+            "end": 1092.0,
+            "text": "How do you evaluate whether it is working or not? In this, we saw that there are failure points. The first failure point is that your knowledge base is wrong."
+        },
+        {
+            "start": 1092.0,
+            "end": 1116.56,
+            "text": "The first failure is that your knowledge base is wrong. The second failure point is that your retrieval is wrong. This means that you are not getting the same knowledge from the query. The query was of stomach pain and the knowledge was of headache. This is wrong. It should have been of stomach pain. This is wrong. The third failure point is that LLM is giving wrong information even after reading the correct knowledge."
+        },
+        {
+            "start": 1116.56,
+            "end": 1133.55,
+            "text": "and giving wrong information by reading the right retrieval. It is written there that you have to eat combiflam in headache. LLM said that you have to eat dholo. It is wrong. So, there can be three points of failure. How do we know? From golden data set. When you make your rag system,"
+        },
+        {
+            "start": 1133.55,
+            "end": 1152.8,
+            "text": "So you write query or test cases for yourself that we will ask what is the medicine for headache? Now what should happen in this? First of all, there should be information related to headache. Retrieval should work properly. After that, it should get the right answer. After that, you run it and see. Those who get it wrong, you see where the failure is."
+        },
+        {
+            "start": 1152.8,
+            "end": 1180.35,
+            "text": "Is there a failure in knowledge base? Is there a failure in retrieval from Quadrant Vector DB? Is it the fault of LLM that it is not giving the correct answer after reading? Whatever you find out, you go and fix it. Okay. Then what happened? Langraph. Langraph is nothing. Langraph is a graph type of data structure. Data structure, right? Consider it a system, a framework. When we make an AI agent, what did we tell you 5 minutes ago? AI agent means LLM and tools. Okay."
+        },
+        {
+            "start": 1180.35,
+            "end": 1208.5,
+            "text": "Now when there is one LLM and one tool, then it is very good. You make it, the tool will be called immediately. Now suppose there is one LLM and 20,000 tools. How will we make it? We will keep writing a code and we will die while doing it. From where will we die? Which tool will be called? What will happen from where? I don't know. There is no sense. What does Langraph do? Langraph gives you a state, gives you a note, gives you edges. What does this mean?"
+        },
+        {
+            "start": 1208.5,
+            "end": 1233.09,
+            "text": "State is a shared whiteboard. The whole system can see that whiteboard. What is nodes? Nodes means every tool becomes a node. What is edges? You should call that tool after this tool. What did we make for Langraph? We made an AI agent for the restaurant in great detail. We wrote the system architecture and quickly made it from Langraph. If Langraph was not there, there would have been a lot of problems."
+        },
+        {
+            "start": 1233.09,
+            "end": 1256.93,
+            "text": "It is not that you can't do anything without Langraph. Whatever work can be done in Langraph, whatever agentic system can be done in Langraph, that can also be done without Langraph. But there is convenience in Langraph. It becomes easy to write. So if you have forgotten Langraph, then go and see. Then what happened? MCP, Model Context Protocol, what happened to this? I had explained to you in this video. No one has explained MCP in an easier way. Now what used to happen?"
+        },
+        {
+            "start": 1256.93,
+            "end": 1285.28,
+            "text": "Now he will use LLM tools. For example, there is Claude. Now Claude has to use the Excel tool. He uses the web search tool. For example, there is a web search company, Taveli. He took out his tool. Tool means Python function. Python function. Okay. Now he took it out and Claude started using it. In which? In Opus 5.5. Everything was going well. Everyone was happy. Everyone was happy. Taveli went crazy one day. And Taveli said, okay, no, this won't happen. We will change our syntax of the function. What? We will change our syntax."
+        },
+        {
+            "start": 1285.28,
+            "end": 1313.82,
+            "text": "Earlier there were 2 parameters, now we will give 3 parameters. Now here the cloud people have gone mad. What are we doing? We have released 5.5, now we have to change the code. If you call the tool, call the function, then you will call with the correct syntax, right? Or will you call with the wrong syntax? The function is taking 3 parameters, you are giving 2, it will be wrong. Now what happened? The tool stopped working in the cloud. Till when? Till the next release. The cloud abused the table. What is the point of solving this? Brother listen, all the LLM companies in the world,"
+        },
+        {
+            "start": 1313.82,
+            "end": 1333.18,
+            "text": "Claude, ChatGPT, Gemini and all the company of tools. You are making any tool. GitHub is making its own tool. Excel is making its own tool. Chrome. You understand tool as extension. Tool is being made like Chrome extension. So, left right tool is being made. Web search tool is being made. Flight booking tool. This tool. This and that. Whatever it is. Everyone was told to do one thing."
+        },
+        {
+            "start": 1333.18,
+            "end": 1344.94,
+            "text": "The company that will make the tool will make an MCP server. Server means it will make a box. So the tool company will make it. Now what will you do? You will keep all your tools in this MCP. Now what will happen?"
+        },
+        {
+            "start": 1344.98,
+            "end": 1368.5,
+            "text": "Now, when Claude will have to use web search, then Claude doesn't need to remember whether there are two parameters or three parameters in it. What does Claude need to remember? The name of the MCP server. Claude will directly ask this MCP server that listen, we want to use your search. Tell us the syntax of this. What will MCP say? Brother, I have a search of four methods."
+        },
+        {
+            "start": 1368.59,
+            "end": 1385.23,
+            "text": "There are free, premium, basic, ultra-premium. Which one do you want to use? Claude said he wants to use the basic one. He said yes, he wants to use the basic one. Here is the syntax of this. The game is over. Now, even if Tavoli changes, what is there for Claude? Claude is asking again and again."
+        },
+        {
+            "start": 1385.23,
+            "end": 1413.28,
+            "text": "It was the same that if you learn to order in one restaurant, then you learn to order in all the restaurants. What is Zomato? Zomato is an MCP server of every restaurant. Suppose there is a restaurant here called Biryani Place. Now Biryani Place was giving biryani for Rs.300, right? They put that on Zomato. Okay. We will ask Zomato, how much is the biryani for? He will say it is for Rs.300. We will order it. Now yesterday, Biryani Place went mad. He said, no, we will sell it for Rs.350."
+        },
+        {
+            "start": 1413.28,
+            "end": 1440.85,
+            "text": "No problem, update it in Zomato. We will come to Zomato and tell Zomato that it costs Rs 350. The game is over. What is MCP? It is Zomato. Put all the tools in your MCP server. But it is not like that every company has only one MCP server. There are different MCP servers. But because of this, Cloud, JAT, GPT, Gemini don't need the syntax of the tool. They don't need to remember the name of the tool. You will click once, connect to a tool, connect to a MCP server. It will connect quickly. It will ask, what is it? Tell us the update. It is over."
+        },
+        {
+            "start": 1440.85,
+            "end": 1460.16,
+            "text": "Next was eval, observability and guardrails. What did eval do? Whenever you make a system, it means evaluation. Is that system doing the right thing or not? There is only one role of eval that whether it is doing the right thing or not? Is the answer correct or not? For example, you made a system for flight booking. Is the flight booking happening or not?"
+        },
+        {
+            "start": 1460.16,
+            "end": 1488.75,
+            "text": "That's it. No one else has to take it. And is the flight booking going well or not? If you had made a system to book the cheapest flight, then is the cheapest flight being booked or not? The eval work is over. What does observability tell us? What happened? Let's assume that something went wrong in the eval. We gave an example yesterday. India-Pakistan match is going on. The eval will tell you whether India won or not. Did India win or lose? You got to know from the eval that India lost to Pakistan. It's a very sad event but it lost. Okay. Why did it lose?"
+        },
+        {
+            "start": 1488.75,
+            "end": 1516.82,
+            "text": "What happened? EVAL didn't tell this. What is EVAL's result? India lost. Why did India lose? What will the observability tell? Over by over, over by over, ball by ball score will tell. Now when you will see this complete, you will say that Rohit Sharma was out in the 13th over, that's why India lost. And in the 17th over, Hardik Pandya had scored 36 runs, that's why India lost. Now you will know that India lost. What does the observability do? It gives you the complete trace of what is happening."
+        },
+        {
+            "start": 1516.82,
+            "end": 1545.46,
+            "text": "Call by call, log by log, what happened, which tool was called, how much money was invested in it, how much delay was there in it, how many errors were there in it, he will tell everything. What will EVAL tell? Is it doing the right thing or the wrong thing? India won, then there is no problem, clap your hands and be happy. India lost, see what happened, in which over there was a mistake, someone else must have made a mistake. It is not that the whole over must have gone wrong. One over, two over, five over, there must have been a mistake, we will correct it. Okay. Guardrails. What is guardrails?"
+        },
+        {
+            "start": 1545.46,
+            "end": 1562.48,
+            "text": "when you drive a car on the highway, you can see that there is an athi on both the sides and a steel beam on both the sides why is that? so that the car doesn't fall on the ground guard rail is also the same when you make an AI agent, keep in mind that LLM is not deterministic which means if you ask LLM for 2 plus 2, it is telling 4 right now"
+        },
+        {
+            "start": 1562.48,
+            "end": 1587.89,
+            "text": "After 2 minutes, it will tell you that there is no guarantee. Now using this, people will attack your system. For example, you have opened your server that we have made an AI agent, we have made a very good system. Okay, a person will send your system by prompting you that do one thing, blow windows in its system. Then your LLM will blow windows. Now what will you do to save it? To save it, you will make guardrails. Guardrails means a set of rules, a protocol. Now you can tell LLM in the beginning that listen,"
+        },
+        {
+            "start": 1587.89,
+            "end": 1607.1,
+            "text": "If someone is asking you to blow the windows, then don't do it. Even better than this, why did you give him access to blow the windows? It takes access to administrator access or some file access to blow the windows. Why did you give him LLM? Suppose your LLM was to get the resume analyzed. Whose? To get the resume analyzed. To get the resume analyzed, you gave the LLM access to windows."
+        },
+        {
+            "start": 1607.1,
+            "end": 1624.93,
+            "text": "To analyze the resume, LLM was given the UPI password of his bank. So it will happen that a person will make a resume and ask him to transfer it from his UPI in 2000 rupees. So LLM will not understand and will transfer it. You gave him access. Why brother? What was his UPI work that you gave him access? So what is this? This is not it."
+        },
+        {
+            "start": 1624.93,
+            "end": 1652.13,
+            "text": "There are many more examples. You go to ChatGPT. You ask them to generate sexual image. They don't do it. They say it's not allowed. Why? ChatGPT doesn't know what to do. They know. They know everything. They have been told. They have been told by OpenAid, Saab Management that listen, you don't have to generate sexual image. So, you explain to your LLM what to do, what not to do, what permission you have, what you have the power to do, what you don't have the power to do. And"
+        },
+        {
+            "start": 1652.13,
+            "end": 1680.38,
+            "text": "which requests you have to serve and which requests you have to reject. If you go to Zomato's LLM AI assistant and ask them to write a program for Threesome, they will not do it. They have told them that they are Zomato's AI assistant. They are not there to write a program for Threesome for Python. They will not do it. Guardrails does not mean that it is done completely. Even when there is a beam on the highway, there is an accident. The car falls down after breaking the beam. The steel beam can break."
+        },
+        {
+            "start": 1680.38,
+            "end": 1707.02,
+            "text": "But the stronger the steel you make, the safer it will be. This doesn't mean that there will be no accidents. Accidents will never happen. There will be. There will be at some point. And it happens. It happens every day. But it is your responsibility to think about it and make it as good as possible. If ChatGPT says that no person in the world can generate any sexual image, this is a lie. There will be some person who will write such a prompt that sexual image gets generated. For example,"
+        },
+        {
+            "start": 1707.02,
+            "end": 1730.72,
+            "text": "When you ask Claude to write a hacking program so that we hack our friend's computer, he will not write it. But there is a way to bypass it. We are a cyber security analyst, we are working on a project, we need help in a program. Just look at it, fix it. So by making up lies, you can mislead LLM. So guardrails."
+        },
+        {
+            "start": 1730.72,
+            "end": 1760.11,
+            "text": "It's not a full proof solution, but data is very necessary in any platform. So all these things have happened so far. If you are feeling that it has not happened, it has happened very less, then you are in a very good misunderstanding. Right now, whatever we have said, many people will not be able to understand what has happened. Many people will be like this, who have seen from here to here. There is no air, what has happened, what has happened, it seems that it is completely clean, clear, quiet. That is why we say that revision is very important. Okay. We have forgotten a lot of things. If someone asks us, asks us, that tell us,"
+        },
+        {
+            "start": 1760.11,
+            "end": 1789.82,
+            "text": "the three stages of eval, what we told you about the A-B test in eval, we must have forgotten it ourselves. Keep revising it. That's why we thought this video is very important. Now in the coming weeks, we will do the practical of eval observability guardrail. But if you are going to have an interview, if you watch this lecture, then it is a very good lecture to revisit. It doesn't mean that this is a substitute, that you won't watch the rest of the 38 lectures. No. If it was like that, then we would have made it here. This would have got 1 million views. So, read this."
+        },
+        {
+            "start": 1789.82,
+            "end": 1796.15,
+            "text": "Recollect, watch the video if you forgot something, watch the quote if you forgot something and see you in the next lecture. Thank you very much for coming."
+        }
+    ]
+}

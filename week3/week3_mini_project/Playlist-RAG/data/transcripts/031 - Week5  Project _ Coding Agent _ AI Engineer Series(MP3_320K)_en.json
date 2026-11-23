@@ -1,0 +1,329 @@
+{
+    "audio_file": "031 - Week5  Project _ Coding Agent _ AI Engineer Series(MP3_320K).mp3",
+    "model": "large-v3",
+    "requested_language": "en",
+    "detected_language": "en",
+    "duration": 1785.685,
+    "segments": [
+        {
+            "start": 0.0,
+            "end": 22.56,
+            "text": "Hello kids, how are you? Today we will make our coding agent, which we talked about in the previous video. You remember what happened, right? It is not happening that we are being taught in the future and you are forgetting everything behind. Don't do that. Keep revising a little bit because we forget ourselves. We don't remember what we were taught a month ago. We have to go and see. You will also have to see. You are a little faster than us. We are so stupid, but still how fast we will be. So we are forgetting because"
+        },
+        {
+            "start": 22.56,
+            "end": 46.74,
+            "text": "The person who watched the movie 3 months ago doesn't remember it. So this is less interesting than the movie. So you have to remember this. For that, you have to put effort to revise. We will make a coding agent. What was the talk in the last lecture? Coding agent does not mean that you give your whole code to LLM. And you are saying to debug it. No, it doesn't work like that. Coding agent means one LLM. Grog, Gemini, Cloud, OpenAI, anyone else."
+        },
+        {
+            "start": 46.74,
+            "end": 71.92,
+            "text": "it has some tools which helps in reading and writing code. Like an intern has some tools, a coding agent also works similarly. So, the goal is that we will write a code, suppose we will write a C++ code file and we will explain our bug in English that we wanted this to happen but it is happening. Now LLM will solve this. What will happen to do this? When your bug goes to LLM, then LLM first of all"
+        },
+        {
+            "start": 71.92,
+            "end": 87.49,
+            "text": "by clicking on read file, it will search for the files in which it thinks this is the word. For example, if we talk about discount, then it will search for the discount in these three files. After that, it will go to one file. Where the discount is written in that file, then there should be an option of search file."
+        },
+        {
+            "start": 87.49,
+            "end": 110.91,
+            "text": "After that, if the LLM thinks that this is a bug, then the LLM does not rewrite the entire file, it just rewrites a line. When we change the code, the line in which we are making a mistake, we press backspace and correct it. We don't do it by pressing ctrl and do the whole control. No, we don't do it like that. The LLM should have a replace option. This type of tools should be available to the LLM. Only then he will be able to solve the bug. Apart from this,"
+        },
+        {
+            "start": 110.91,
+            "end": 140.21,
+            "text": "It should be maxed out. How many times will it do LLM? If we tell it to find an impossible bug, which is not coming in its mind, it is not knowing how to solve it, then something should happen, that it will stop after 3 times, or after 5 times, or after 15 times. If you don't put this, in any AI agent, there is a failure threshold, that if it is not happening after so many times, then stop and tell the user that it is not happening to us, give us some more information, or try something else. If you don't do this, then your bill will increase, and your agent will say,"
+        },
+        {
+            "start": 140.21,
+            "end": 169.81,
+            "text": "will be stuck in an infinite loop until the credit of your API is over. So, do remember this. So, first of all, let's make a folder. We will name it Coding Agent. What will we name it? Coding Agent. So, let's make a folder by doing this. It is a very good thing. After that, we will start VENV in this. By doing this, Python 3.11. Okay. Now, we will activate this VENV. After this, we will write prompt. And we will get the code from Cloud. We have to code by ourselves."
+        },
+        {
+            "start": 169.81,
+            "end": 195.44,
+            "text": "So, VENV has started. After that, is there any need to do anything else? No. Now, we can do everything with Cloud. So, let's start writing the prompt. Okay. So, first of all, we will write the prompt.md file. So, by doing this, we will make a prompt.md file. Code prompt.md. Okay, by mistake, this became a weak system. It should have been made there. No problem, it will make it. We will tell it."
+        },
+        {
+            "start": 195.54,
+            "end": 223.47,
+            "text": "We will take this prom.md here. We will take it inside its folder. Where did it go? This is my MCP server. Where did we write prom.md? Did we write it in this? Where did we write it? Let's close this. We will close prom.md. Now we will go to our coding agent. Now we will make prom.md inside this coding agent."
+        },
+        {
+            "start": 223.6,
+            "end": 254.11,
+            "text": "Let's see if it works or not. And we will make this coding agent without langraph. We will keep it simple so that we can understand what is happening. Okay. Prompt.md is done. Now let's start writing our prompt. Come. Now let's start writing our prompt slowly that what we want to make. First of all, we want to make a coding agent which can solve simple bugs. We will use the grok llm for this. See in the"
+        },
+        {
+            "start": 254.11,
+            "end": 281.74,
+            "text": "past files which model was used. The LLM will have some tools which will help in solving the bugs. One tool can be search files which"
+        },
+        {
+            "start": 282.19,
+            "end": 300.67,
+            "text": "path of files which are related to the bug. Which are related to the bug? According to whom? According to you. No, according to LLM. The bug you give to LLM, someone will search according to that. If you get a very big code base and you are told that there is an issue in Amazon's payment."
+        },
+        {
+            "start": 300.67,
+            "end": 329.49,
+            "text": "So in such a big codebase, yes every file of Amazon does not handle payment, every file handles different things. So how will you find out which file is in which file? The file name that handles the payment will be called something like payment, pay, money, something like that. It will not be that the name of the file handling the payment of Amazon will be ceo.py. It will not be that. It will be a reasonable name for that only, which are related to the bug as per the"
+        },
+        {
+            "start": 329.97,
+            "end": 360.11,
+            "text": "LM. Okay. We need search in file tool which can give line numbers related to the bug. We need replace which allows replacing a line with another line. Okay. This is enough. And we will call this to"
+        },
+        {
+            "start": 360.34,
+            "end": 383.17,
+            "text": "Test this. I want to test this myself. Prepare a simple .cpp file and write boilerplate code in it. What is boilerplate code? Boilerplate means standard code. When you open C++ compiler, what do you see?"
+        },
+        {
+            "start": 383.17,
+            "end": 413.23,
+            "text": "the boilerplate like include iostream.h using namespace std int main return 0 this is called boilerplate means in every C++ code this will be there like in java when people used to read so what used to happen in java in java class main public static void main something like this used to happen so boilerplate this is the starting code now you can increase it so this is called boilerplate code do not introduce any bugs now I will introduce the bug and test it"
+        },
+        {
+            "start": 413.23,
+            "end": 442.69,
+            "text": "myself i want to give the bug in simple english in cli and the llm and the tools should solve it make the system without langraph and keep it simple also there will be a"
+        },
+        {
+            "start": 442.69,
+            "end": 473.39,
+            "text": "Max retry of three times. If the LLM can't solve the bugs inside this limit, it should print a message saying that it cannot solve the bug. Okay. Do you want to write anything else? Also, there should be a clear print statement."
+        },
+        {
+            "start": 473.39,
+            "end": 504.78,
+            "text": "saying which tool was called at each step we want to as soon as I change the cpp file and run the agent it should ask me my bug"
+        },
+        {
+            "start": 505.62,
+            "end": 534.9,
+            "text": "after I give my bug, sorry bug, it solving it. We don't write test case for now because it will take time. We will write test case later. For now, if anything is unclear, ask me. Okay, very good. Now let's give this prompt to Claude. What do we have to tell Claude?"
+        },
+        {
+            "start": 535.09,
+            "end": 564.94,
+            "text": "read prompt.md and yes, let's call coding agent in Python. Coding agent will remain in Python. It doesn't mean that it can solve the bug of Python. No. Coding agent is written in Python. Like we are writing our entire program in Python. It can do anything. It can read C++. It can read Java. It can read JavaScript. It can read anything. Yes. Keep one thing in mind in this. Let's call this first. And begin. Okay. Now keep one thing in mind in this. This agent doesn't have any method to run the code. It means if you tell it that we are getting this bug."
+        },
+        {
+            "start": 564.94,
+            "end": 571.62,
+            "text": "so it will not run it because it is not practical here there is one file so you will say that we will run it and see the output no no no"
+        },
+        {
+            "start": 571.62,
+            "end": 600.94,
+            "text": "in a big codebase, like in Amazon's codebase, how will you run in Amazon's codebase? Where will you run? It should have something, right? This is the difference between the coding agent we are making today and Claude. Claude has the tools to run. He has Sandbox environment and various MCP tools. So Claude can run any file. If you give a big Python file to Claude and say that there is a bug in it, then Claude or ChatGPT or any other frontier model will give you the input, run it and tell you the output."
+        },
+        {
+            "start": 600.94,
+            "end": 628.75,
+            "text": "What our agent has to do here is read the code and understand it. Just like you and I read the code and see that there is a mistake here. You have to read it and understand it. You don't have to run it and understand it. So keep this in mind. This is the difference. It doesn't mean that we have made a cloud. No. But the basic underlying principle is the same of the cloud and this agent. Do you understand? Okay. Now let it be. Let's see what it makes. Then we will test it. Till then we will find a bug of C++ program."
+        },
+        {
+            "start": 628.94,
+            "end": 650.93,
+            "text": "that what bug should be given in C++. Ok, we will write something and give it. Let's see what it does. Now let it be. Till then you guys forward the video. We will have to sit till the time it is written."
+        },
+        {
+            "start": 651.57,
+            "end": 673.97,
+            "text": "And one more thing that we are emphasizing here is that please keep on revising all this. Don't forget. It's very easy to forget all this. DSA people don't forget all this. It's very easy to forget all this. If you don't do it, then after one month or two months, you will just remember something like a blur. Yes, there were tokens in one class."
+        },
+        {
+            "start": 673.97,
+            "end": 700.53,
+            "text": "We were taught about the context, something about the line graph, what happened, we don't know. Something good happened about the rag for half an hour, we don't know, we forgot all that. Until you revise all that, it won't be possible. That's why we say what is the value of the notes. If you want to revise and you haven't made the notes, then what option do you have? You have to watch the video of 30 minutes. If you have made the notes, then the notes of the video of 30 minutes"
+        },
+        {
+            "start": 700.53,
+            "end": 723.23,
+            "text": "3-4 pages, then it doesn't take that much time to read. This is what it takes to make notes. So if you don't make notes, it's fine. Those who prepare for competitive exams, they know what the significance of notes is. Like when we were preparing for GATE, we knew that we would have to make notes because the entire lecture of GATE was of 300 hours, 600 hours. Where do we see so many lectures of 300 hours? Just by looking at it once, the condition got worse."
+        },
+        {
+            "start": 723.23,
+            "end": 751.63,
+            "text": "How can you watch a lecture for 300 hours 5-6 times? You won't be able to. For that, you need to have notes. I used to have a copy. We used to make notes in such a big register. So understand this. The old methods, the tried and tested ones, you might be thinking, what is he talking about? Who are the notes these days? We will learn from him. That's fine. Learn from him. It's a good thing. But the old methods, the tried and tested ones, they help you. It's not a method that we are saying something new. No, no, no. It will help you. It will be good for you."
+        },
+        {
+            "start": 751.63,
+            "end": 772.26,
+            "text": "Rest is up to you. I don't want to make it. No problem. Don't make it. We can't do that. We can't give notes, ports. You guys give notes. No, it won't be possible. Okay. So that is absolutely useless thing. I am confirmed. Okay, okay, okay. Up to 3D tri-event restoring the original file. If all fail. Yes, so see, we forgot this thing."
+        },
+        {
+            "start": 772.26,
+            "end": 793.94,
+            "text": "If it fails, if LLM tries something and he doesn't know if there is a bug or not, then he will restore your original file. Restore means he will return the change. It's not like he will make your file dirty and leave it. He will try it three times and if it doesn't work, he will make it dirty. No. He will do it again in his original state and apologize to you that he can't do it. Okay."
+        },
+        {
+            "start": 793.94,
+            "end": 823.92,
+            "text": "I'll create the initial bug-free C++ file. Okay, it has downloaded the compiler as well. So, it will compile and see it. Okay, very good. So, when you will make it, you will also make it in some language. So, it will see whether there is a compiler in your machine or not. My laptop has a compiler of G++. So, it will compile the C++ file and see it. So, if there is a compile error, it will catch you immediately. We don't have to solve the compile error. We have to solve the logical bug. Compile is happening. What we should have done is not happening. Something else is happening. We don't understand that. That is the goal of solving it. Let's see."
+        },
+        {
+            "start": 824.69,
+            "end": 868.85,
+            "text": "It works very slow. Dependencies are installed. I'll compile the C++ file to confirm. Next, I'll run an end-to-end test on a scratch copy. I had forbidden it to write a test. What is it doing? Okay, let it write. There is no problem in that. Success is okay. Four LLM calls. NetNut token. Fixed on the test of failure."
+        },
+        {
+            "start": 868.85,
+            "end": 889.62,
+            "text": "Semi-colon error and answering n each time expecting I cannot solve result with the file store. Okay, so it is testing that if it can't be solved in three times, then what will happen? So, LLM should not go after that and should restore your file and tell you that it can't be done by us. You see your own. Again, explain to us what the bug is. When will this happen? That's why in companies,"
+        },
+        {
+            "start": 889.68,
+            "end": 905.68,
+            "text": "It is written in such a way that it is easy to read. In any company, you will never see a leetcode style code. What does a leetcode style code mean? What variables do you write? We also write in it. How do students write? int a, int t1, temp 1, az, bg."
+        },
+        {
+            "start": 905.68,
+            "end": 934.99,
+            "text": "GF, all these are written. This code will not work in the company. If you write a variable in the company, t1 is equal to t2 plus t3, no one will approve it. You have to give a meaningful name to the company. The name of the function should also be meaningful. Meaning, if you are writing the code of Amazon, and you have to handle the payment of any function, then the name of the function will be handlePayments. Did you understand? If there are many methods in payment, let's say payment is done by Razorpay. In Razorpay, payment is done by card, UPI, net banking. And you have a different"
+        },
+        {
+            "start": 934.99,
+            "end": 958.02,
+            "text": "So the name of your function should be like that. Handle payment UPI, Handle payment card, Handle payment net banking, Handle payment EMI. You can't write that make the name of a function P1, P2, P3. No, to make P2, P3, if you write, you will give a link. The person who solves the bug after 6 months, how will he understand what P1, P2 is? That's why companies are..."
+        },
+        {
+            "start": 958.02,
+            "end": 970.9,
+            "text": "They put so much effort to structure their code and write meaningful variables. This doesn't work in T1 and T2 companies. It is very strict. If you do this, no one will approve your PR. They will scold you separately."
+        },
+        {
+            "start": 970.9,
+            "end": 988.99,
+            "text": "Think about it. If the company also had P1, P2, P3, P4, then how would LLM know the payment UPI function? How would he know? He would search UPI. UPI is not there anywhere. The name of the UPI variable is written as U1. How would he know? So don't think that LLM is a person who is reading with his eyes. No, no, no."
+        },
+        {
+            "start": 988.99,
+            "end": 1016.67,
+            "text": "he will guess that the UPI function is related to UPI so we will search UPI and see what comes so if you will not use UPI then you will not know, you will not be able to solve same is the problem with an intern if an intern comes and he knows that UPI is failing and he is not getting UPI then what will he do? he will not be able to do anything he will keep on reading his facts that is why the company puts so much emphasis on this that write the code correctly write less code but write good code that is why you see that every LLM who writes code"
+        },
+        {
+            "start": 1016.67,
+            "end": 1038.9,
+            "text": "It writes meaningful variables because it is a coding practice. It comes under the best practices of coding. That you have to write good code. That's why it is written. The company is not interested in such beautiful code. Who is reading the code? Why do you have to make the code beautiful? That's why. Because it is easy to maintain the code. Right? Okay. Now let's see. Something is running."
+        },
+        {
+            "start": 1040.88,
+            "end": 1068.13,
+            "text": "Now Durga Puja is also coming, so you guys stay busy. In India, people enjoy festivals a lot. Especially students stay in the enjoyment mode. So it's a good thing. You should also do it. Durga Puja 10th and 11th will come. So especially students enjoy it a lot. They enjoy more than what should be done. So it's okay. Now the day will be a little cold. Not many people are studying. It's okay. It should be a little bit. Most of the medicine in the college must be over now."
+        },
+        {
+            "start": 1068.13,
+            "end": 1094.18,
+            "text": "Most of the companies are not hiring in Durga Pooja because there is no one in our company in Durga Pooja. Everyone has gone out, HR has gone out, engineers are on leave, so that's why the hiring of the companies remains down. Hiring starts again in November. Hiring will stop again from November to December."
+        },
+        {
+            "start": 1094.18,
+            "end": 1120.98,
+            "text": "Most of the companies abroad are from America, so Christmas is the biggest there. Like our Durga Pooja, Diwali, and this is Christmas there. So they take a 10-15 day stretch holiday in Christmas. So again, hiring or whatever it is, it all starts in New Year. You will see in IIT too, the placement starts in IIT from 1st December. While coming 15-17, IIT tells you to stop and come next year. Right? So now you will have a very small window in which hiring will take place."
+        },
+        {
+            "start": 1120.98,
+            "end": 1152.75,
+            "text": "After that, if you don't have it, then you will have it next year. Take this into consideration. There is not much activity in the corporate world from December 15th to the new year. The whole corporate world is closed. All the calls, all the issues, people say that they will solve them in the new year. So keep this in mind. What is he doing? It takes so much time. Now let it be."
+        },
+        {
+            "start": 1156.34,
+            "end": 1185.79,
+            "text": "I hope you are doing well in your studies. Don't skip your studies. I know it is difficult to get a call. But it is not in your hands. At least keep doing what is in your hands. Like YouTube. My job is to make a video and upload it. That's my job. Whether you get a view or not, whether you get a subscriber or not, and how many people will like it, it is not in my hands. It is out of my control. We can't get a view even if we want to."
+        },
+        {
+            "start": 1185.79,
+            "end": 1208.58,
+            "text": "So we can only do one thing, that is to make a video and upload it. That is my work. Watching is someone else's work. We should not be bothered by that. Similarly, in job search too, studying is your work, applying is your work, cold email is your work, reaching out is your work, whether someone responds or not, whether an interview call comes or not, that is someone else's work. If it comes, then performing in the interview is your work."
+        },
+        {
+            "start": 1208.58,
+            "end": 1236.4,
+            "text": "It's your job. The interviewer who selects you or rejects you, it's his job. So always focus on your work. People don't focus on their work. They don't study. They don't apply. But there is a tension that the call is not coming from somewhere. How? Leave that. What will you do with that tension? Do your work. Take your tension. What are we doing? What are we not doing? Worry about yourself. Worry about your work. What is the other doing? What is not doing? What is happening? Leave all that."
+        },
+        {
+            "start": 1236.4,
+            "end": 1278.26,
+            "text": "There's nothing to worry about, right? We can't do anything. Just leave it. Okay, okay. What should we do? I've written something, let's see what's written. Coding agent, cppproject, main.cpp. Put a bug in it, then uvrun, main.py, run. Okay. So that output main, with every result, is the expected answer. Okay, I've done something, we'll put a bug in it. That bastard."
+        },
+        {
+            "start": 1281.78,
+            "end": 1333.84,
+            "text": "We told him not to do anything, we don't need to do so much testing, deep testing. He doesn't believe what we will do. He will believe only after doing the whole test. We told him, we told him in the prompt that we don't want to do testing anywhere. Yes, we told him that we don't want to do anything. It's been running over 7 minutes with output buffered through grep. The give up test is still running. We tell him to stop it, I am sorry to him. Otherwise, we will use land instead of grok. I have land too. Okay, you won't have land, it's okay, I have it."
+        },
+        {
+            "start": 1335.18,
+            "end": 1374.91,
+            "text": "We told him very carefully that we don't want to do that much testing. He doesn't believe it. This is his problem. If you say anything, he starts following due diligence. Okay. Okay. I stopped the give up test. You have got the run command. Go to the CD and... Okay. Okay. uvrun main.py. Okay. After uvrun main.py, it will ask you what the bug is. Let's introduce the bug and see what the file is."
+        },
+        {
+            "start": 1374.91,
+            "end": 1406.9,
+            "text": "In this file, there is add, factorial, is prime, find max, which finds the vector's max, average, reverse string, count vowels, and it calls all the functions. In this prime, modulus int n, in this prime, if we send minus 7, what will happen? If we send minus 7,"
+        },
+        {
+            "start": 1406.9,
+            "end": 1440.14,
+            "text": "So, is there a negative check in this prime? Yes, if it is greater than n2, then the return is false. We want to write another function in this. Let's write it and show you. First of all, we write one thing above that define ll long long. Let's write a function and show you. There is a bug in C++. So, we will pass the ll sum array in this."
+        },
+        {
+            "start": 1441.2,
+            "end": 1481.94,
+            "text": "vector ll a. Okay. Okay. After that we will work that ll total is equal to accumulate. What is accumulate? I will tell you in a little while. a dot begin a dot end and zero. Okay. What happened? I am not getting vector. Why? Vector ll define ll long long. Is it done? I am not getting it."
+        },
+        {
+            "start": 1481.94,
+            "end": 1507.95,
+            "text": "Sorry, I have to write under using namespace. Now see, I am not getting accumulate because its header is not included. So let's include it. In C++, you would know that if you write this, std c++.h, if you write this, then all this is of no use. Save it. Now let's tell you what accumulate is."
+        },
+        {
+            "start": 1508.4,
+            "end": 1536.14,
+            "text": "What does it do? It takes out the sum of the array. Accumulate means accumulate everyone. So, it takes out the sum of the array. Now, a.begin, a.end. So, what will it do in total? Let's assume that there are 3 values in your array. 2, 5, and 5. So, it will fill the sum of the array in total. Meaning, 2 plus 5 is 7 and plus 5 is 12. What is this 0? This 0 is the starting value. Meaning, what is the sum now? Let's assume that your array is this. Your array is 2, 3, 3. Okay?"
+        },
+        {
+            "start": 1536.14,
+            "end": 1565.58,
+            "text": "What should be the sum of this array? 2 plus 3 and this should be 8. Now if you write 0 here, then only 8 will come in the total. Because 8 will be added in 0. It will be accumulated. But if you write 10 here, then 8 will be added in 10. So 18 results will come. Did you understand this? Okay. Now notice one thing. What type of array do you have? What type of vector do you have? Long long type. What type of return value do you have? Long long type. What type of total do you have? Long long type. But what you have written 0,"
+        },
+        {
+            "start": 1565.58,
+            "end": 1596.8,
+            "text": "By default, zero is an int. What is zero? It is an int. So what should happen with this? In C++, the integer value will come in the total. So let me show you by doing this. Let's call the sum array once. Let's make a vector and call the sum array below. Okay? We do one thing. Vector LL is equal to 1, 2, 3. And we call it sum array."
+        },
+        {
+            "start": 1596.8,
+            "end": 1634.94,
+            "text": "The result is sum array A. Okay. Let's see if we can catch it or not. Let's see if we can catch it or not. So you will run main.py. Describe the bug in simple English. I have noticed that when I call the sum array function it gives negative total even though array"
+        },
+        {
+            "start": 1634.94,
+            "end": 1670.26,
+            "text": "values are positive. Let's see. Yes, I got it. Let's see. LLM summary. I changed line 18. What is line 18? Okay. To use a 0 LL as the initial value, this ensures the accumulation is performed with long-long arithmetic. This is what we were saying. When you got the accumulate, it's doing a good job. So, what was here before? 0. By default, 0 is the integer value. Now,"
+        },
+        {
+            "start": 1670.26,
+            "end": 1698.16,
+            "text": "Assume that your array has such a big value of long-long that its value can't fit in the integer. How far can the integer fit? Up to 32000. So when you have this sum, then your integer will overflow negatively. Why? Because you gave an integer as the starting value. Now what you did is that the starting value is also 0LL. So this is the long-long form of 0. Now it won't overflow. So how did LLM find out? By reading this and because this is a C++ library,"
+        },
+        {
+            "start": 1698.16,
+            "end": 1728.19,
+            "text": "Is it an error or a library? Now see, this bug was not like this that it ran. It was not like this that it ran something or did something. No. It got to know after reading. And this is a very subtle bug. If we had given this to you, you would not have known. You think everything is fine. What is the problem in this? It was starting from zero. Everything was long. So why will it overflow? That is why it is called a subtle bug. So catch it. It is doing a very good job. Okay. So it is a good thing. So this has become your coding agent. Let's see what it has done. By doing this, this, this, this."
+        },
+        {
+            "start": 1728.19,
+            "end": 1757.73,
+            "text": "Asking the LLM what to do. Attempt 1 of 3. Tool called search file. So, first of all, what is this search file called for? Sum array. Because we had told in our bug that there is a problem in sum array. So, it got it. Now, it got this main.cpp file. In file, search in file. So, it searched in file where search is written. So, it got this. After that, it read this. Now, it is saying that in line number 18, it was in before. Do this in after. Replace it once. And after that, it said that this ensures the negative value for positive array elements."
+        },
+        {
+            "start": 1757.73,
+            "end": 1785.46,
+            "text": "So you can understand how it works. This is how Cloud works. Try it out. Put a bug in it from your mind. Enhance it a little more. You can put anything in your resume. It is a very good project. By putting this project, it doesn't mean that you will host it. No. You can understand how a coding agent works by doing this and that. It works slowly. When Cloud works, it works in the same way. Let's meet next time. Thank you very much for watching. Let's go."
+        }
+    ]
+}
