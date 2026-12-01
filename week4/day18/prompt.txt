@@ -1,0 +1,13 @@
+I'm making an AI agent using groq LLm which can do two things : 
+web search and math calculation for basic operations. I want to define 2 tools for this, one will be web search which will use Tavily. I have Tavily API key in my .env file as TAVILY_API_KEY . It should take a query and rteturn the answer by web searching.
+Second tool is a functioin calculate which takes a string expression like 2*2 and gives a answer.
+Both tools will be python functions.
+for LLM, I will be using groq and model will be openai/gpt-oss-120b. the tool choice should be auto and we should have a tools object which contains both my tools. it should have it in the standard format, which is type name, description, parameters, etc.
+
+write all code in this current file and make sure it is in one file.
+
+the final input i want to give is a string which can be anything the llm should get that query and it then shuld decide which tool to call and thenit should give me an answer.
+for api keys im using python-dotenv and the cmd i was using eas load_dotenv()
+
+groq = Groq(api_key=os.getenv("GROQ_API_KEY"))
+tavily = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
